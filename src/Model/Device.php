@@ -53,11 +53,11 @@ class Device extends Base
 
     public function reset($properties = null)
     {
-        unset($this->manufacturer);
-        unset($this->model);
-        unset($this->series);
-        unset($this->carrier);
-        unset($this->identifier);
+        $this->manufacturer = null;
+        $this->model = null;
+        $this->series = null;
+        $this->carrier = null;
+        $this->identifier = null;
 
         $this->type = '';
         $this->subtype = '';

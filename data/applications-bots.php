@@ -148,6 +148,7 @@ Applications::$BOTS = [
     [ 'name' => 'Google Web Preview',           'id'    => 'google',      'regexp' => '/Google Web Preview/u' ],
     [ 'name' => 'Google Page Speed',            'id'    => 'google',      'regexp' => '/Google Page Speed Insights/u' ],
     [ 'name' => 'Google Favicon',               'id'    => 'google',      'regexp' => '/Google Favicon/u' ],
+    [ 'name' => 'Google Image Proxy',           'id'    => 'google',      'regexp' => '/GoogleImageProxy/u' ],
     [ 'name' => 'Google FeedBurner',            'id'    => 'feed',      'regexp' => '/FeedBurner\/([0-9.]*)/u' ],
     [ 'name' => 'Google Feedfetcher',           'id'    => 'google',      'regexp' => '/Feedfetcher-Google/iu' ],
     [ 'name' => 'Google Font Analysis',         'id'    => 'google',      'regexp' => '/Google-FontAnalysis\/([0-9.]*)/u' ],

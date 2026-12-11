@@ -2,3 +2,11 @@
     headers: 'User-Agent: FeeddlerRSS 2.4 (iPad; iPhone OS 5.1.1; en_US)'
     result: { browser: { name: Feeddler, version: '2.4', type: 'app:feedreader' }, os: { name: iOS, version: 5.1.1 }, device: { type: tablet, manufacturer: Apple, model: iPad } }
     readable: 'Feeddler 2.4 on an Apple iPad running iOS 5.1.1'
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPad; CPU OS 13_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/77.0.3865.103 Mobile/15E148 Safari/604.1'
+    result: { browser: { name: Chrome, version: '77', type: browser }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, alias: iPadOS, version: '13.1' }, device: { type: tablet, manufacturer: Apple, model: iPad } }
+    readable: 'Chrome 77 on an Apple iPad running iPadOS 13.1'
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPad; CPU OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1'
+    result: { browser: { name: Safari, version: '26.0', type: browser }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, alias: iPadOS, version: '26.0' }, device: { type: tablet, manufacturer: Apple, model: iPad } }
+    readable: 'Safari on an Apple iPad running iPadOS 26.0'

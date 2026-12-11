@@ -5,6 +5,8 @@ include_once __DIR__ . '/bootstrap.php';
 use WhichBrowser\Testrunner;
 use WhichBrowser\Tests;
 use SebastianBergmann\CodeCoverage\CodeCoverage;
+use SebastianBergmann\CodeCoverage\Driver\Selector;
+use SebastianBergmann\CodeCoverage\Filter;
 use SebastianBergmann\CodeCoverage\Report\Clover;
 
 set_error_handler(function ($errno, $errstr, $errfile, $errline) {
@@ -52,8 +54,16 @@ switch ($command) {
 
     case 'check':
         if (in_array('coverage', $options)) {
-            $coverage = new CodeCoverage;
-            $coverage->filter()->addDirectoryToWhitelist('src');
+            if (class_exists(Selector::class)) {
+                /* php-code-coverage 9 and later */
+                $filter = new Filter;
+                $filter->includeDirectory('src');
+                $coverage = new CodeCoverage((new Selector)->forLineCoverage($filter), $filter);
+            } else {
+                /* php-code-coverage 7, the release phpunit 8 installs */
+                $coverage = new CodeCoverage;
+                $coverage->filter()->addDirectoryToWhitelist('src');
+            }
             $coverage->start('Testrunner');
         }
 

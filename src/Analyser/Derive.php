@@ -195,7 +195,7 @@ trait Derive
                 if (isset($data[$key])) {
                     $this->data->browser->version = new Version([ 'value' => $data[$key] ]);
                 } else {
-                    unset($this->data->browser->version);
+                    $this->data->browser->version = null;
                 }
             }
 
@@ -213,8 +213,8 @@ trait Derive
             $this->data->os->name = 'Nokia X Platform';
             $this->data->os->family = new Family([ 'name' => 'Android' ]);
 
-            unset($this->data->os->version);
-            unset($this->data->device->flag);
+            $this->data->os->version = null;
+            $this->data->device->flag = null;
         }
 
         if ($flag == Constants\Flag::FIREOS) {
@@ -243,7 +243,7 @@ trait Derive
                         $this->data->os->version = new Version([ 'value' => '5' ]);
                         break;
                     default:
-                        unset($this->data->os->version);
+                        $this->data->os->version = null;
                         break;
                 }
             }
@@ -257,29 +257,29 @@ trait Derive
                 $this->data->browser->using = new Using([ 'name' => 'Amazon WebView' ]);
             }
 
-            unset($this->data->device->flag);
+            $this->data->device->flag = null;
         }
 
         if ($flag == Constants\Flag::GOOGLETV) {
             $this->data->os->name = 'Google TV';
             $this->data->os->family = new Family([ 'name' => 'Android' ]);
 
-            unset($this->data->os->version);
-            unset($this->data->device->flag);
+            $this->data->os->version = null;
+            $this->data->device->flag = null;
         }
 
         if ($flag == Constants\Flag::ANDROIDTV) {
             $this->data->os->name = 'Android TV';
             $this->data->os->family = new Family([ 'name' => 'Android' ]);
-            unset($this->data->device->flag);
-            unset($this->data->device->series);
+            $this->data->device->flag = null;
+            $this->data->device->series = null;
         }
 
         if ($flag == Constants\Flag::ANDROIDWEAR) {
             $this->data->os->name = 'Android Wear';
             $this->data->os->family = new Family([ 'name' => 'Android' ]);
-            unset($this->data->os->version);
-            unset($this->data->device->flag);
+            $this->data->os->version = null;
+            $this->data->device->flag = null;
 
             if ($this->data->browser->isUsing('Chrome Content Shell')) {
                 $this->data->browser->name = 'Wear Internet Browser';
@@ -289,33 +289,33 @@ trait Derive
 
         if ($flag == Constants\Flag::GOOGLEGLASS) {
             $this->data->os->family = new Family([ 'name' => 'Android' ]);
-            unset($this->data->os->name);
-            unset($this->data->os->version);
-            unset($this->data->device->flag);
+            $this->data->os->name = null;
+            $this->data->os->version = null;
+            $this->data->device->flag = null;
         }
 
         if ($flag == Constants\Flag::UIQ) {
-            unset($this->data->device->flag);
+            $this->data->device->flag = null;
 
             if (!$this->data->isOs('UIQ')) {
                 $this->data->os->name = 'UIQ';
-                unset($this->data->os->version);
+                $this->data->os->version = null;
             }
         }
 
         if ($flag == Constants\Flag::S60) {
-            unset($this->data->device->flag);
+            $this->data->device->flag = null;
 
             if (!$this->data->isOs('Series60')) {
                 $this->data->os->name = 'Series60';
-                unset($this->data->os->version);
+                $this->data->os->version = null;
             }
         }
 
         if ($flag == Constants\Flag::MOAPS) {
-            unset($this->data->device->flag);
+            $this->data->device->flag = null;
             $this->data->os->name = 'MOAP(S)';
-            unset($this->data->os->version);
+            $this->data->os->version = null;
         }
     }
 
@@ -436,6 +436,13 @@ trait Derive
                 if ($this->data->os->version->is('<', '4')) {
                     $this->data->os->alias = 'iPhone OS';
                 }
+
+                /* iPads that send the mobile user agent are still reported as iOS by name, iPadOS is
+                 * only the displayed alias. iPads that send the desktop Mac user agent can't be told
+                 * apart from a real Mac and are reported as OS X. */
+                if ($this->data->os->version->is('>=', '13') && $this->data->device->manufacturer == 'Apple' && preg_match('/^iPad/u', (string) $this->data->device->model)) {
+                    $this->data->os->alias = 'iPadOS';
+                }
             }
         }
 
@@ -499,6 +506,18 @@ trait Derive
 
                 if ($this->data->os->version->is('14')) {
                     $this->data->os->version->nickname = 'Sonoma';
+                }
+
+                if ($this->data->os->version->is('15')) {
+                    $this->data->os->version->nickname = 'Sequoia';
+                }
+
+                if ($this->data->os->version->is('26')) {
+                    $this->data->os->version->nickname = 'Tahoe';
+                }
+
+                if ($this->data->os->version->is('27')) {
+                    $this->data->os->version->nickname = 'Golden Gate';
                 }
             }
         }

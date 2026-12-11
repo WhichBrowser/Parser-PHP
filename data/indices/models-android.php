@@ -2959,6 +2959,9 @@ DeviceModels::$ANDROID_INDEX = array (
     13 => 'HIGHWAY',
     14 => 'HIGHWAY PURE',
     15 => 'HIGHWAY SIGNS',
+    16 => 'HiPad Max',
+    17 => 'HiPad X',
+    18 => 'HiPadPlus',
   ),
   '@HK' => 
   array (

@@ -35,9 +35,9 @@ class NameVersion extends Base
 
     public function reset($properties = null)
     {
-        unset($this->name);
-        unset($this->alias);
-        unset($this->version);
+        $this->name = null;
+        $this->alias = null;
+        $this->version = null;
 
         if (is_array($properties)) {
             $this->set($properties);

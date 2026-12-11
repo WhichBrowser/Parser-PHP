@@ -59,7 +59,7 @@ trait Os
             $this->data->device->type = Constants\DeviceType::MOBILE;
         }
 
-        if (preg_match('/(iPhone|iPad|iPod)/u', $ua) && !preg_match('/like iPhone/u', $ua)) {
+        if (preg_match('/\b(iPhone|iPad|iPod)/u', $ua) && !preg_match('/like iPhone/u', $ua)) {
             $this->data->os->name = 'iOS';
 
             if (preg_match('/CPU like Mac OS X/u', $ua, $match)) {
@@ -78,10 +78,18 @@ trait Os
                 $this->data->os->version = new Version([ 'value' => $match[1] ]);
             }
 
+            /* Since iOS 26, Safari freezes the reported OS version at 18 or 19, the real version can be
+             * recovered from the Safari version number, which stayed tied to the iOS major version */
+            if ($this->data->os->version && preg_match('/^1[89]\./u', $this->data->os->version->value)) {
+                if (preg_match('/Version\/([0-9]+(?:\.[0-9]+)*) Mobile\/[^ ]+ Safari\//u', $ua, $match) && intval($match[1]) >= 26) {
+                    $this->data->os->version = new Version([ 'value' => $match[1] ]);
+                }
+            }
+
             if (preg_match('/iPhone Simulator;/u', $ua)) {
                 $this->data->device->type = Constants\DeviceType::EMULATOR;
             } else {
-                if (preg_match('/(iPad|iPhone( 3GS| 3G| 4S| 4| 5)?|iPod( touch)?)/u', $ua, $match)) {
+                if (preg_match('/\b(iPad|iPhone( 3GS| 3G| 4S| 4| 5)?|iPod( touch)?)/u', $ua, $match)) {
                     $device = Data\DeviceModels::identify('ios', $match[0]);
 
                     if ($device) {
@@ -89,7 +97,7 @@ trait Os
                     }
                 }
 
-                if (preg_match('/(iPad|iPhone|iPod)1?[0-9],[0-9][0-9]?/u', $ua, $match)) {
+                if (preg_match('/\b(iPad|iPhone|iPod)1?[0-9],[0-9][0-9]?/u', $ua, $match)) {
                     $device = Data\DeviceModels::identify('ios', $match[0]);
 
                     if ($device) {
@@ -102,11 +110,11 @@ trait Os
             
             $this->data->os->name = 'OS X';
 
-            if (preg_match('/Mac OS X (1[0-9][0-9\._]*)/u', $ua, $match)) {
+            if (preg_match('/Mac OS X ([12][0-9][0-9\._]*)/u', $ua, $match)) {
                 $this->data->os->version = new Version([ 'value' => str_replace('_', '.', $match[1]), 'details' => 2 ]);
             }
 
-            if (preg_match('/;os=Mac (1[0-9][0-9[\.,]*)/u', $ua, $match)) {
+            if (preg_match('/;os=Mac ([12][0-9][0-9[\.,]*)/u', $ua, $match)) {
                 $this->data->os->version = new Version([ 'value' => str_replace(',', '.', $match[1]), 'details' => 2 ]);
             }
 

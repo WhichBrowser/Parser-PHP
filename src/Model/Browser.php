@@ -42,9 +42,9 @@ class Browser extends NameVersion
     {
         parent::reset();
 
-        unset($this->channel);
-        unset($this->using);
-        unset($this->family);
+        $this->channel = null;
+        $this->using = null;
+        $this->family = null;
 
         $this->stock = true;
         $this->hidden = false;
