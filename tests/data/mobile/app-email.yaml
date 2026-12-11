@@ -34,3 +34,7 @@
     headers: 'User-Agent: YahooMobileMessenger/1.0 (Android Mail; 1.4.5) (SCH-I510; samsung; SCH-I510; 2.3.6/GINGERBREAD)'
     result: { browser: { name: 'Yahoo Mail', version: 1.4.5, type: 'app:email' }, os: { name: Android, version: 2.3.6 }, device: { type: mobile, subtype: smart, manufacturer: Samsung, model: 'Stealth V' } }
     readable: 'Yahoo Mail 1.4.5 on a Samsung Stealth V running Android 2.3.6'
+-
+    headers: 'User-Agent: Outlook-iOS/723.4027091.prod.iphone (4.28.0)'
+    readable: 'Microsoft Outlook 4.28.0 on an Apple iPhone running iOS'
+    result: { browser: { name: 'Microsoft Outlook', version: 4.28.0, type: 'app:email' }, os: { name: iOS }, device: { type: mobile, subtype: smart, manufacturer: Apple, model: iPhone } }

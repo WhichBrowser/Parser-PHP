@@ -422,7 +422,7 @@ trait Browser
             }
         }
 
-        if (preg_match('/Trident\/[789][^\)]+; rv:([0-9.]*)\)/u', $ua, $match)) {
+        if (preg_match('/Trident\/[789](?:[^()]|\([^()]*\))*?; rv:([0-9.]*)(?:; (?!IEMobile|WebBrowser|WPDesktop)[^;()]+)*\)/u', $ua, $match)) {
             $this->data->browser->name = 'Internet Explorer';
             $this->data->browser->version = new Version([ 'value' => $match[1] ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
