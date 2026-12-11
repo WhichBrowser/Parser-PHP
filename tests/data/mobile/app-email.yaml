@@ -36,5 +36,5 @@
     readable: 'Yahoo Mail 1.4.5 on a Samsung Stealth V running Android 2.3.6'
 -
     headers: 'User-Agent: Outlook-iOS/723.4027091.prod.iphone (4.28.0)'
-    readable: 'Microsoft Outlook 4.28.0'
-    result: { browser: { name: 'Microsoft Outlook', version: 4.28.0, type: 'app:email' }, device: { type: mobile, subtype: feature } }
+    readable: 'Microsoft Outlook 4.28.0 on an Apple iPhone running iOS'
+    result: { browser: { name: 'Microsoft Outlook', version: 4.28.0, type: 'app:email' }, os: { name: iOS }, device: { type: mobile, subtype: smart, manufacturer: Apple, model: iPhone } }

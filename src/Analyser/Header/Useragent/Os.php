@@ -105,6 +105,16 @@ trait Os
                     }
                 }
             }
+        } elseif (preg_match('/Outlook-iOS\/[^ ]+\.prod\.(iphone|ipad)/u', $ua, $match)) {
+            /* The Outlook app for iOS names only the device family, in lowercase */
+
+            $this->data->os->name = 'iOS';
+
+            $device = Data\DeviceModels::identify('ios', $match[1] == 'ipad' ? 'iPad' : 'iPhone');
+
+            if ($device) {
+                $this->data->device = $device;
+            }
         } elseif (preg_match('/(?:CPU watchOS |watchOS\/)([0-9][0-9._]*)/u', $ua, $match)) {
             /* watchOS sends "like Mac OS X" in its WebKit user agent, so it is matched before OS X */
 
