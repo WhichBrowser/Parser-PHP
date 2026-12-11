@@ -1168,7 +1168,7 @@ trait Browser
 
             $this->data->browser->version = null;
             $this->data->browser->channel = null;
-            $this->data->browser->mode = null;
+            $this->data->browser->mode = '';
 
             if ($this->data->device->type == Constants\DeviceType::DESKTOP) {
                 $this->data->device->type = Constants\DeviceType::MOBILE;
