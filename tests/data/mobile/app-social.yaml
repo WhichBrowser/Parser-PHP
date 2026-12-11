@@ -118,3 +118,7 @@
     headers: 'User-Agent: Mozilla/5.0 (Linux; Android 11; moto g(8) power Build/RPES31.Q4U-47-35-12; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36 Channel/release AppName/ultralite app_version/47.8.2 Region/BR ByteLocale/pt-BR ByteFullLocale/pt-BR Spark/1.9.3-alpha.104 AppVersion/47.8.2 AppId/1340 BytedanceWebview/d8a21c6 PIA/2.9.3'
     readable: 'TikTok Lite 47.8.2 on a Motorola Moto G8 Power running Android 11'
     result: { browser: { name: 'TikTok Lite', using: { name: 'Chromium WebView', version: '157' }, version: 47.8.2, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '11' }, device: { type: mobile, subtype: smart, manufacturer: Motorola, model: 'Moto G8 Power' } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Linux; Android 16; PJE110 Build/BP4A.251205.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/146.0.7680.153 Mobile Safari/537.36 musical_ly_2024802000 AppName/musical_ly ByteLocale/en'
+    readable: 'TikTok on a PJE110 running Android 16'
+    result: { browser: { name: TikTok, using: { name: 'Chromium WebView', version: '146' }, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '16' }, device: { type: mobile, subtype: smart, model: PJE110 } }
