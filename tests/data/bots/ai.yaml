@@ -1,0 +1,92 @@
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)'
+    readable: 'ClaudeBot 1.0'
+    result: { browser: { name: ClaudeBot, version: '1.0' }, device: { type: bot, subtype: ai-crawler } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)'
+    readable: 'Claude-User 1.0'
+    result: { browser: { name: Claude-User, version: '1.0' }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: Claude-User (claude-code/2.1.86; +https://support.anthropic.com/)'
+    readable: Claude-User
+    result: { browser: { name: Claude-User }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-SearchBot/1.0; +https://www.anthropic.com)'
+    readable: 'Claude-SearchBot 1.0'
+    result: { browser: { name: Claude-SearchBot, version: '1.0' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.0; +https://openai.com/gptbot)'
+    readable: 'GPTBot 1.0'
+    result: { browser: { name: GPTBot, version: '1.0' }, device: { type: bot, subtype: ai-crawler } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot'
+    readable: 'ChatGPT-User 1.0'
+    result: { browser: { name: ChatGPT-User, version: '1.0' }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot'
+    readable: 'OAI-SearchBot 1.0'
+    result: { browser: { name: OAI-SearchBot, version: '1.0' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)'
+    readable: 'PerplexityBot 1.0'
+    result: { browser: { name: PerplexityBot, version: '1.0' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0; +https://perplexity.ai/perplexity-user)'
+    readable: 'Perplexity-User 1.0'
+    result: { browser: { name: Perplexity-User, version: '1.0' }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)'
+    readable: 'Meta-ExternalAgent 1.1'
+    result: { browser: { name: Meta-ExternalAgent, version: '1.1' }, device: { type: bot, subtype: ai-crawler } }
+-
+    headers: 'User-Agent: meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)'
+    readable: 'Meta-ExternalFetcher 1.1'
+    result: { browser: { name: Meta-ExternalFetcher, version: '1.1' }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)'
+    readable: 'Meta-WebIndexer 1.1'
+    result: { browser: { name: Meta-WebIndexer, version: '1.1' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/600.2.5 (KHTML, like Gecko) Version/8.0.2 Safari/600.2.5 (Amazonbot/0.1; +https://developer.amazon.com/support/amazonbot)'
+    readable: 'Amazonbot 0.1'
+    result: { browser: { name: Amazonbot, version: '0.1' }, device: { type: bot, subtype: ai-crawler } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Amzn-SearchBot/0.1) Chrome/119.0.6045.214 Safari/537.36'
+    readable: 'Amzn-SearchBot 0.1'
+    result: { browser: { name: Amzn-SearchBot, version: '0.1' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; Amzn-User; +https://developer.amazon.com/)'
+    readable: Amzn-User
+    result: { browser: { name: Amzn-User }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-User/1.0; +https://docs.mistral.ai/robots)'
+    readable: 'MistralAI-User 1.0'
+    result: { browser: { name: MistralAI-User, version: '1.0' }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html)'
+    readable: 'DuckAssistBot 1.2'
+    result: { browser: { name: DuckAssistBot, version: '1.2' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; Google-CloudVertexBot; +https://cloud.google.com/enterprise-search)'
+    readable: Google-CloudVertexBot
+    result: { browser: { name: Google-CloudVertexBot }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-Agent)'
+    readable: Google-Agent
+    result: { browser: { name: Google-Agent }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; Google-NotebookLM; +https://notebooklm.google.com/)'
+    readable: Google-NotebookLM
+    result: { browser: { name: Google-NotebookLM }, device: { type: bot, subtype: ai-assistant } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; +https://openai.com/searchbot'
+    readable: 'OAI-SearchBot 1.4'
+    result: { browser: { name: OAI-SearchBot, version: '1.4' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Index/1.0; +https://docs.mistral.ai/robots)'
+    readable: 'MistralAI-Index 1.0'
+    result: { browser: { name: MistralAI-Index, version: '1.0' }, device: { type: bot, subtype: ai-search } }
+-
+    headers: 'User-Agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; MistralAI-Training/1.0; +https://docs.mistral.ai/robots)'
+    readable: 'MistralAI-Training 1.0'
+    result: { browser: { name: MistralAI-Training, version: '1.0' }, device: { type: bot, subtype: ai-crawler } }

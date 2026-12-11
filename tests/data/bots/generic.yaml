@@ -1002,3 +1002,63 @@
     headers: 'User-Agent: Mozilla/5.0 (Windows NT 5.1; rv:11.0) Gecko Firefox/11.0 (via ggpht.com GoogleImageProxy)'
     readable: 'Google Image Proxy'
     result: { browser: { name: 'Google Image Proxy' }, device: { type: bot } }
+-
+    headers: 'User-Agent: cron-job.org monitor'
+    readable: Cron-job.org
+    result: { browser: { name: Cron-job.org }, device: { type: bot } }
+-
+    headers: 'User-Agent: GoogleStackdriverMonitoring-UptimeChecks(https://cloud.google.com/monitoring)'
+    readable: 'Google Cloud Monitoring Uptime Checks'
+    result: { browser: { name: 'Google Cloud Monitoring Uptime Checks' }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; Uptimebot/1.0; +http://www.uptime.com/uptimebot)'
+    readable: 'Uptime.com Bot 1.0'
+    result: { browser: { name: 'Uptime.com Bot', version: '1.0' }, device: { type: bot } }
+-
+    headers: 'User-Agent: ZoominfoBot (zoominfobot at zoominfo dot com)'
+    readable: 'ZoomInfo Bot'
+    result: { browser: { name: 'ZoomInfo Bot' }, device: { type: bot } }
+-
+    headers: 'User-Agent: FullStoryBot/1.0'
+    readable: 'FullStory Bot 1.0'
+    result: { browser: { name: 'FullStory Bot', version: '1.0' }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en; rv:1.9.0.13) Gecko/2009073022 Firefox/3.5.2 (.NET CLR 3.5.30729) SurveyBot/2.3 (DomainTools)'
+    readable: 'DomainTools SurveyBot 2.3'
+    result: { browser: { name: 'DomainTools SurveyBot', version: '2.3' }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 researchscan.comsys.rwth-aachen.de'
+    readable: Researchscan
+    result: { browser: { name: Researchscan }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; GrapeshotCrawler/2.0; +http://www.grapeshot.co.uk/crawler.php)'
+    readable: 'Grapeshot Crawler 2.0'
+    result: { browser: { name: 'Grapeshot Crawler', version: '2.0' }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; spbot/5.0.1; +http://OpenLinkProfiler.org/bot )'
+    readable: 'OpenLinkProfiler 5.0.1'
+    result: { browser: { name: OpenLinkProfiler, version: 5.0.1 }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64; +http://www.komodia.com/newwiki/index.php/URL_server_crawler) KomodiaBot/1.0'
+    readable: 'Komodia Bot 1.0'
+    result: { browser: { name: 'Komodia Bot', version: '1.0' }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; Bugsnag; +https://www.bugsnag.com/)'
+    readable: Bugsnag
+    result: { browser: { name: Bugsnag }, device: { type: bot } }
+-
+    headers: 'User-Agent: Bugsnag script fetcher (support@bugsnag.com)'
+    readable: Bugsnag
+    result: { browser: { name: Bugsnag }, device: { type: bot } }
+-
+    headers: 'User-Agent: masscan/1.0 (https://github.com/robertdavidgraham/masscan)'
+    readable: 'Masscan 1.0'
+    result: { browser: { name: Masscan, version: '1.0' }, device: { type: bot } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (compatible; aiHitBot/2.9; +https://www.aihitdata.com/about)'
+    readable: 'aiHit Bot 2.9'
+    result: { browser: { name: 'aiHit Bot', version: '2.9' }, device: { type: bot } }
+-
+    headers: 'User-Agent: check_http/v2.2.1 (nagios-plugins 2.2.1)'
+    readable: 'Nagios check_http 2.2.1'
+    result: { browser: { name: 'Nagios check_http', version: 2.2.1 }, device: { type: bot } }

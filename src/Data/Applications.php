@@ -76,8 +76,19 @@ class Applications
             }
         }
     }
-    public static function identifyBot($ua)
+
+    /**
+     * Identify a bot from the user agent
+     *
+     * @param  string       $ua       The user agent string
+     * @param  string|null  $subtype  Set to the bot's device subtype, if its entry has one
+     *
+     * @return Browser|null
+     */
+    public static function identifyBot($ua, &$subtype = null)
     {
+        $subtype = null;
+
         if (is_null($ua)) {
             return;
         }
@@ -89,6 +100,8 @@ class Applications
 
             foreach (self::$BOTS as $i => $item) {
                 if (preg_match($item['regexp'], $ua, $match)) {
+                    $subtype = isset($item['subtype']) ? $item['subtype'] : null;
+
                     return new Browser([
                         'name'      => $item['name'],
                         'stock'     => false,

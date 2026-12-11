@@ -419,6 +419,12 @@ If the `type` is "gaming", the `subtype` property can contain any value from the
 * console
 * portable
 
+If the `type` is "bot" and the bot is run by an AI service, the `subtype` property can contain any value from the following list:
+
+* ai-crawler: collects content that can be used to train AI models
+* ai-search: indexes content for AI search and answers
+* ai-assistant: fetches a page when a user asks an AI assistant or agent
+
 **Functions:**
 
 `getManufacturer()`  
