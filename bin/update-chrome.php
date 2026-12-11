@@ -1,58 +1,58 @@
 <?php
 
-	include_once __DIR__ . '/bootstrap.php';
-	include __DIR__ . '/../data/browsers-chrome.php';
-	
-	echo "Updating chrome versions...\n";
+    include_once __DIR__ . '/bootstrap.php';
+    include __DIR__ . '/../data/browsers-chrome.php';
 
-	$stable = [
-		'desktop' => [],
-		'mobile'  => []
-	];
+    echo "Updating chrome versions...\n";
 
+    /* The Chromium Dash release API caps `num` at 1000 server-side, which covers the
+     * full stable release history of both platforms. */
+    function fetchStableVersions($platform)
+    {
+        $url = 'https://chromiumdash.appspot.com/fetch_releases?channel=Stable&num=1000&platform=' . $platform;
+        $body = file_get_contents($url);
+        $releases = $body === false ? null : json_decode($body, true);
 
-	$omaha = explode("\n", file_get_contents("http://omahaproxy.appspot.com/history"));
-	foreach ($omaha as $i => $line) {
-		$items = explode(",", $line);
+        if (!is_array($releases)) {
+            fwrite(STDERR, "Failed to fetch {$platform} releases from {$url}\n");
+            exit(1);
+        }
 
-		if ($items[0] == 'mac' && $items[1] == 'stable') {
-			$stable['desktop'][] = implode('.', array_slice(explode('.', $items[2]), 0, 3));
-		}
+        $versions = [];
+        foreach ($releases as $release) {
+            $versions[] = implode('.', array_slice(explode('.', $release['version']), 0, 3));
+        }
 
-		if ($items[0] == 'android' && $items[1] == 'stable') {
-			$stable['mobile'][] = implode('.', array_slice(explode('.', $items[2]), 0, 3));
-		}
-	}
+        return array_unique($versions);
+    }
 
-	$stable['desktop'] = array_unique($stable['desktop']);
-	$stable['mobile'] = array_unique($stable['mobile']);
+    function addStableVersions(array $list, array $versions)
+    {
+        foreach ($versions as $version) {
+            if (!isset($list[$version])) {
+                $list[$version] = 'stable';
+            }
+        }
 
-	sort($stable['desktop']);
-	sort($stable['mobile']);
+        uksort($list, 'version_compare');
+        return $list;
+    }
 
+    WhichBrowser\Data\Chrome::$DESKTOP = addStableVersions(WhichBrowser\Data\Chrome::$DESKTOP, fetchStableVersions('Mac'));
+    WhichBrowser\Data\Chrome::$MOBILE = addStableVersions(WhichBrowser\Data\Chrome::$MOBILE, fetchStableVersions('Android'));
 
-	foreach ($stable['desktop'] as $i => $version) {
-		if (!isset(WhichBrowser\Data\Chrome::$DESKTOP[$version])) {
-			WhichBrowser\Data\Chrome::$DESKTOP[$version] = 'stable';
-		}
-	}
+    $result  = "";
+    $result .= "<?php\n\n";
+    $result .= "namespace WhichBrowser\Data;\n\n";
+    $result .= "Chrome::\$DESKTOP = [\n";
+    foreach (WhichBrowser\Data\Chrome::$DESKTOP as $version => $channel) {
+        $result .= "    '{$version}' => '{$channel}',\n";
+    }
+    $result .= "];\n\n";
+    $result .= "Chrome::\$MOBILE = [\n";
+    foreach (WhichBrowser\Data\Chrome::$MOBILE as $version => $channel) {
+        $result .= "    '{$version}' => '{$channel}',\n";
+    }
+    $result .= "];\n";
 
-	foreach ($stable['mobile'] as $i => $version) {
-		if (!isset(WhichBrowser\Data\Chrome::$MOBILE[$version])) {
-			WhichBrowser\Data\Chrome::$MOBILE[$version] = 'stable';
-		}
-	}
-
-
-	$result  = "";
-	$result .= "<?php\n\n";
-	$result .= "namespace WhichBrowser\Data;\n\n";
-	$result .= "Chrome::\$DESKTOP = [\n";
-	foreach (WhichBrowser\Data\Chrome::$DESKTOP as $version => $channel) $result .= "    '{$version}' => '{$channel}',\n";
-	$result .= "];\n\n";
-	$result .= "Chrome::\$MOBILE = [\n";
-	foreach (WhichBrowser\Data\Chrome::$MOBILE as $version => $channel) $result .= "    '{$version}' => '{$channel}',\n";
-	$result .= "];\n";
-
-
-	file_put_contents(__DIR__ . '/../data/browsers-chrome.php', $result);
+    file_put_contents(__DIR__ . '/../data/browsers-chrome.php', $result);
