@@ -81,7 +81,7 @@ trait Os
             /* Since iOS 26, Safari freezes the reported OS version at 18 or 19, the real version can be
              * recovered from the Safari version number, which stayed tied to the iOS major version */
             if ($this->data->os->version && preg_match('/^1[89]\./u', $this->data->os->version->value)) {
-                if (preg_match('/Version\/([0-9]+(?:\.[0-9]+)*)/u', $ua, $match) && intval($match[1]) >= 26) {
+                if (preg_match('/Version\/([0-9]+(?:\.[0-9]+)*) Mobile\/[^ ]+ Safari\//u', $ua, $match) && intval($match[1]) >= 26) {
                     $this->data->os->version = new Version([ 'value' => $match[1] ]);
                 }
             }
