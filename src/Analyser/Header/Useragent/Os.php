@@ -59,7 +59,7 @@ trait Os
             $this->data->device->type = Constants\DeviceType::MOBILE;
         }
 
-        if (preg_match('/(iPhone|iPad|iPod)/u', $ua) && !preg_match('/like iPhone/u', $ua)) {
+        if (preg_match('/\b(iPhone|iPad|iPod)/u', $ua) && !preg_match('/like iPhone/u', $ua)) {
             $this->data->os->name = 'iOS';
 
             if (preg_match('/CPU like Mac OS X/u', $ua, $match)) {
@@ -89,7 +89,7 @@ trait Os
             if (preg_match('/iPhone Simulator;/u', $ua)) {
                 $this->data->device->type = Constants\DeviceType::EMULATOR;
             } else {
-                if (preg_match('/(iPad|iPhone( 3GS| 3G| 4S| 4| 5)?|iPod( touch)?)/u', $ua, $match)) {
+                if (preg_match('/\b(iPad|iPhone( 3GS| 3G| 4S| 4| 5)?|iPod( touch)?)/u', $ua, $match)) {
                     $device = Data\DeviceModels::identify('ios', $match[0]);
 
                     if ($device) {
@@ -97,7 +97,7 @@ trait Os
                     }
                 }
 
-                if (preg_match('/(iPad|iPhone|iPod)1?[0-9],[0-9][0-9]?/u', $ua, $match)) {
+                if (preg_match('/\b(iPad|iPhone|iPod)1?[0-9],[0-9][0-9]?/u', $ua, $match)) {
                     $device = Data\DeviceModels::identify('ios', $match[0]);
 
                     if ($device) {

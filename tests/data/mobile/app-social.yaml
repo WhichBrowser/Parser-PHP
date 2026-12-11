@@ -90,3 +90,31 @@
     headers: 'User-Agent: YelpWebView/1.5 Android/6.0.1 YelpApp/9.9.0 (x-screen-scale 1.0;)'
     readable: 'Yelp 9.9.0 on Android 6.0.1'
     result: { browser: { name: Yelp, version: 9.9.0, type: 'app:social' }, os: { name: Android, version: 6.0.1 }, device: { type: tablet } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 BytedanceWebview/d8a21c6 musical_ly_30.9.0 JsSdk/2.0 NetType/WIFI Channel/App Store ByteLocale/da Region/DK'
+    readable: 'TikTok 30.9.0 on an Apple iPhone running iOS 16.6'
+    result: { browser: { name: TikTok, version: 30.9.0, type: 'app:social' }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, version: '16.6' }, device: { type: mobile, subtype: smart, manufacturer: Apple, model: iPhone } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari/604.1 musical_ly_46.7.0 BytedanceWebview/d8a21c6'
+    readable: 'TikTok 46.7.0 on an Apple iPhone running iOS 18.7.10'
+    result: { browser: { name: TikTok, version: 46.7.0, type: 'app:social' }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, version: 18.7.10 }, device: { type: mobile, subtype: smart, manufacturer: Apple, model: iPhone } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPad; CPU OS 26_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari/604.1 trill_46.9.0 BytedanceWebview/d8a21c6'
+    readable: 'TikTok 46.9.0 on an Apple iPad running iPadOS 26.6.1'
+    result: { browser: { name: TikTok, version: 46.9.0, type: 'app:social' }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, alias: iPadOS, version: 26.6.1 }, device: { type: tablet, manufacturer: Apple, model: iPad } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Linux; Android 11; SAMSUNG SM-G980F Bulid/PR1A.200720.012; ) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.49 Mobile Safari/537.36 musical_ly_2024601030 JsSdk/1.0 NetType/WIFI Channel/googleplay AppName/musical_ly app_version/46.1.3 ByteLocale/en ByteFullLocale/en Region/GB AppId/1233 Spark/1.7.2 AppVersion/46.1.3 PIA/2.5.3 BytedanceWebview/d8a21c6'
+    readable: 'TikTok 46.1.3 on a Samsung Galaxy S20 running Android 11'
+    result: { browser: { name: TikTok, family: { name: Chrome, version: 133 }, version: 46.1.3, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '11' }, device: { type: mobile, subtype: smart, manufacturer: Samsung, model: 'Galaxy S20' } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Linux; Android 11; Infinix X657B Build/RP1A.200720.011; ) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/139.0.7258.94 Mobile Safari/537.36 trill_410303 JsSdk/1.0 NetType/WIFI Channel/googleplay AppName/trill app_version/41.3.3 ByteLocale/id-ID ByteFullLocale/id-ID Region/ID AppId/1180 Spark/1.7.2 AppVersion/41.3.3 PIA/2.5.3 BytedanceWebview/d8a21c6'
+    readable: 'TikTok 41.3.3 on an Infinix X657B running Android 11'
+    result: { browser: { name: TikTok, family: { name: Chrome, version: 139 }, version: 41.3.3, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '11' }, device: { type: mobile, subtype: smart, model: 'Infinix X657B' } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Linux; Android 13; RMX3370 Build/TP1A.220905.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36 musical_ly_46.8.3'
+    readable: 'TikTok 46.8.3 on a Realme GT Neo2 running Android 13'
+    result: { browser: { name: TikTok, family: { name: Chrome, version: 153 }, version: 46.8.3, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '13' }, device: { type: mobile, subtype: smart, manufacturer: Realme, model: 'GT Neo2' } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Linux; Android 11; moto g(8) power Build/RPES31.Q4U-47-35-12; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36 Channel/release AppName/ultralite app_version/47.8.2 Region/BR ByteLocale/pt-BR ByteFullLocale/pt-BR Spark/1.9.3-alpha.104 AppVersion/47.8.2 AppId/1340 BytedanceWebview/d8a21c6 PIA/2.9.3'
+    readable: 'TikTok Lite 47.8.2 on a Motorola Moto G8 Power running Android 11'
+    result: { browser: { name: 'TikTok Lite', using: { name: 'Chromium WebView', version: '157' }, version: 47.8.2, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '11' }, device: { type: mobile, subtype: smart, manufacturer: Motorola, model: 'Moto G8 Power' } }
