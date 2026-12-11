@@ -155,7 +155,7 @@ trait Camouflage
                 $this->data->browser->name = 'UC Browser';
                 $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 2 ]);
                 $this->data->browser->type = Constants\BrowserType::BROWSER;
-                unset($this->data->browser->channel);
+                $this->data->browser->channel = null;
             }
         }
 

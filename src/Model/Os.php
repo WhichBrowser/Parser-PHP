@@ -30,8 +30,8 @@ class Os extends NameVersion
     {
         parent::reset();
 
-        unset($this->family);
-        unset($this->edition);
+        $this->family = null;
+        $this->edition = null;
 
         $this->hidden = false;
 

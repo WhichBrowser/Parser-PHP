@@ -495,7 +495,7 @@ trait Browser
         /* Set the browser family */
 
         if ($this->data->isBrowser('Internet Explorer') || $this->data->isBrowser('Mobile Internet Explorer') || $this->data->isBrowser('Pocket Internet Explorer')) {
-            unset($this->data->browser->family);
+            $this->data->browser->family = null;
         }
     }
 
@@ -510,7 +510,7 @@ trait Browser
             $this->data->browser->channel = '';
             $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 1 ]);
 
-            unset($this->data->browser->family);
+            $this->data->browser->family = null;
         }
 
         if (preg_match('/Edg(iOS|A)\/([0-9.]*)/u', $ua, $match)) {
@@ -568,8 +568,8 @@ trait Browser
             $this->data->device->type = Constants\DeviceType::TELEVISION;
 
             if (!$this->data->isOs('Android')) {
-                unset($this->data->os->name);
-                unset($this->data->os->version);
+                $this->data->os->name = null;
+                $this->data->os->version = null;
             }
         }
 
@@ -659,7 +659,7 @@ trait Browser
             }
 
             if (isset($this->data->browser->family)) {
-                unset($this->data->browser->family);
+                $this->data->browser->family = null;
             }
         }
 
@@ -1015,7 +1015,7 @@ trait Browser
             $this->data->browser->name = 'UC Browser';
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
 
             if (preg_match('/UCWEB\/?([0-9]*[.][0-9]*)/u', $ua, $match)) {
                 $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 3 ]);
@@ -1158,7 +1158,7 @@ trait Browser
             $this->data->browser->name = 'UC Browser';
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
         }
 
         if (preg_match('/\) ?UC /u', $ua)) {
@@ -1166,9 +1166,9 @@ trait Browser
             $this->data->browser->name = 'UC Browser';
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
-            unset($this->data->browser->version);
-            unset($this->data->browser->channel);
-            unset($this->data->browser->mode);
+            $this->data->browser->version = null;
+            $this->data->browser->channel = null;
+            $this->data->browser->mode = null;
 
             if ($this->data->device->type == Constants\DeviceType::DESKTOP) {
                 $this->data->device->type = Constants\DeviceType::MOBILE;
@@ -1182,7 +1182,7 @@ trait Browser
             $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 2 ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
 
             if (!$this->data->device->type) {
                 $this->data->device->type = Constants\DeviceType::MOBILE;
@@ -1195,7 +1195,7 @@ trait Browser
             $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 2 ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
         }
 
         if (preg_match('/UCLite\/([0-9.]*)/u', $ua, $match)) {
@@ -1204,7 +1204,7 @@ trait Browser
             $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 2 ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
         }
 
         /* U2 is the Proxy service used by UC Browser on low-end phones */
@@ -1253,13 +1253,13 @@ trait Browser
                     $this->data->os->reset();
                 } elseif (!isset($this->data->os->name) || ($this->data->os->name != 'iOS' && $this->data->os->name != 'Windows Phone' && $this->data->os->name != 'Windows' && $this->data->os->name != 'Android' && (!isset($this->data->os->family) || $this->data->os->family->getName() != 'Android'))) {
                     $this->data->engine->name = 'Gecko';
-                    unset($this->data->engine->version);
+                    $this->data->engine->version = null;
                     $this->data->browser->mode = 'proxy';
                 }
 
                 if (isset($this->data->engine->name) && $this->data->engine->name == 'Presto') {
                     $this->data->engine->name = 'Webkit';
-                    unset($this->data->engine->version);
+                    $this->data->engine->version = null;
                 }
             }
         }
@@ -1288,7 +1288,7 @@ trait Browser
         if (preg_match('/Net[fF]ront/u', $ua) && !preg_match('/NetFrontNX/u', $ua)) {
             $this->data->browser->name = 'NetFront';
             $this->data->browser->type = Constants\BrowserType::BROWSER;
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
 
             if (preg_match('/NetFront[ \/]?([0-9.]*)/ui', $ua, $match)) {
                 $this->data->browser->version = new Version([ 'value' => $match[1] ]);
@@ -1343,7 +1343,7 @@ trait Browser
             $this->data->browser->name = 'NetFront';
             $this->data->browser->version = new Version([ 'value' => $match[1] ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
 
             $this->data->device->type = Constants\DeviceType::MOBILE;
         }
@@ -1394,7 +1394,7 @@ trait Browser
             $this->data->browser->name = 'NetFront NX';
             $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 2 ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
-            unset($this->data->browser->channel);
+            $this->data->browser->channel = null;
 
             if (empty($this->data->device->type) || $this->data->isType('desktop')) {
                 if (preg_match('/(DTV|HbbTV)/iu', $ua)) {
@@ -1642,9 +1642,9 @@ trait Browser
             }
 
             if (isset($this->data->device->manufacturer) && $this->data->device->manufacturer == 'Apple') {
-                unset($this->data->device->manufacturer);
-                unset($this->data->device->model);
-                unset($this->data->device->identifier);
+                $this->data->device->manufacturer = null;
+                $this->data->device->model = null;
+                $this->data->device->identifier = null;
                 $this->data->device->identified = Constants\Id::NONE;
             }
         }
@@ -1988,7 +1988,7 @@ trait Browser
             $this->data->browser->channel = '';
             $this->data->browser->version = new Version([ 'value' => $match[1] ]);
             $this->data->browser->type = Constants\BrowserType::BROWSER;
-            unset($this->data->browser->family);
+            $this->data->browser->family = null;
 
             if (preg_match('/EkiohFlow\/[0-9\.]+M/u', $ua)) {
                 $this->data->browser->name = 'Flow Nightly Build';
@@ -2310,9 +2310,9 @@ trait Browser
             $this->data->browser->type = Constants\BrowserType::BROWSER;
 
             if (isset($this->data->device->manufacturer) && $this->data->device->manufacturer == 'Apple') {
-                unset($this->data->device->manufacturer);
-                unset($this->data->device->model);
-                unset($this->data->device->identifier);
+                $this->data->device->manufacturer = null;
+                $this->data->device->model = null;
+                $this->data->device->identifier = null;
                 $this->data->device->identified = Constants\Id::NONE;
             }
         }
@@ -2401,15 +2401,15 @@ trait Browser
         }
 
         if (preg_match('/NetCast/u', $ua) && preg_match('/SmartTV\//u', $ua)) {
-            unset($this->data->browser->name);
-            unset($this->data->browser->version);
+            $this->data->browser->name = null;
+            $this->data->browser->version = null;
         }
 
         /* Sony Browser */
 
         if (preg_match('/SonyBrowserCore\/([0-9.]*)/u', $ua, $match)) {
-            unset($this->data->browser->name);
-            unset($this->data->browser->version);
+            $this->data->browser->name = null;
+            $this->data->browser->version = null;
             $this->data->device->type = Constants\DeviceType::TELEVISION;
         }
 

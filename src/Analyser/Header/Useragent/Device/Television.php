@@ -802,7 +802,7 @@ trait Television
 
                     if (preg_match('/^([A-Z]+[0-9]+)/ui', $modelName, $match)) {
                         $this->data->device->model = $match[1];
-                        unset($this->data->device->series);
+                        $this->data->device->series = null;
                     }
 
                     break;
@@ -995,7 +995,7 @@ trait Television
                                 break;
                             case 'OTV-SMT-E5015':
                                 $this->data->device->model = 'Olleh SkyLife Smart Settopbox';
-                                unset($this->data->device->series);
+                                $this->data->device->series = null;
                                 break;
                         }
 

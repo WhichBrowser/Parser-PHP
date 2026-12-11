@@ -75,7 +75,7 @@ trait Corrections
     private function hideFamilyIfEqualToBrowser()
     {
         if ($this->data->browser->name == $this->data->browser->family->name) {
-            unset($this->data->browser->family);
+            $this->data->browser->family = null;
         }
     }
 
@@ -99,8 +99,8 @@ trait Corrections
     {
         if ($this->data->browser->name == 'Chrome') {
             if ($this->data->browser->isUsing('Electron') || $this->data->browser->isUsing('Qt')) {
-                unset($this->data->browser->name);
-                unset($this->data->browser->version);
+                $this->data->browser->name = null;
+                $this->data->browser->version = null;
             }
         }
     }
@@ -153,8 +153,8 @@ trait Corrections
         switch ($this->data->browser->name) {
             case 'Firefox':
                 if (!$this->data->isOs('Firefox OS')) {
-                    unset($this->data->browser->name);
-                    unset($this->data->browser->version);
+                    $this->data->browser->name = null;
+                    $this->data->browser->version = null;
                 }
                 break;
 
@@ -166,8 +166,8 @@ trait Corrections
                 }
 
                 if (!$valid) {
-                    unset($this->data->browser->name);
-                    unset($this->data->browser->version);
+                    $this->data->browser->name = null;
+                    $this->data->browser->version = null;
                 }
 
                 break;
@@ -184,8 +184,8 @@ trait Corrections
                 }
 
                 if (!$valid) {
-                    unset($this->data->browser->name);
-                    unset($this->data->browser->version);
+                    $this->data->browser->name = null;
+                    $this->data->browser->version = null;
                 }
 
                 break;
