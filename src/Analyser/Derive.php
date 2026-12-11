@@ -436,6 +436,13 @@ trait Derive
                 if ($this->data->os->version->is('<', '4')) {
                     $this->data->os->alias = 'iPhone OS';
                 }
+
+                /* iPads that send the mobile user agent are still reported as iOS by name, iPadOS is
+                 * only the displayed alias. iPads that send the desktop Mac user agent can't be told
+                 * apart from a real Mac and are reported as OS X. */
+                if ($this->data->os->version->is('>=', '13') && $this->data->device->manufacturer == 'Apple' && preg_match('/^iPad/u', (string) $this->data->device->model)) {
+                    $this->data->os->alias = 'iPadOS';
+                }
             }
         }
 
@@ -499,6 +506,18 @@ trait Derive
 
                 if ($this->data->os->version->is('14')) {
                     $this->data->os->version->nickname = 'Sonoma';
+                }
+
+                if ($this->data->os->version->is('15')) {
+                    $this->data->os->version->nickname = 'Sequoia';
+                }
+
+                if ($this->data->os->version->is('26')) {
+                    $this->data->os->version->nickname = 'Tahoe';
+                }
+
+                if ($this->data->os->version->is('27')) {
+                    $this->data->os->version->nickname = 'Golden Gate';
                 }
             }
         }
