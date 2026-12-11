@@ -29,9 +29,9 @@
     },
 
     "require-dev": {
-        "symfony/yaml": "~3.4 || ~4.0",
-        "phpunit/php-code-coverage": "^5.0 || ^7.0",
-        "phpunit/phpunit": "^6.0 || ^8.0",
+        "symfony/yaml": "^5.4.56 || ^6.4.50 || ^7.4.23 || ^8.1.11",
+        "phpunit/php-code-coverage": "^7.0 || ^9.2",
+        "phpunit/phpunit": "^8.5.52 || ^9.6.33",
         "php-coveralls/php-coveralls": "^2.0",
         "icomefromthenet/reverse-regex" : "0.0.6.3",
         "squizlabs/php_codesniffer": "^3.5",
