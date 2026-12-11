@@ -407,9 +407,9 @@ Applications::$BOTS = [
     [ 'name' => 'Yisou Spider',                 'id'    => 'yisou',    'regexp' => '/YisouSpider\/?([0-9.]*)/u' ],
     [ 'name' => 'Zgrab',                        'id'    => 'zgrab',      'regexp' => '/zgrab\//u' ],
     [ 'name' => 'ZmEu',                         'id'    => 'zmeu',      'regexp' => '/ZmEu/u' ],
+    [ 'name' => 'ZoomInfo Bot',               'id'    => 'zoominfobot', 'regexp' => '/ZoominfoBot/u' ],
 
     /* Generic bots */
-    [ 'name' => 'ZoomInfo Bot',               'id'    => 'zoominfobot', 'regexp' => '/ZoominfoBot/u' ],
     [ 'name' => 'Apache Httpd',                 'id'    => 'httpclient',      'regexp' => '/Apache-HttpClient(?:\/([0-9.]*))?/u' ],
     [ 'name' => 'Apache Jakarta',               'id'    => 'httpclient',      'regexp' => '/Jakarta Commons-HttpClient(?:\/([0-9.]*))?/u' ],
     [ 'name' => 'Apache Nutch',                 'id'    => 'nutch',      'regexp' => '/\/Nutch-([0-9.]*)/u' ],
