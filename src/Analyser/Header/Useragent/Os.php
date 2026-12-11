@@ -105,6 +105,16 @@ trait Os
                     }
                 }
             }
+        } elseif (preg_match('/(?:CPU watchOS |watchOS\/)([0-9][0-9._]*)/u', $ua, $match)) {
+            /* watchOS sends "like Mac OS X" in its WebKit user agent, so it is matched before OS X */
+
+            $this->data->os->name = 'watchOS';
+            $this->data->os->version = new Version([ 'value' => str_replace('_', '.', $match[1]) ]);
+
+            $this->data->device->manufacturer = 'Apple';
+            $this->data->device->model = 'Watch';
+            $this->data->device->type = Constants\DeviceType::WATCH;
+            $this->data->device->identified |= Constants\Id::PATTERN;
         } elseif (preg_match('/Mac OS X/u', $ua) || preg_match('/;os=Mac/u', $ua)) {
             /* OS X */
             

@@ -1,0 +1,20 @@
+-
+    headers: 'User-Agent: Mozilla/5.0 (Apple Watch; CPU watchOS 10_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21A329'
+    readable: 'an Apple Watch running watchOS 10.0'
+    result: { engine: { name: Webkit, version: 605.1.15 }, os: { name: watchOS, version: '10.0' }, device: { type: watch, manufacturer: Apple, model: Watch } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Apple Watch6,18; CPU watchOS 10_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/21R356'
+    readable: 'an Apple Watch running watchOS 10.3'
+    result: { engine: { name: Webkit, version: 605.1.15 }, os: { name: watchOS, version: '10.3' }, device: { type: watch, manufacturer: Apple, model: Watch } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Watch; CPU watchOS 10_0_1 like Mac OS X) AppleWebKit/605.1.15'
+    readable: 'an Apple Watch running watchOS 10.0.1'
+    result: { engine: { name: Webkit, version: 605.1.15 }, os: { name: watchOS, version: 10.0.1 }, device: { type: watch, manufacturer: Apple, model: Watch } }
+-
+    headers: 'User-Agent: atc/1.0 watchOS/8 model/Watch6,2 hwp/t8301 build/18T567 (6; dt:226)'
+    readable: 'an Apple Watch running watchOS 8'
+    result: { os: { name: watchOS, version: '8' }, device: { type: watch, manufacturer: Apple, model: Watch } }
+-
+    headers: 'User-Agent: atc/1.0 watchOS/5.1.3 model/Watch3,4 hwp/t8004 build/16S5535a (6; dt:156)'
+    readable: 'an Apple Watch running watchOS 5.1.3'
+    result: { os: { name: watchOS, version: 5.1.3 }, device: { type: watch, manufacturer: Apple, model: Watch } }
