@@ -33,13 +33,17 @@ trait Bot
 
         /* Detect based on a predefined list or markers */
 
-        if ($bot = Data\Applications::identifyBot($ua)) {
+        if ($bot = Data\Applications::identifyBot($ua, $subtype)) {
             $this->data->browser = $bot;
             $this->data->os->reset();
             $this->data->engine->reset();
             $this->data->device->reset();
 
             $this->data->device->type = Constants\DeviceType::BOT;
+
+            if ($subtype) {
+                $this->data->device->subtype = $subtype;
+            }
         }
 
         return $this;
