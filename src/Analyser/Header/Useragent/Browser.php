@@ -1883,6 +1883,15 @@ trait Browser
 
     private function detectDesktopBrowsers($ua)
     {
+        /* PhoenixxLabs Ember */
+        if (preg_match('/^Ember\/([0-9]+(?:\.[0-9]+){2}) \(Windows(?: [0-9.]+| Server)?; /u', $ua, $match)) {
+            $this->data->browser->name = 'Ember';
+            $this->data->browser->version = new Version([ 'value' => $match[1], 'details' => 3 ]);
+            $this->data->browser->type = Constants\BrowserType::BROWSER;
+            $this->data->browser->stock = false;
+            return;
+        }
+
         if (!preg_match('/(WebPositive|WebExplorer|WorldWideweb|Midori|Maxthon|Browse|Flow)/ui', $ua)) {
             return;
         }

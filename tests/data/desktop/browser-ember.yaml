@@ -1,0 +1,12 @@
+-
+    headers: 'User-Agent: Ember/0.2.45 (Windows 11; Win64; x64)'
+    readable: 'Ember 0.2.45 on Windows 11'
+    result: { browser: { name: Ember, version: 0.2.45, type: browser }, os: { name: Windows, version: '11' }, device: { type: desktop } }
+-
+    headers: 'User-Agent: Ember/0.3.0 (Windows 10; Win64; ARM64)'
+    readable: 'Ember 0.3.0 on Windows 10'
+    result: { browser: { name: Ember, version: 0.3.0, type: browser }, os: { name: Windows, version: '10' }, device: { type: desktop } }
+-
+    headers: 'User-Agent: NotEmber/0.2.45 (Windows 11; Win64; x64)'
+    readable: Windows
+    result: { os: { name: Windows }, device: { type: desktop } }

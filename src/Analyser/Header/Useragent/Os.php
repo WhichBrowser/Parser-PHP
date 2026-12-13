@@ -648,6 +648,10 @@ trait Os
             $this->data->os->name = 'Windows';
             $this->data->device->type = Constants\DeviceType::DESKTOP;
 
+            if (preg_match('/^Ember\/[0-9]+(?:\.[0-9]+){2} \(Windows (10|11|8\.1|8|7); /u', $ua, $match)) {
+                $this->data->os->version = new Version([ 'value' => $match[1] ]);
+            }
+
 
             /* Windows NT */
 
