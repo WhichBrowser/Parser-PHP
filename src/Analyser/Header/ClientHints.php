@@ -4,6 +4,7 @@ namespace WhichBrowser\Analyser\Header;
 
 use WhichBrowser\Constants;
 use WhichBrowser\Data;
+use WhichBrowser\Model\Device;
 use WhichBrowser\Model\Using;
 use WhichBrowser\Model\Version;
 use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
@@ -61,6 +62,21 @@ class ClientHints
 
     const GENERIC = [ 'Chrome', 'Chromium', 'Edge' ];
 
+    /**
+     * Sec-CH-UA-Form-Factors values and their device type, most specific first: a
+     * list can carry several, such as "Desktop", "XR" for Galaxy XR.
+     */
+
+    const FORM_FACTORS = [
+        'XR'            => Constants\DeviceType::HEADSET,
+        'EInk'          => Constants\DeviceType::EREADER,
+        'Watch'         => Constants\DeviceType::WATCH,
+        'Automotive'    => Constants\DeviceType::CAR,
+        'Tablet'        => Constants\DeviceType::TABLET,
+        'Mobile'        => Constants\DeviceType::MOBILE,
+        'Desktop'       => Constants\DeviceType::DESKTOP,
+    ];
+
     private $data;
 
     private $hints;
@@ -83,6 +99,7 @@ class ClientHints
 
         $this->detectBrowser();
         $this->detectOperatingSystem();
+        $this->detectDevice();
     }
 
 
@@ -273,5 +290,82 @@ class ClientHints
         if ($platform == 'Android' && $os->name == 'Android' && preg_match('/Android 10; K\)/u', $this->useragent)) {
             $os->version = new Version([ 'value' => preg_replace('/(\.0)+$/', '', $version) ]);
         }
+    }
+
+
+    /* Device model, from Sec-CH-UA-Model, and device type, from Sec-CH-UA-Form-Factors */
+
+    private function detectDevice()
+    {
+        $this->detectModel();
+        $this->detectFormFactor();
+    }
+
+
+    /**
+     * Chromium replaces the Android model with K in its reduced User-Agent, and sends it
+     * in Sec-CH-UA-Model. The model goes through the device database, like a model in
+     * the User-Agent, and is shown as it is if the database does not know it.
+     */
+
+    private function detectModel()
+    {
+        $platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
+        $model = StructuredField::parseString($this->getHint('sec-ch-ua-model'));
+
+        if ($platform != 'Android' || $this->data->os->name != 'Android' || is_null($model) || trim($model) === '') {
+            return;
+        }
+
+        if (!empty($this->data->device->model)) {
+            return;
+        }
+
+        $model = trim($model);
+
+        $this->data->device->model = $model;
+        $this->data->device->identified |= Constants\Id::PATTERN;
+
+        $device = Data\DeviceModels::identify('android', $model);
+
+        if ($device->identified) {
+            $device->identified |= $this->data->device->identified;
+            $this->data->device = $device;
+        }
+    }
+
+
+    /**
+     * Chromium sends the same desktop-class User-Agent for desktops, large tablets, Samsung
+     * DeX and headsets, so the form factor replaces a desktop type. A type the User-Agent
+     * states otherwise stays.
+     */
+
+    private function detectFormFactor()
+    {
+        $values = [];
+
+        foreach (StructuredField::parseList($this->getHint('sec-ch-ua-form-factors')) as $item) {
+            $values[] = $item['value'];
+        }
+
+        $type = null;
+
+        foreach (self::FORM_FACTORS as $formFactor => $deviceType) {
+            if (in_array($formFactor, $values)) {
+                $type = $deviceType;
+                break;
+            }
+        }
+
+        if (is_null($type) || $this->data->device->type == $type) {
+            return;
+        }
+
+        if (!empty($this->data->device->type) && $this->data->device->type != Constants\DeviceType::DESKTOP) {
+            return;
+        }
+
+        $this->data->device = new Device([ 'type' => $type ]);
     }
 }
