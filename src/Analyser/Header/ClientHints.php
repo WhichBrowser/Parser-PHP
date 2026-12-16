@@ -1,0 +1,275 @@
+<?php
+
+namespace WhichBrowser\Analyser\Header;
+
+use WhichBrowser\Constants;
+use WhichBrowser\Data;
+use WhichBrowser\Model\Using;
+use WhichBrowser\Model\Version;
+use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
+
+/**
+ * Refines the result of the User-Agent analysis with the User-Agent Client Hints
+ * headers (Sec-CH-UA and friends) that Chromium based browsers send.
+ *
+ * The hints only refine a result the User-Agent already identified as Chromium:
+ * they never turn another engine into Chromium, and they never override a value
+ * the User-Agent states unless that value is one Chromium freezes in its reduced
+ * User-Agent (the Chrome version, Android 10, macOS 10.15.7, Windows NT 10.0).
+ *
+ * @internal
+ */
+
+class ClientHints
+{
+    /**
+     * Brands that identify a browser, by priority: when a list carries several of
+     * them, the lowest number wins. "Chromium" and the GREASE brands are not listed,
+     * so they never match.
+     *
+     * - name:     the browser name, the same one the User-Agent analysis uses
+     * - using:    the name of the embedded runtime, the browser itself stays unknown
+     * - details:  the number of version parts the browser shows
+     * - rename:   whether the brand may replace the browser name the User-Agent gave
+     */
+
+    const BRANDS = [
+        'Microsoft Edge WebView2'   => [ 'priority' => 1, 'using' => 'Edge WebView2' ],
+        'Android WebView'           => [ 'priority' => 1, 'using' => 'Chromium WebView' ],
+        'Opera GX'                  => [ 'priority' => 1, 'name' => 'Opera GX', 'details' => 2, 'rename' => true ],
+        'Brave'                     => [ 'priority' => 2, 'name' => 'Brave', 'rename' => true ],
+        'Opera'                     => [ 'priority' => 2, 'name' => 'Opera', 'details' => 2, 'rename' => true ],
+        'Samsung Browser'           => [ 'priority' => 2, 'name' => 'Samsung Internet', 'rename' => true ],
+        'Samsung Internet'          => [ 'priority' => 2, 'name' => 'Samsung Internet', 'rename' => true ],
+        'YaBrowser'                 => [ 'priority' => 2, 'name' => 'Yandex Browser', 'details' => 2, 'rename' => true ],
+        'Yandex'                    => [ 'priority' => 2, 'name' => 'Yandex Browser', 'details' => 2, 'rename' => true ],
+        'Whale'                     => [ 'priority' => 2, 'name' => 'Whale Browser', 'rename' => true ],
+        'Vivaldi'                   => [ 'priority' => 2, 'name' => 'Vivaldi', 'details' => 2, 'rename' => true ],
+        'DuckDuckGo'                => [ 'priority' => 2, 'name' => 'DuckDuckGo', 'rename' => true ],
+        'Microsoft Edge'            => [ 'priority' => 3, 'name' => 'Edge', 'details' => 1, 'rename' => false ],
+        'Google Chrome'             => [ 'priority' => 4, 'name' => 'Chrome', 'details' => 1, 'rename' => false ],
+    ];
+
+    /**
+     * Browser names the User-Agent gives to any Chromium based browser that does not
+     * identify itself, which a more specific brand may replace. Embedders of WebView2,
+     * such as DuckDuckGo on Windows, send the Edge User-Agent.
+     */
+
+    const GENERIC = [ 'Chrome', 'Chromium', 'Edge' ];
+
+    private $data;
+
+    private $hints;
+
+    private $useragent;
+
+    public function __construct($hints, &$data, $useragent = '')
+    {
+        $this->data =& $data;
+        $this->hints = $hints;
+        $this->useragent = (string) $useragent;
+
+        if (!isset($this->data->engine->name) || $this->data->engine->name != 'Blink') {
+            return;
+        }
+
+        if ($this->data->device->type == Constants\DeviceType::BOT) {
+            return;
+        }
+
+        $this->detectBrowser();
+        $this->detectOperatingSystem();
+    }
+
+
+    private function getHint($name)
+    {
+        return isset($this->hints[$name]) ? $this->hints[$name] : null;
+    }
+
+
+    /* Browser name and version, from Sec-CH-UA and Sec-CH-UA-Full-Version-List */
+
+    private function detectBrowser()
+    {
+        $brands = $this->parseBrands($this->getHint('sec-ch-ua'));
+        $full = $this->parseBrands($this->getHint('sec-ch-ua-full-version-list'));
+
+        $best = null;
+
+        foreach (array_keys($brands + $full) as $brand) {
+            if (isset(self::BRANDS[$brand])) {
+                if (is_null($best) || self::BRANDS[$brand]['priority'] < self::BRANDS[$best]['priority']) {
+                    $best = $brand;
+                }
+            }
+        }
+
+        if (is_null($best)) {
+            return;
+        }
+
+        $definition = self::BRANDS[$best];
+        $version = !empty($full[$best]) ? $full[$best] : (!empty($brands[$best]) ? $brands[$best] : null);
+
+        if (isset($definition['using'])) {
+            $this->applyUsing($definition['using'], $version);
+            return;
+        }
+
+        $this->applyBrowser($definition, $version, !empty($full[$best]));
+    }
+
+
+    private function applyUsing($name, $version)
+    {
+        if (isset($this->data->browser->using)) {
+            return;
+        }
+
+        if (!isset($this->data->browser->name) || !in_array($this->data->browser->name, self::GENERIC)) {
+            return;
+        }
+
+        $major = !is_null($version) ? explode('.', $version)[0] : null;
+
+        $this->data->browser->reset();
+        $this->data->browser->using = new Using([ 'name' => $name, 'version' => $major ? new Version([ 'value' => $major ]) : null ]);
+        $this->data->browser->type = Constants\BrowserType::UNKNOWN;
+    }
+
+
+    private function applyBrowser($definition, $version, $isFullVersion)
+    {
+        $current = isset($this->data->browser->name) ? $this->data->browser->name : null;
+
+        if (isset($this->data->browser->using) || is_null($current)) {
+            return;
+        }
+
+        /* The User-Agent already names this browser, or a variant of it such as Opera Mobile */
+
+        if (substr($current, 0, strlen($definition['name'])) == $definition['name']) {
+            if ($isFullVersion) {
+                $this->refineVersion($version);
+            }
+
+            return;
+        }
+
+        /* A more specific variant of the browser the User-Agent names, such as Opera GX for Opera */
+
+        $isVariant = substr($definition['name'], 0, strlen($current)) == $current;
+
+        if (!$definition['rename'] || (!in_array($current, self::GENERIC) && !$isVariant)) {
+            return;
+        }
+
+        /* A variant shares the version of the browser it is based on, which the User-Agent gives in more detail than Sec-CH-UA */
+
+        if ($isVariant && !$isFullVersion && !is_null($version) && !empty($this->data->browser->version)) {
+            if (explode('.', $version)[0] == explode('.', (string) $this->data->browser->version->value)[0]) {
+                $version = $this->data->browser->version->value;
+            }
+        }
+
+        $this->data->browser->reset([
+            'name'      => $definition['name'],
+            'type'      => Constants\BrowserType::BROWSER,
+            'stock'     => false,
+            'channel'   => '',
+            'version'   => !is_null($version) ? new Version([
+                'value'     => $version,
+                'details'   => isset($definition['details']) ? $definition['details'] : null
+            ]) : null
+        ]);
+    }
+
+
+    /**
+     * Replace a version from the User-Agent with the full version of the same release.
+     * Chromium reduces its version to MAJOR.0.0.0, which also hides the release channel.
+     */
+
+    private function refineVersion($version)
+    {
+        $current = $this->data->browser->version;
+
+        if (is_null($version) || is_null($current) || explode('.', $version)[0] != explode('.', (string) $current->value)[0]) {
+            return;
+        }
+
+        $current->value = $version;
+
+        if ($this->data->browser->name == 'Chrome') {
+            $platform = $this->data->os->name == 'Android' ? 'mobile' : 'desktop';
+
+            if (Data\Chrome::getChannel($platform, $version) == 'beta') {
+                $this->data->browser->channel = 'Beta';
+            }
+        }
+    }
+
+
+    /**
+     * Return the brands of a Sec-CH-UA list as brand => version
+     */
+
+    private function parseBrands($header)
+    {
+        $result = [];
+
+        if (is_null($header)) {
+            return $result;
+        }
+
+        foreach (StructuredField::parseList($header) as $item) {
+            if (!isset($result[$item['value']])) {
+                $version = isset($item['params']['v']) && is_string($item['params']['v']) ? $item['params']['v'] : '';
+                $result[$item['value']] = preg_match('/^[0-9]+(\.[0-9]+)*$/', $version) ? $version : '';
+            }
+        }
+
+        return $result;
+    }
+
+
+    /* Operating system version, from Sec-CH-UA-Platform and Sec-CH-UA-Platform-Version */
+
+    private function detectOperatingSystem()
+    {
+        $platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
+        $version = StructuredField::parseString($this->getHint('sec-ch-ua-platform-version'));
+
+        if (is_null($platform) || is_null($version) || !preg_match('/^[0-9]+(\.[0-9]+)*$/', $version)) {
+            return;
+        }
+
+        $os = $this->data->os;
+
+        /* Windows reports the Windows.Foundation.UniversalApiContract version: 1 to 10 is Windows 10, 13 and up is Windows 11 */
+
+        if ($platform == 'Windows' && $os->name == 'Windows' && !empty($os->version) && $os->version->value == '10.0') {
+            $major = intval(explode('.', $version)[0]);
+
+            if ($major >= 13) {
+                $os->version = new Version([ 'value' => '10.0', 'alias' => '11' ]);
+            } elseif ($major >= 1) {
+                $os->version = new Version([ 'value' => '10.0', 'alias' => '10' ]);
+            }
+        }
+
+        /* Chromium freezes macOS at 10.15.7 */
+
+        if ($platform == 'macOS' && $os->name == 'OS X' && (empty($os->version) || $os->version->value == '10.15.7')) {
+            $os->version = new Version([ 'value' => $version, 'details' => 2 ]);
+        }
+
+        /* Chromium freezes Android at 10 in the reduced User-Agent, together with the model K */
+
+        if ($platform == 'Android' && $os->name == 'Android' && preg_match('/Android 10; K\)/u', $this->useragent)) {
+            $os->version = new Version([ 'value' => preg_replace('/(\.0)+$/', '', $version) ]);
+        }
+    }
+}
