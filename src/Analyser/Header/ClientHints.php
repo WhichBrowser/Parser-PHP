@@ -23,9 +23,12 @@ use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
 class ClientHints
 {
     /**
-     * Brands that identify a browser, by priority: when a list carries several of
-     * them, the lowest number wins. "Chromium" and the GREASE brands are not listed,
-     * so they never match.
+     * Brands that identify a browser, most specific first. When a list carries several
+     * of them, the first one in this table wins, whatever their order in the header,
+     * which Chromium shuffles. Browser and app brands come before the brands of the
+     * runtimes they embed, so an app that also sends "Microsoft Edge WebView2" or
+     * "Android WebView" keeps its own name. "Chromium" and the GREASE brands are not
+     * listed, so they never match.
      *
      * - name:     the browser name, the same one the User-Agent analysis uses
      * - using:    the name of the embedded runtime, the browser itself stays unknown
@@ -34,20 +37,20 @@ class ClientHints
      */
 
     const BRANDS = [
-        'Microsoft Edge WebView2'   => [ 'priority' => 1, 'using' => 'Edge WebView2' ],
-        'Android WebView'           => [ 'priority' => 1, 'using' => 'Chromium WebView' ],
-        'Opera GX'                  => [ 'priority' => 1, 'name' => 'Opera GX', 'details' => 2, 'rename' => true ],
-        'Brave'                     => [ 'priority' => 2, 'name' => 'Brave', 'rename' => true ],
-        'Opera'                     => [ 'priority' => 2, 'name' => 'Opera', 'details' => 2, 'rename' => true ],
-        'Samsung Browser'           => [ 'priority' => 2, 'name' => 'Samsung Internet', 'rename' => true ],
-        'Samsung Internet'          => [ 'priority' => 2, 'name' => 'Samsung Internet', 'rename' => true ],
-        'YaBrowser'                 => [ 'priority' => 2, 'name' => 'Yandex Browser', 'details' => 2, 'rename' => true ],
-        'Yandex'                    => [ 'priority' => 2, 'name' => 'Yandex Browser', 'details' => 2, 'rename' => true ],
-        'Whale'                     => [ 'priority' => 2, 'name' => 'Whale Browser', 'rename' => true ],
-        'Vivaldi'                   => [ 'priority' => 2, 'name' => 'Vivaldi', 'details' => 2, 'rename' => true ],
-        'DuckDuckGo'                => [ 'priority' => 2, 'name' => 'DuckDuckGo', 'rename' => true ],
-        'Microsoft Edge'            => [ 'priority' => 3, 'name' => 'Edge', 'details' => 1, 'rename' => false ],
-        'Google Chrome'             => [ 'priority' => 4, 'name' => 'Chrome', 'details' => 1, 'rename' => false ],
+        'Opera GX'                  => [ 'name' => 'Opera GX', 'details' => 2, 'rename' => true ],
+        'Brave'                     => [ 'name' => 'Brave', 'rename' => true ],
+        'Opera'                     => [ 'name' => 'Opera', 'details' => 2, 'rename' => true ],
+        'Samsung Browser'           => [ 'name' => 'Samsung Internet', 'rename' => true ],
+        'Samsung Internet'          => [ 'name' => 'Samsung Internet', 'rename' => true ],
+        'YaBrowser'                 => [ 'name' => 'Yandex Browser', 'details' => 2, 'rename' => true ],
+        'Yandex'                    => [ 'name' => 'Yandex Browser', 'details' => 2, 'rename' => true ],
+        'Whale'                     => [ 'name' => 'Whale Browser', 'rename' => true ],
+        'Vivaldi'                   => [ 'name' => 'Vivaldi', 'details' => 2, 'rename' => true ],
+        'DuckDuckGo'                => [ 'name' => 'DuckDuckGo', 'rename' => true ],
+        'Microsoft Edge WebView2'   => [ 'using' => 'Edge WebView2' ],
+        'Android WebView'           => [ 'using' => 'Chromium WebView' ],
+        'Microsoft Edge'            => [ 'name' => 'Edge', 'details' => 1, 'rename' => false ],
+        'Google Chrome'             => [ 'name' => 'Chrome', 'details' => 1, 'rename' => false ],
     ];
 
     /**
@@ -98,11 +101,10 @@ class ClientHints
 
         $best = null;
 
-        foreach (array_keys($brands + $full) as $brand) {
-            if (isset(self::BRANDS[$brand])) {
-                if (is_null($best) || self::BRANDS[$brand]['priority'] < self::BRANDS[$best]['priority']) {
-                    $best = $brand;
-                }
+        foreach (array_keys(self::BRANDS) as $brand) {
+            if (isset($brands[$brand]) || isset($full[$brand])) {
+                $best = $brand;
+                break;
             }
         }
 

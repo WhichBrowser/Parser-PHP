@@ -154,6 +154,10 @@ trait Header
             return;
         }
 
+        if ($this->data->device->type == Constants\DeviceType::BOT) {
+            return;
+        }
+
         $recent = false;
 
         if ($this->data->isEngine('Blink') && preg_match('/Chrome\/([0-9]+)/u', (string) $this->getHeader('User-Agent'), $match)) {

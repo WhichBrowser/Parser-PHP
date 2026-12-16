@@ -32,6 +32,13 @@ class ClientHintsTest extends TestCase
         ], $list);
     }
 
+    public function testParseListSkipsCommasInsideOtherItems()
+    {
+        $list = StructuredField::parseList('token;x="a, b", ("in, ner" "list"), "Brave";v="1"');
+
+        $this->assertEquals([ [ 'value' => 'Brave', 'params' => [ 'v' => '1' ] ] ], $list);
+    }
+
     public function testParseListStopsAtMalformedInput()
     {
         $this->assertEquals([ [ 'value' => 'Chromium', 'params' => [ 'v' => '138' ] ] ], StructuredField::parseList('"Chromium";v="138" "Brave";v="138"'));
@@ -53,6 +60,19 @@ class ClientHintsTest extends TestCase
         $this->assertTrue(StructuredField::parseBoolean('?1'));
         $this->assertFalse(StructuredField::parseBoolean('?0'));
         $this->assertNull(StructuredField::parseBoolean('1'));
+    }
+
+    public function testAppBrandWinsOverItsRuntimeInAnyOrder()
+    {
+        $useragent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0';
+
+        foreach ([
+            '"Chromium";v="132", "Microsoft Edge WebView2";v="132", "DuckDuckGo";v="132"',
+            '"DuckDuckGo";v="132", "Microsoft Edge WebView2";v="132", "Chromium";v="132"',
+        ] as $brands) {
+            $result = new Parser([ 'User-Agent' => $useragent, 'Sec-CH-UA' => $brands ]);
+            $this->assertEquals('DuckDuckGo 132 on Windows 10/11', $result->toString());
+        }
     }
 
     public function testHintsDoNotChangeAnotherEngine()

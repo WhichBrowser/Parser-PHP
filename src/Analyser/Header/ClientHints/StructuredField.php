@@ -43,8 +43,16 @@ class StructuredField
                 $params = self::parseParameters($input, $position);
                 $result[] = [ 'value' => $item, 'params' => $params ];
             } else {
-                /* Inner lists, tokens, numbers and byte sequences are not used by these headers */
-                while ($position < $length && $input[$position] != ',') {
+                /* Inner lists, tokens, numbers and byte sequences are not used by these headers: skip to the next comma outside a string */
+                $quoted = false;
+
+                while ($position < $length && ($quoted || $input[$position] != ',')) {
+                    if ($quoted && $input[$position] == '\\') {
+                        $position++;
+                    } elseif ($input[$position] == '"') {
+                        $quoted = !$quoted;
+                    }
+
                     $position++;
                 }
             }
