@@ -166,4 +166,49 @@ class ClientHintsTest extends TestCase
 
         $this->assertEquals('mobile', $result->device->type);
     }
+
+    private function architecture($hints)
+    {
+        $result = new Parser(array_merge([
+            'User-Agent'            => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Sec-CH-UA-Platform'    => '"Windows"',
+        ], $hints));
+
+        return $result->os->architecture;
+    }
+
+    public function testArchitecture()
+    {
+        $this->assertEquals('x86_64', $this->architecture([ 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-Bitness' => '"64"' ]));
+        $this->assertEquals('x86', $this->architecture([ 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-Bitness' => '"32"' ]));
+        $this->assertEquals('arm64', $this->architecture([ 'Sec-CH-UA-Arch' => '"arm"', 'Sec-CH-UA-Bitness' => '"64"' ]));
+        $this->assertEquals('arm', $this->architecture([ 'Sec-CH-UA-Arch' => '"arm"', 'Sec-CH-UA-Bitness' => '"32"' ]));
+    }
+
+    public function testArchitectureOfA32BitBrowserOn64BitWindows()
+    {
+        $this->assertEquals('x86_64', $this->architecture([ 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-Bitness' => '"32"', 'Sec-CH-UA-WoW64' => '?1' ]));
+    }
+
+    public function testArchitectureNeedsTheHints()
+    {
+        $this->assertNull($this->architecture([]));
+        $this->assertNull($this->architecture([ 'Sec-CH-UA-Arch' => '"x86"' ]));
+        $this->assertNull($this->architecture([ 'Sec-CH-UA-Arch' => '""', 'Sec-CH-UA-Bitness' => '""' ]));
+        $this->assertNull($this->architecture([ 'Sec-CH-UA-Arch' => '"mips"', 'Sec-CH-UA-Bitness' => '"64"' ]));
+        $this->assertNull($this->architecture([ 'Sec-CH-UA-Platform' => '"Linux"', 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-Bitness' => '"64"' ]));
+    }
+
+    public function testArchitectureIsNotInTheReadableString()
+    {
+        $result = new Parser([
+            'User-Agent'            => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Sec-CH-UA-Platform'    => '"Windows"',
+            'Sec-CH-UA-Arch'        => '"arm"',
+            'Sec-CH-UA-Bitness'     => '"64"',
+        ]);
+
+        $this->assertEquals('Chrome 140 on Windows 10/11', $result->toString());
+        $this->assertEquals('arm64', $result->toArray()['os']['architecture']);
+    }
 }

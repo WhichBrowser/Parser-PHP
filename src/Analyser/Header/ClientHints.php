@@ -67,6 +67,18 @@ class ClientHints
      * list can carry several, such as "Desktop", "XR" for Galaxy XR.
      */
 
+    /**
+     * Sec-CH-UA-Platform values and the operating system name the User-Agent analysis uses
+     */
+
+    const PLATFORMS = [
+        'Windows'   => 'Windows',
+        'macOS'     => 'OS X',
+        'Linux'     => 'Linux',
+        'Chrome OS' => 'Chrome OS',
+        'Android'   => 'Android',
+    ];
+
     const FORM_FACTORS = [
         'XR'            => Constants\DeviceType::HEADSET,
         'EInk'          => Constants\DeviceType::EREADER,
@@ -99,6 +111,7 @@ class ClientHints
 
         $this->detectBrowser();
         $this->detectOperatingSystem();
+        $this->detectArchitecture();
         $this->detectDevice();
     }
 
@@ -289,6 +302,46 @@ class ClientHints
 
         if ($platform == 'Android' && $os->name == 'Android' && preg_match('/Android 10; K\)/u', $this->useragent)) {
             $os->version = new Version([ 'value' => preg_replace('/(\.0)+$/', '', $version) ]);
+        }
+    }
+
+
+    /**
+     * Processor architecture of the operating system, from Sec-CH-UA-Arch, Sec-CH-UA-Bitness
+     * and Sec-CH-UA-WoW64. Chromium freezes the User-Agent at Win64; x64 on every Windows
+     * computer, so the architecture is only set from the hints, and only when the platform
+     * hint names the same operating system as the User-Agent. A 32-bit browser on 64-bit
+     * Windows reports WoW64, and the operating system is then x86_64.
+     */
+
+    private function detectArchitecture()
+    {
+        $platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
+
+        if (is_null($platform) || !isset(self::PLATFORMS[$platform]) || $this->data->os->name != self::PLATFORMS[$platform]) {
+            return;
+        }
+
+        $arch = StructuredField::parseString($this->getHint('sec-ch-ua-arch'));
+        $bitness = StructuredField::parseString($this->getHint('sec-ch-ua-bitness'));
+        $wow64 = StructuredField::parseBoolean($this->getHint('sec-ch-ua-wow64'));
+
+        if ($arch != 'x86' && $arch != 'arm') {
+            return;
+        }
+
+        $architecture = null;
+
+        if ($arch == 'x86' && $wow64 === true) {
+            $architecture = 'x86_64';
+        } elseif ($bitness == '64') {
+            $architecture = $arch == 'x86' ? 'x86_64' : 'arm64';
+        } elseif ($bitness == '32') {
+            $architecture = $arch;
+        }
+
+        if (!is_null($architecture)) {
+            $this->data->os->architecture = $architecture;
         }
     }
 
