@@ -94,6 +94,11 @@ function readDevices($json)
     return $devices;
 }
 
+function quote($value)
+{
+    return "'" . str_replace([ '\\', "'" ], [ '\\\\', "\\'" ], $value) . "'";
+}
+
 function removeGeneratedBlock($source)
 {
     $begin = strpos($source, BLOCK_BEGIN);
@@ -103,6 +108,11 @@ function removeGeneratedBlock($source)
     }
 
     $end = strpos($source, BLOCK_END, $begin);
+    if ($end === false) {
+        fwrite(STDERR, "The generated block in " . DATA_FILE . " has no end marker, fix the file by hand\n");
+        exit(1);
+    }
+
     return substr($source, 0, $begin) . substr($source, $end + strlen(BLOCK_END));
 }
 
@@ -144,8 +154,7 @@ foreach ($devices as $identifier => list($name, $type)) {
         continue;
     }
 
-    $key = "'" . $identifier . "'";
-    $lines .= '    ' . str_pad($key, 44) . "=> [ 'Apple', '" . $name . "', " . $type . " ],\n";
+    $lines .= '    ' . str_pad(quote($identifier), 44) . "=> [ 'Apple', " . quote($name) . ', ' . $type . " ],\n";
     $added[] = "{$identifier}: {$name}";
 }
 
