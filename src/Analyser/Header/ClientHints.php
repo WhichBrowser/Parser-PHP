@@ -81,6 +81,19 @@ class ClientHints
     ];
 
     /**
+     * Android ABIs, which Sec-CH-UA-Arch can list instead of an architecture, most preferred
+     * first, such as "[arm64-v8a, armeabi-v7a, armeabi]"
+     */
+
+    const ABIS = [
+        'arm64-v8a'     => 'arm64',
+        'armeabi-v7a'   => 'arm',
+        'armeabi'       => 'arm',
+        'x86_64'        => 'x86_64',
+        'x86'           => 'x86',
+    ];
+
+    /**
      * Sec-CH-UA-Form-Factors values and their device type, most specific first: a
      * list can carry several, such as "Desktop", "XR" for Galaxy XR.
      */
@@ -122,6 +135,7 @@ class ClientHints
 
         $this->detectBrowser();
         $this->detectOperatingSystem();
+        $this->detectArchitecture();
         $this->detectModel();
         $this->detectFormFactor();
     }
@@ -354,6 +368,56 @@ class ClientHints
 
         if ($this->platform == 'Android' && preg_match('/Android 10; K\)/u', $this->useragent)) {
             $os->version = new Version([ 'value' => preg_replace('/(\.0)+$/', '', $version) ]);
+        }
+    }
+
+
+    /**
+     * Processor architecture of the operating system, from Sec-CH-UA-Arch, Sec-CH-UA-Bitness
+     * and Sec-CH-UA-WoW64. Chromium freezes the User-Agent at Win64; x64 on every Windows
+     * computer, so the architecture is only set from the hints, and only when the platform
+     * hint names the same operating system as the User-Agent. A 32-bit browser on 64-bit
+     * Windows reports WoW64, and the operating system is then x86_64, whatever the bitness.
+     */
+
+    private function detectArchitecture()
+    {
+        if (!$this->platformMatches()) {
+            return;
+        }
+
+        $arch = strtolower(trim((string) StructuredField::parseString($this->getHint('sec-ch-ua-arch'))));
+        $bitness = StructuredField::parseString($this->getHint('sec-ch-ua-bitness'));
+        $wow64 = StructuredField::parseBoolean($this->getHint('sec-ch-ua-wow64'));
+
+        /* A list of Android ABIs names the architecture with its first, preferred, entry */
+
+        if (preg_match('/^\[([^,\]]*)/', $arch, $abiList)) {
+            $abi = trim($abiList[1]);
+
+            if (isset(self::ABIS[$abi])) {
+                $this->data->os->architecture = self::ABIS[$abi];
+            }
+
+            return;
+        }
+
+        if ($arch != 'x86' && $arch != 'arm') {
+            return;
+        }
+
+        $architecture = null;
+
+        if ($arch == 'x86' && $wow64 === true) {
+            $architecture = 'x86_64';
+        } elseif ($bitness == '64') {
+            $architecture = $arch == 'x86' ? 'x86_64' : 'arm64';
+        } elseif ($bitness == '32') {
+            $architecture = $arch;
+        }
+
+        if (!is_null($architecture)) {
+            $this->data->os->architecture = $architecture;
         }
     }
 
