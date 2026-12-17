@@ -99,6 +99,30 @@ class ClientHintsTest extends TestCase
         $this->assertEquals('Chrome 140 on Windows 10/11', $result->toString());
     }
 
+    public function testPlatformVersionOfWindows7KeepsWindows10()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Sec-CH-UA'                     => '"Chromium";v="140", "Google Chrome";v="140", "Not=A?Brand";v="24"',
+            'Sec-CH-UA-Platform'            => '"Windows"',
+            'Sec-CH-UA-Platform-Version'    => '"0.3.0"',
+        ]);
+
+        $this->assertEquals('Chrome 140 on Windows 10', $result->toString());
+    }
+
+    public function testMacVersionIsOnlySetOverTheFrozenVersion()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Macintosh; Intel Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Sec-CH-UA'                     => '"Chromium";v="140", "Google Chrome";v="140", "Not=A?Brand";v="24"',
+            'Sec-CH-UA-Platform'            => '"macOS"',
+            'Sec-CH-UA-Platform-Version'    => '"15.0.0"',
+        ]);
+
+        $this->assertEmpty($result->os->version);
+    }
+
     public function testHintsDoNotRenameAnIdentifiedBrowser()
     {
         $result = new Parser([

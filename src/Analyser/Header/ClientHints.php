@@ -66,6 +66,22 @@ class ClientHints
     const GENERIC = [ 'Chrome', 'Chromium', 'Edge' ];
 
     /**
+     * Sec-CH-UA-Platform values and the operating system name the User-Agent analysis uses.
+     * These are all the values MDN documents except "Unknown", which matches no operating
+     * system. Chrome on iOS runs on WebKit, so its hints never reach this analyser.
+     */
+
+    const PLATFORMS = [
+        'Android'       => 'Android',
+        'Chrome OS'     => 'Chrome OS',
+        'Chromium OS'   => 'Chrome OS',
+        'iOS'           => 'iOS',
+        'Linux'         => 'Linux',
+        'macOS'         => 'OS X',
+        'Windows'       => 'Windows',
+    ];
+
+    /**
      * Sec-CH-UA-Form-Factors values and their device type, most specific first: a
      * list can carry several, such as "Desktop", "XR" for Galaxy XR.
      */
@@ -80,23 +96,28 @@ class ClientHints
         'Desktop'       => Constants\DeviceType::DESKTOP,
     ];
 
+    /**
+     * A version number, such as the ones in Sec-CH-UA and Sec-CH-UA-Platform-Version
+     */
+
+    const VERSION = '/^[0-9]+(\.[0-9]+)*$/';
+
     private $data;
 
     private $hints;
 
     private $useragent;
 
+    private $platform;
+
     public function __construct($hints, &$data, $useragent = '')
     {
         $this->data =& $data;
         $this->hints = $hints;
         $this->useragent = (string) $useragent;
+        $this->platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
 
         if (!isset($this->data->engine->name) || $this->data->engine->name != 'Blink') {
-            return;
-        }
-
-        if ($this->data->device->type == Constants\DeviceType::BOT) {
             return;
         }
 
@@ -112,17 +133,27 @@ class ClientHints
     }
 
 
+    /**
+     * The major version, the part of a version number before the first dot
+     */
+
+    private function major($version)
+    {
+        return explode('.', (string) $version)[0];
+    }
+
+
     /* Browser name and version, from Sec-CH-UA and Sec-CH-UA-Full-Version-List */
 
     private function detectBrowser()
     {
         $brands = $this->parseBrands($this->getHint('sec-ch-ua'));
-        $full = $this->parseBrands($this->getHint('sec-ch-ua-full-version-list'));
+        $fullVersions = $this->parseBrands($this->getHint('sec-ch-ua-full-version-list'));
 
         $best = null;
 
         foreach (array_keys(self::BRANDS) as $brand) {
-            if (isset($brands[$brand]) || isset($full[$brand])) {
+            if (isset($brands[$brand]) || isset($fullVersions[$brand])) {
                 $best = $brand;
                 break;
             }
@@ -133,7 +164,7 @@ class ClientHints
         }
 
         $definition = self::BRANDS[$best];
-        $fullVersion = !empty($full[$best]) ? $full[$best] : $this->getFullVersion(isset($brands[$best]) ? $brands[$best] : '');
+        $fullVersion = !empty($fullVersions[$best]) ? $fullVersions[$best] : $this->getFullVersion(isset($brands[$best]) ? $brands[$best] : '');
         $version = !is_null($fullVersion) ? $fullVersion : (!empty($brands[$best]) ? $brands[$best] : null);
 
         if (isset($definition['using'])) {
@@ -151,15 +182,15 @@ class ClientHints
      * same release as the brand version.
      */
 
-    private function getFullVersion($significant)
+    private function getFullVersion($brandVersion)
     {
         $version = StructuredField::parseString($this->getHint('sec-ch-ua-full-version'));
 
-        if (is_null($version) || !preg_match('/^[0-9]+(\.[0-9]+)*$/', $version) || $significant === '') {
+        if (is_null($version) || !preg_match(self::VERSION, $version) || $brandVersion === '') {
             return null;
         }
 
-        if (explode('.', $version)[0] != explode('.', $significant)[0]) {
+        if ($this->major($version) != $this->major($brandVersion)) {
             return null;
         }
 
@@ -177,7 +208,7 @@ class ClientHints
             return;
         }
 
-        $major = !is_null($version) ? explode('.', $version)[0] : null;
+        $major = !is_null($version) ? $this->major($version) : null;
 
         $this->data->browser->reset();
         $this->data->browser->using = new Using([ 'name' => $name, 'version' => $major ? new Version([ 'value' => $major ]) : null ]);
@@ -214,7 +245,7 @@ class ClientHints
         /* A variant shares the version of the browser it is based on, which the User-Agent gives in more detail than Sec-CH-UA */
 
         if ($isVariant && !$isFullVersion && !is_null($version) && !empty($this->data->browser->version)) {
-            if (explode('.', $version)[0] == explode('.', (string) $this->data->browser->version->value)[0]) {
+            if ($this->major($version) == $this->major($this->data->browser->version->value)) {
                 $version = $this->data->browser->version->value;
             }
         }
@@ -234,26 +265,18 @@ class ClientHints
 
     /**
      * Replace a version from the User-Agent with the full version of the same release.
-     * Chromium reduces its version to MAJOR.0.0.0, which also hides the release channel.
+     * Chromium reduces its version to MAJOR.0.0.0.
      */
 
     private function refineVersion($version)
     {
         $current = $this->data->browser->version;
 
-        if (is_null($version) || is_null($current) || explode('.', $version)[0] != explode('.', (string) $current->value)[0]) {
+        if (is_null($version) || is_null($current) || $this->major($version) != $this->major($current->value)) {
             return;
         }
 
         $current->value = $version;
-
-        if ($this->data->browser->name == 'Chrome') {
-            $platform = $this->data->os->name == 'Android' ? 'mobile' : 'desktop';
-
-            if (Data\Chrome::getChannel($platform, $version) == 'beta') {
-                $this->data->browser->channel = 'Beta';
-            }
-        }
     }
 
 
@@ -272,7 +295,7 @@ class ClientHints
         foreach (StructuredField::parseList($header) as $item) {
             if (!isset($result[$item['value']])) {
                 $version = isset($item['params']['v']) && is_string($item['params']['v']) ? $item['params']['v'] : '';
-                $result[$item['value']] = preg_match('/^[0-9]+(\.[0-9]+)*$/', $version) ? $version : '';
+                $result[$item['value']] = preg_match(self::VERSION, $version) ? $version : '';
             }
         }
 
@@ -280,40 +303,56 @@ class ClientHints
     }
 
 
+    /**
+     * Whether Sec-CH-UA-Platform names the operating system the User-Agent analysis found,
+     * and, when a platform is given, whether it is that platform
+     */
+
+    private function platformMatches($platform = null)
+    {
+        if (is_null($this->platform) || !isset(self::PLATFORMS[$this->platform])) {
+            return false;
+        }
+
+        if (!is_null($platform) && $this->platform !== $platform) {
+            return false;
+        }
+
+        return isset($this->data->os->name) && $this->data->os->name == self::PLATFORMS[$this->platform];
+    }
+
+
     /* Operating system version, from Sec-CH-UA-Platform and Sec-CH-UA-Platform-Version */
 
     private function detectOperatingSystem()
     {
-        $platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
         $version = StructuredField::parseString($this->getHint('sec-ch-ua-platform-version'));
 
-        if (is_null($platform) || is_null($version) || !preg_match('/^[0-9]+(\.[0-9]+)*$/', $version)) {
+        if (!$this->platformMatches() || is_null($version) || !preg_match(self::VERSION, $version)) {
             return;
         }
 
         $os = $this->data->os;
 
-        /* Windows reports the Windows.Foundation.UniversalApiContract version: 1 to 10 is Windows 10, 13 and up is Windows 11 */
+        /*
+         * Windows reports the Windows.Foundation.UniversalApiContract version: 13 and up is
+         * Windows 11, 1 to 10 is Windows 10. 0 is Windows 7, 8 or 8.1, which a browser that
+         * sends Windows NT 10.0 does not identify, so it keeps the Windows 10 the User-Agent gives.
+         */
 
-        if ($platform == 'Windows' && $os->name == 'Windows' && !empty($os->version) && $os->version->value == '10.0') {
-            $major = intval(explode('.', $version)[0]);
-
-            if ($major >= 13) {
-                $os->version = new Version([ 'value' => '10.0', 'alias' => '11' ]);
-            } elseif ($major >= 1) {
-                $os->version = new Version([ 'value' => '10.0', 'alias' => '10' ]);
-            }
+        if ($this->platform == 'Windows' && !empty($os->version) && $os->version->value == '10.0') {
+            $os->version = new Version([ 'value' => '10.0', 'alias' => intval($this->major($version)) >= 13 ? '11' : '10' ]);
         }
 
         /* Chromium freezes macOS at 10.15.7 */
 
-        if ($platform == 'macOS' && $os->name == 'OS X' && (empty($os->version) || $os->version->value == '10.15.7')) {
+        if ($this->platform == 'macOS' && !empty($os->version) && $os->version->value == '10.15.7') {
             $os->version = new Version([ 'value' => $version, 'details' => 2 ]);
         }
 
         /* Chromium freezes Android at 10 in the reduced User-Agent, together with the model K */
 
-        if ($platform == 'Android' && $os->name == 'Android' && preg_match('/Android 10; K\)/u', $this->useragent)) {
+        if ($this->platform == 'Android' && preg_match('/Android 10; K\)/u', $this->useragent)) {
             $os->version = new Version([ 'value' => preg_replace('/(\.0)+$/', '', $version) ]);
         }
     }
