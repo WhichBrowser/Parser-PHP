@@ -108,7 +108,7 @@ Chromium based browsers reduce their useragent string and send the details in th
 header('Accept-CH: Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform-Version, Sec-CH-UA-Model, Sec-CH-UA-Form-Factors, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-WoW64');
 ```
 
-The browser then sends these hints with the following requests. Without the platform version, Windows NT 10.0 is reported as Windows 10/11 for browsers released after Windows 11, because their useragent string is the same on both.
+The browser then sends these hints with the following requests. Without the platform version, Windows NT 10.0 is reported as Windows 10/11, because the useragent string is the same on both, for Chrome 94 and Firefox 93 and later: the versions that were current when Windows 11 came out in October 2021. Older versions are reported as Windows 10. They can run on Windows 11 too if they were never updated, so this is a guess, but most of them run on the Windows 10 they were installed on.
 
 
 The variable `$result` now contains an object which you can query for information. There are various ways to access the information.

@@ -3,6 +3,8 @@ namespace WhichBrowserTest;
 
 use PHPUnit\Framework\TestCase;
 use WhichBrowser\Parser;
+use WhichBrowser\Model\Main;
+use WhichBrowser\Analyser\Header\ClientHints;
 use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
 
 /**
@@ -99,6 +101,30 @@ class ClientHintsTest extends TestCase
         $this->assertEquals('Chrome 140 on Windows 10/11', $result->toString());
     }
 
+    public function testPlatformVersionOfWindows7KeepsWindows10()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Sec-CH-UA'                     => '"Chromium";v="140", "Google Chrome";v="140", "Not=A?Brand";v="24"',
+            'Sec-CH-UA-Platform'            => '"Windows"',
+            'Sec-CH-UA-Platform-Version'    => '"0.3.0"',
+        ]);
+
+        $this->assertEquals('Chrome 140 on Windows 10', $result->toString());
+    }
+
+    public function testMacVersionIsOnlySetOverTheFrozenVersion()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Macintosh; Intel Mac OS X) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+            'Sec-CH-UA'                     => '"Chromium";v="140", "Google Chrome";v="140", "Not=A?Brand";v="24"',
+            'Sec-CH-UA-Platform'            => '"macOS"',
+            'Sec-CH-UA-Platform-Version'    => '"15.0.0"',
+        ]);
+
+        $this->assertEmpty($result->os->version);
+    }
+
     public function testHintsDoNotRenameAnIdentifiedBrowser()
     {
         $result = new Parser([
@@ -155,6 +181,33 @@ class ClientHintsTest extends TestCase
 
             $this->assertEquals('headset', $result->device->type);
         }
+    }
+
+    public function testFormFactorKeepsTheManufacturerAndModel()
+    {
+        $data = new Main();
+        $data->engine->name = 'Blink';
+        $data->device->type = 'desktop';
+        $data->device->manufacturer = 'Lenovo';
+        $data->device->model = 'ThinkPad X13';
+
+        new ClientHints([ 'sec-ch-ua-form-factors' => '"Tablet"' ], $data);
+
+        $this->assertEquals('tablet', $data->device->type);
+        $this->assertEquals('Lenovo', $data->device->manufacturer);
+        $this->assertEquals('ThinkPad X13', $data->device->model);
+    }
+
+    public function testFormFactorDropsTheSamsungDexGuessForAnotherFormFactorOnly()
+    {
+        $useragent = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/29.0 Chrome/136.0.0.0 Safari/537.36';
+
+        $headset = new Parser([ 'User-Agent' => $useragent, 'Sec-CH-UA-Form-Factors' => '"XR"' ]);
+        $this->assertEquals('Samsung Internet 29.0 on Android', $headset->toString());
+        $this->assertEquals('headset', $headset->device->type);
+
+        $desktop = new Parser([ 'User-Agent' => $useragent, 'Sec-CH-UA-Form-Factors' => '"Desktop"' ]);
+        $this->assertEquals('Samsung Internet 29.0 on a Samsung DeX running Android', $desktop->toString());
     }
 
     public function testFormFactorDoesNotReplaceAMobileType()
