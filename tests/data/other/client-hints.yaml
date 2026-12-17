@@ -1,11 +1,11 @@
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', Sec-CH-UA: '"Brave";v="155", "Chromium";v="155", "Not(A:Brand";v="24"', Sec-CH-UA-Mobile: '?0', Sec-CH-UA-Platform: '"Windows"' }
     readable: 'Brave 155 on Windows 10/11'
-    result: { browser: { name: Brave, version: '155', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+    result: { browser: { name: Brave, family: { name: Chrome, version: 155 }, version: '155', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36', Sec-CH-UA: '"Chromium";v="116", "Not)A;Brand";v="24", "Brave";v="116"', Sec-CH-UA-Mobile: '?0', Sec-CH-UA-Platform: '"Linux"' }
     readable: 'Brave 116 on Linux'
-    result: { browser: { name: Brave, version: '116', type: browser }, engine: { name: Blink }, os: { name: Linux }, device: { type: desktop } }
+    result: { browser: { name: Brave, family: { name: Chrome, version: 116 }, version: '116', type: browser }, engine: { name: Blink }, os: { name: Linux }, device: { type: desktop } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', Sec-Ch-Ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Full-Version: '"140.0.7339.128"', Sec-Ch-Ua-Arch: '"x86"', Sec-Ch-Ua-Platform: '"Windows"', Sec-Ch-Ua-Platform-Version: '"10.0.0"', Sec-Ch-Ua-Model: '""', Sec-Ch-Ua-Bitness: '"64"', Sec-Ch-Ua-Full-Version-List: '"Chromium";v="140.0.7339.128", "Not=A?Brand";v="24.0.0.0", "Google Chrome";v="140.0.7339.128"' }
     readable: 'Chrome 140 on Windows 10'
@@ -41,15 +41,15 @@
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0', Sec-Ch-Ua: '"Chromium";v="132", "DuckDuckGo";v="132", "Not A(Brand";v="8"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
     readable: 'DuckDuckGo 132 on Windows 10/11'
-    result: { browser: { name: DuckDuckGo, version: '132', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+    result: { browser: { name: DuckDuckGo, family: { name: Chrome, version: 132 }, version: '132', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36 OPR/109.0.0.0', Sec-Ch-Ua: '"Opera GX";v="109", "Not:A-Brand";v="8", "Chromium";v="123"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
     readable: 'Opera GX 109.0 on Windows 10/11'
-    result: { browser: { name: 'Opera GX', version: '109.0', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+    result: { browser: { name: 'Opera GX', family: { name: Chrome, version: 123 }, version: '109.0', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.5112.102 Safari/537.36 OPR/90.0.4480.117', Sec-Ch-Ua: '" Not A;Brand";v="99", "Chromium";v="104", "Opera GX";v="90"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
     readable: 'Opera GX 90.0 on Windows 10/11'
-    result: { browser: { name: 'Opera GX', version: '90.0', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+    result: { browser: { name: 'Opera GX', family: { name: Chrome, version: 104 }, version: '90.0', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 YaBrowser/26.3.0.0 Safari/537.36', sec-ch-ua: '"Not(A:Brand";v="8", "Chromium";v="144", "YaBrowser";v="26.3", "Yowser";v="2.5"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"Windows"' }
     readable: 'Yandex Browser 26.3 on Windows 10/11'
@@ -65,7 +65,7 @@
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', sec-ch-ua: '"Google Chrome";v="142", "Vivaldi";v="7.7", "Chromium";v="142", "Not_A Brand";v="99"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"Windows"' }
     readable: 'Vivaldi 7.7 on Windows 10/11'
-    result: { browser: { name: Vivaldi, version: '7.7', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+    result: { browser: { name: Vivaldi, family: { name: Chrome, version: 142 }, version: '7.7', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
 -
     headers: 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
     readable: 'Chrome 140 on Windows 10/11'
@@ -90,3 +90,7 @@
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36', Sec-Ch-Ua: '"Chromium";v="138", "Supermium";v="138", "Not_A Brand";v="99"', Sec-Ch-Ua-Arch: '"x86"', Sec-Ch-Ua-Bitness: '"32"', Sec-Ch-Ua-Form-Factors: '"Desktop"', Sec-Ch-Ua-Full-Version: '"138.0.7204.295"', Sec-Ch-Ua-Full-Version-List: '"Chromium";v="138.0.7204.295", "Supermium";v="138.0.7204.295", "Not_A Brand";v="99.0.0.0"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Model: '""', Sec-Ch-Ua-Platform: '"Windows"', Sec-Ch-Ua-Platform-Version: '"0"', Sec-Ch-Ua-Wow64: '?0' }
     readable: 'Chrome 138 on Windows 10'
     result: { browser: { name: Chrome, version: '138', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: '10' }, architecture: x86 }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', Sec-CH-UA: '"Brave";v="155", "Chromium";v="155", "Not(A:Brand";v="24"', Sec-CH-UA-Mobile: '?0', Sec-CH-UA-Platform: '"macOS"' }
+    readable: 'Brave 155 on macOS'
+    result: { browser: { name: Brave, family: { name: Chrome, version: 155 }, version: '155', type: browser }, engine: { name: Blink }, os: { name: 'OS X', alias: macOS }, device: { type: desktop, manufacturer: Apple, model: Macintosh } }
