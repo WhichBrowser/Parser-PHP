@@ -4,7 +4,6 @@ namespace WhichBrowser\Analyser\Header;
 
 use WhichBrowser\Constants;
 use WhichBrowser\Data;
-use WhichBrowser\Model\Device;
 use WhichBrowser\Model\Using;
 use WhichBrowser\Model\Version;
 use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
@@ -123,7 +122,8 @@ class ClientHints
 
         $this->detectBrowser();
         $this->detectOperatingSystem();
-        $this->detectDevice();
+        $this->detectModel();
+        $this->detectFormFactor();
     }
 
 
@@ -358,27 +358,17 @@ class ClientHints
     }
 
 
-    /* Device model, from Sec-CH-UA-Model, and device type, from Sec-CH-UA-Form-Factors */
-
-    private function detectDevice()
-    {
-        $this->detectModel();
-        $this->detectFormFactor();
-    }
-
-
     /**
-     * Chromium replaces the Android model with K in its reduced User-Agent, and sends it
+     * Device model, from Sec-CH-UA-Model. Chromium replaces the Android model with K in its reduced User-Agent, and sends it
      * in Sec-CH-UA-Model. The model goes through the device database, like a model in
      * the User-Agent, and is shown as it is if the database does not know it.
      */
 
     private function detectModel()
     {
-        $platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
         $model = StructuredField::parseString($this->getHint('sec-ch-ua-model'));
 
-        if ($platform != 'Android' || $this->data->os->name != 'Android' || is_null($model) || trim($model) === '') {
+        if (!$this->platformMatches('Android') || is_null($model) || trim($model) === '') {
             return;
         }
 
@@ -401,9 +391,10 @@ class ClientHints
 
 
     /**
-     * Chromium sends the same desktop-class User-Agent for desktops, large tablets, Samsung
-     * DeX and headsets, so the form factor replaces a desktop type. A type the User-Agent
-     * states otherwise stays.
+     * Device type, from Sec-CH-UA-Form-Factors. Chromium sends the same desktop-class
+     * User-Agent for desktops, large tablets, Samsung DeX and headsets, so the form factor
+     * replaces a desktop or missing type, and keeps the manufacturer and model. A type the
+     * User-Agent states otherwise stays.
      */
 
     private function detectFormFactor()
@@ -431,6 +422,12 @@ class ClientHints
             return;
         }
 
-        $this->data->device = new Device([ 'type' => $type ]);
+        /* Samsung Internet guesses Samsung DeX from its desktop-class User-Agent, which another form factor rules out */
+
+        if ($this->data->device->manufacturer == 'Samsung' && $this->data->device->model == 'DeX') {
+            $this->data->device->reset();
+        }
+
+        $this->data->device->type = $type;
     }
 }
