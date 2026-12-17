@@ -19788,8 +19788,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'A08S'                                      => [ 'Abocom', 'A08SM' ],
 
-    'Aborder 2K Android TV'                     => [ 'Aborder', 'Tanzania' ],
-    'Aborder 4K Android TV'                     => [ 'Aborder', 'Tanzania' ],
+    'Aborder 2K Android TV'                     => [ 'Aborder', 'Tanzania', DeviceType::TELEVISION ],
+    'Aborder 4K Android TV'                     => [ 'Aborder', 'Tanzania', DeviceType::TELEVISION ],
 
     'abxylute one EEA'                          => [ 'abxylute', 'one' ],
 
@@ -19979,7 +19979,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'KidsTab3 EEA'                              => [ 'Achate', 'KidsTab3', DeviceType::TABLET ],
 
-    'ACONATIC AndroidTV'                        => [ 'Aconatic', '55US800AN' ],
+    'ACONATIC AndroidTV'                        => [ 'Aconatic', '55US800AN', DeviceType::TELEVISION ],
 
     'ALIGATOR S4080'                            => [ 'Adart', 'ALIGATOR S4080 Duo' ],
     'ALIGATOR S5060'                            => [ 'Adart', 'S5060 Duo' ],
@@ -20138,8 +20138,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Air8X-EEA'                                 => [ 'Airstandard', 'Air8X' ],
 
     'hsw4026atl'                                => [ 'Airtel', 'XStream Smart Box' ],
-    'XstreamIPTV1-VT'                           => [ 'Airtel', 'XstreamIPTV1' ],
-    'XstreamIPTV4-VT'                           => [ 'Airtel', 'XstreamIPTV4' ],
+    'XstreamIPTV1-VT'                           => [ 'Airtel', 'XstreamIPTV1', DeviceType::TELEVISION ],
+    'XstreamIPTV4-VT'                           => [ 'Airtel', 'XstreamIPTV4', DeviceType::TELEVISION ],
     'XStream Smart Box 001'                     => [ 'Airtel', 'XStream Smart Box' ],
 
     'AWPP101AK'                                 => [ 'Aiwa', 'AWPP101AW' ],
@@ -20156,7 +20156,7 @@ DeviceModels::$ANDROID_MODELS = [
     'MD1063'                                    => [ 'AKAI', 'MD1063' ],
     'SP5504G'                                   => [ 'AKAI', 'SP5504G' ],
 
-    'AkinoTV'                                   => [ 'Akino', 'IN-32SE9' ],
+    'AkinoTV'                                   => [ 'Akino', 'IN-32SE9', DeviceType::TELEVISION ],
 
     '562'                                       => [ 'Alcatel', 'TCL 562' ],
     '4014E'                                     => [ 'Alcatel', 'PIXI3(4)' ],
@@ -20621,9 +20621,9 @@ DeviceModels::$ANDROID_MODELS = [
     'Allview 2K TV'                             => [ 'Allview', '2K TV', DeviceType::TELEVISION ],
     'ALLVIEW 4K Android TV'                     => [ 'Allview', '4K Android TV', DeviceType::TELEVISION ],
     'ALLVIEW 4K TV'                             => [ 'Allview', '4K TV', DeviceType::TELEVISION ],
-    'ALLVIEW eplay 2KTV'                        => [ 'Allview', 'eplay 2KTV' ],
-    'ALLVIEW eplay 4KTV'                        => [ 'Allview', 'eplay 4KTV' ],
-    'ALLVIEW eplay 4KTV FF'                     => [ 'Allview', 'eplay 4KTV FF' ],
+    'ALLVIEW eplay 2KTV'                        => [ 'Allview', 'eplay 2KTV', DeviceType::TELEVISION ],
+    'ALLVIEW eplay 4KTV'                        => [ 'Allview', 'eplay 4KTV', DeviceType::TELEVISION ],
+    'ALLVIEW eplay 4KTV FF'                     => [ 'Allview', 'eplay 4KTV FF', DeviceType::TELEVISION ],
     'AX501Q'                                    => [ 'Allview', 'AX501Q' ],
     'AX502'                                     => [ 'Allview', 'AX502' ],
     'AX503'                                     => [ 'Allview', 'AX503' ],
@@ -20742,10 +20742,10 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Amigo7'                                    => [ 'Aminocom', 'Amigo' ],
     'Amino SBCTV'                               => [ 'Aminocom', 'Amigo7x3SBC' ],
-    'GO Android TV Box'                         => [ 'Aminocom', 'Amigo7xGM' ],
+    'GO Android TV Box'                         => [ 'Aminocom', 'Amigo7xGM', DeviceType::TELEVISION ],
     'IPA-1104HDH-01'                            => [ 'Aminocom', 'eSTREAM4K' ],
 
-    'ampliaTV'                                  => [ 'Ampila', 'sti6160d327' ],
+    'ampliaTV'                                  => [ 'Ampila', 'sti6160d327', DeviceType::TELEVISION ],
 
     'MD1001'                                    => [ 'AMTC', 'MD1001 Tablet', DeviceType::TABLET ],
 
@@ -20834,9 +20834,9 @@ DeviceModels::$ANDROID_MODELS = [
     'FA1569T'                                   => [ 'Apolosign', 'DigitalSignage' ],
     'NW1495T EEA'                               => [ 'Apolosign', 'elcnw tablet', DeviceType::TABLET ],
     'rk3576 u'                                  => [ 'Apolosign', 'AndroidSmartDisplay' ],
-    'StandMe'                                   => [ 'Apolosign', 'PortableTVSW3299TFHD' ],
-    'SW3299T'                                   => [ 'Apolosign', 'PortableTV' ],
-    'SW3299T-4K'                                => [ 'Apolosign', 'PortableTV' ],
+    'StandMe'                                   => [ 'Apolosign', 'PortableTVSW3299TFHD', DeviceType::TELEVISION ],
+    'SW3299T'                                   => [ 'Apolosign', 'PortableTV', DeviceType::TELEVISION ],
+    'SW3299T-4K'                                => [ 'Apolosign', 'PortableTV', DeviceType::TELEVISION ],
 
     'Aprix Phat6'                               => [ 'Aprix', 'Phat6' ],
     'Aprix Tab64'                               => [ 'Aprix', 'Tab64', DeviceType::TABLET ],
@@ -20848,7 +20848,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Tab X2'                                    => [ 'Aprix', 'Tab X2', DeviceType::TABLET ],
     'TabX4'                                     => [ 'Aprix', 'TabX4', DeviceType::TABLET ],
 
-    'AQUA Android TV 2K'                        => [ 'Aqua', 'APAC' ],
+    'AQUA Android TV 2K'                        => [ 'Aqua', 'APAC', DeviceType::TELEVISION ],
 
     'arcelik uhd powermax at'                   => [ 'Arcelik', 'B55L 9682 5AS' ],
 
@@ -20954,8 +20954,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Benefit M551'                              => [ 'Ark', 'Bebefit M551' ],
 
-    'ARRQW FHD Android TV'                      => [ 'ARRQW', 'Saudi Arabia' ],
-    'ARRQW UHD Android TV'                      => [ 'ARRQW', 'Saudi Arabia' ],
+    'ARRQW FHD Android TV'                      => [ 'ARRQW', 'Saudi Arabia', DeviceType::TELEVISION ],
+    'ARRQW UHD Android TV'                      => [ 'ARRQW', 'Saudi Arabia', DeviceType::TELEVISION ],
 
     'GAP'                                       => [ 'Artel', 'GAPYOQ' ],
 
@@ -20982,10 +20982,10 @@ DeviceModels::$ANDROID_MODELS = [
 
     'RAVOZ R7'                                  => [ 'Ashtel', 'RAVOZ Z7' ],
 
-    'ASTECH FHD Android TV'                     => [ 'ASTECH', 'Senegal' ],
-    'ASTECH UHD Android TV'                     => [ 'ASTECH', 'Senegal' ],
+    'ASTECH FHD Android TV'                     => [ 'ASTECH', 'Senegal', DeviceType::TELEVISION ],
+    'ASTECH UHD Android TV'                     => [ 'ASTECH', 'Senegal', DeviceType::TELEVISION ],
 
-    'ASTEX JT Google TV'                        => [ 'ASTEX', 'KKRTK2851FJTGTV ASTEX' ],
+    'ASTEX JT Google TV'                        => [ 'ASTEX', 'KKRTK2851FJTGTV ASTEX', DeviceType::TELEVISION ],
 
     'A912'                                      => [ 'AstroQueo', 'polaris wifionly' ],
 
@@ -21041,7 +21041,7 @@ DeviceModels::$ANDROID_MODELS = [
     'ZC600KL'                                   => [ 'Asus', 'ZenFone 5 Lite (ZC600KL)' ],
     'ZE620KL'                                   => [ 'Asus', 'ZenFone 5 (ZE620KL)' ],
     'Zenbo'                                     => [ 'Asus', 'Zenbo' ],
-    'ZenWatch 3'                                => [ 'Asus', 'ZenWatch 3' ],
+    'ZenWatch 3'                                => [ 'Asus', 'ZenWatch 3', DeviceType::WATCH ],
     'ZS590KS'                                   => [ 'Asus', 'Zenfone 8' ],
     'ZS600KL'                                   => [ 'Asus', 'ROG Phone' ],
     'ZS620KL'                                   => [ 'Asus', 'ZenFone 5Z (ZS620KL) (WW) / 5Z (ZS621KL) (IN)' ],
@@ -21313,8 +21313,8 @@ DeviceModels::$ANDROID_MODELS = [
     'ATAB10-1224'                               => [ 'Bauhn', 'ATAB10-1224', DeviceType::TABLET ],
     'BAUHN 2K Android TV'                       => [ 'Bauhn', '2K Android TV', DeviceType::TELEVISION ],
     'BAUHN 4K Android TV'                       => [ 'Bauhn', '4K Android TV', DeviceType::TELEVISION ],
-    'BAUHN4KAndroidTV'                          => [ 'Bauhn', 'BAUHN4KAndroidTV' ],
-    'Bauhn Android TV 2K'                       => [ 'Bauhn', 'Australia' ],
+    'BAUHN4KAndroidTV'                          => [ 'Bauhn', 'BAUHN4KAndroidTV', DeviceType::TELEVISION ],
+    'Bauhn Android TV 2K'                       => [ 'Bauhn', 'Australia', DeviceType::TELEVISION ],
     'Tempo Android TV'                          => [ 'Bauhn', 'Tempo Android TV', DeviceType::TELEVISION ],
 
     'Becrypt Indigo 430'                        => [ 'Becrypt', 'Convex 430' ],
@@ -21368,7 +21368,7 @@ DeviceModels::$ANDROID_MODELS = [
     'B505'                                      => [ 'BenQ', 'B505' ],
     'B506 TW'                                   => [ 'BenQ', 'B506' ],
     'BenQ A3c'                                  => [ 'BenQ', 'A3c' ],
-    'BENQANDROIDTV'                             => [ 'BenQ', 'laoshan BenQ' ],
+    'BENQANDROIDTV'                             => [ 'BenQ', 'laoshan BenQ', DeviceType::TELEVISION ],
     'BenQ Digital Signage 04'                   => [ 'BenQ', 'Digital Signage 04' ],
     'BenQ F55'                                  => [ 'BenQ', 'F55' ],
     'BenQ F55J'                                 => [ 'BenQ', 'F55J' ],
@@ -21679,19 +21679,19 @@ DeviceModels::$ANDROID_MODELS = [
     '2K Blaupunkt Google TV'                    => [ 'Blaupunkt', '2K Blaupunkt Google TV', DeviceType::TELEVISION ],
     '4K Blaupunkt Google TV'                    => [ 'Blaupunkt', '4K Blaupunkt Google TV', DeviceType::TELEVISION ],
     'A-STREAM'                                  => [ 'Blaupunkt', 'A-STREAM' ],
-    'AQUOS-TVE19I'                              => [ 'Blaupunkt', 'AQUOS-TVE19I' ],
+    'AQUOS-TVE19I'                              => [ 'Blaupunkt', 'AQUOS-TVE19I', DeviceType::TELEVISION ],
     'Atlantis A10 G403'                         => [ 'Blaupunkt', 'Atlantis A10 G403' ],
     'B-STREAM'                                  => [ 'Blaupunkt', 'B-STREAM' ],
-    'BATV10'                                    => [ 'Blaupunkt', 'BATV10' ],
-    'BLAU-TVE19H'                               => [ 'Blaupunkt', 'BLAU-TVE19H' ],
-    'BLAU-TVE19I'                               => [ 'Blaupunkt', 'BLAU-TVE19I' ],
+    'BATV10'                                    => [ 'Blaupunkt', 'BATV10', DeviceType::TELEVISION ],
+    'BLAU-TVE19H'                               => [ 'Blaupunkt', 'BLAU-TVE19H', DeviceType::TELEVISION ],
+    'BLAU-TVE19I'                               => [ 'Blaupunkt', 'BLAU-TVE19I', DeviceType::TELEVISION ],
     'Blaupunkt 2K Google TV'                    => [ 'Blaupunkt', '2K Google TV', DeviceType::TELEVISION ],
     'BLAUPUNKT 2K TV'                           => [ 'Blaupunkt', '2K TV', DeviceType::TELEVISION ],
-    'Blaupunkt 2KTV'                            => [ 'Blaupunkt', '2KTV' ],
+    'Blaupunkt 2KTV'                            => [ 'Blaupunkt', '2KTV', DeviceType::TELEVISION ],
     'Blaupunkt 4K Google TV'                    => [ 'Blaupunkt', '4K Google TV', DeviceType::TELEVISION ],
     'BLAUPUNKT 4K TV'                           => [ 'Blaupunkt', '4K TV', DeviceType::TELEVISION ],
-    'Blaupunkt 4K UHDTV'                        => [ 'Blaupunkt', '4K UHDTV' ],
-    'BLAUPUNKT Android TV 2K'                   => [ 'Blaupunkt', 'Czech/Ukraine/Russia' ],
+    'Blaupunkt 4K UHDTV'                        => [ 'Blaupunkt', '4K UHDTV', DeviceType::TELEVISION ],
+    'BLAUPUNKT Android TV 2K'                   => [ 'Blaupunkt', 'Czech/Ukraine/Russia', DeviceType::TELEVISION ],
     'BLAUPUNKT EU 2K Android TV'                => [ 'Blaupunkt', 'EU 2K Android TV', DeviceType::TELEVISION ],
     'BLAUPUNKT EU 4K Android TV'                => [ 'Blaupunkt', 'EU 4K Android TV', DeviceType::TELEVISION ],
     'BLAUPUNKT FHD Android TV'                  => [ 'Blaupunkt', 'FHD Android TV', DeviceType::TELEVISION ],
@@ -21706,21 +21706,21 @@ DeviceModels::$ANDROID_MODELS = [
     'Blaupunkt SM 05'                           => [ 'Blaupunkt', 'SM 05' ],
     'Blaupunkt Smart TV'                        => [ 'Blaupunkt', 'Smart TV', DeviceType::TELEVISION ],
     'Blaupunkt TX60'                            => [ 'Blaupunkt', 'TX60' ],
-    'BP 2K Android TV'                          => [ 'Blaupunkt', 'BLAUPUNKT2K' ],
+    'BP 2K Android TV'                          => [ 'Blaupunkt', 'BLAUPUNKT2K', DeviceType::TELEVISION ],
     'BP 4K Android TV'                          => [ 'Blaupunkt', 'BP 4K Android TV', DeviceType::TELEVISION ],
     'BP 6008'                                   => [ 'Blaupunkt', 'BP 6008' ],
     'BP 6010'                                   => [ 'Blaupunkt', 'BP 6010' ],
     'BP 6108'                                   => [ 'Blaupunkt', 'BP 6108' ],
     'BP 6110'                                   => [ 'Blaupunkt', 'BP 6110' ],
     'BP Android TV'                             => [ 'Blaupunkt', 'BP Android TV', DeviceType::TELEVISION ],
-    'BP Android TV 2K'                          => [ 'Blaupunkt', 'Australia' ],
-    'BP Smart TV'                               => [ 'Blaupunkt', 'North America, Central America' ],
+    'BP Android TV 2K'                          => [ 'Blaupunkt', 'Australia', DeviceType::TELEVISION ],
+    'BP Smart TV'                               => [ 'Blaupunkt', 'North America, Central America', DeviceType::TELEVISION ],
     'BP T6108X'                                 => [ 'Blaupunkt', 'BP T6108X' ],
     'BP T6110X'                                 => [ 'Blaupunkt', 'BP T6110X' ],
     'Discovery A10 302'                         => [ 'Blaupunkt', 'Discovery A10 302' ],
     'Guardian'                                  => [ 'Blaupunkt', 'Guardian' ],
     'Kansas City 150'                           => [ 'Blaupunkt', 'Kansas City 150' ],
-    'MP3-A 2K TV'                               => [ 'Blaupunkt', 'MP3TV' ],
+    'MP3-A 2K TV'                               => [ 'Blaupunkt', 'MP3TV', DeviceType::TELEVISION ],
     'MP3-A 4K TV'                               => [ 'Blaupunkt', 'MP3-A 4K TV', DeviceType::TELEVISION ],
     'OT16'                                      => [ 'Blaupunkt', 'OT16' ],
     'OT19'                                      => [ 'Blaupunkt', 'OT19' ],
@@ -22193,7 +22193,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Jive'                                      => [ 'Boost', 'Pulse Jive' ],
 
     'Bouygtel4K'                                => [ 'Bouygues Telecom', 'Bbox Brooklyn 4K' ],
-    'BouygtelTV'                                => [ 'Bouygues Telecom', 'Bbox Miami' ],
+    'BouygtelTV'                                => [ 'Bouygues Telecom', 'Bbox Miami', DeviceType::TELEVISION ],
 
     'PC MODULE'                                 => [ 'BOXLIGHT', 'ProColor PcMod i5 14 1' ],
 
@@ -22307,7 +22307,7 @@ DeviceModels::$ANDROID_MODELS = [
     'BrioTouch'                                 => [ 'Briotouch', 'IFP ADPM' ],
     'BrioTouch BR'                              => [ 'Briotouch', 'Interactive Flat Panel ADPM' ],
 
-    'IMTM4000RA'                                => [ 'Brisanet', 'brisaboxTV' ],
+    'IMTM4000RA'                                => [ 'Brisanet', 'brisaboxTV', DeviceType::TELEVISION ],
 
     'BT Home SmartPhone S II'                   => [ 'British Telecom', 'HomeSmartphone d800' ],
     'E81'                                       => [ 'British Telecom', 'BT Home SmartPhone III' ],
@@ -22325,11 +22325,11 @@ DeviceModels::$ANDROID_MODELS = [
 
     'LKT HUB'                                   => [ 'BTOUCH', 'HUB 2' ],
 
-    'DIW253V'                                   => [ 'BudgetThuis', 'BTV' ],
+    'DIW253V'                                   => [ 'BudgetThuis', 'BTV', DeviceType::TELEVISION ],
 
-    'AQUOS-TVE19L'                              => [ 'Bush', 'AQUOS-TVE19L' ],
-    'BUSH-TVE19L'                               => [ 'Bush', 'TVE19L' ],
-    'BUSH-TVE19N'                               => [ 'Bush', 'TVE19N' ],
+    'AQUOS-TVE19L'                              => [ 'Bush', 'AQUOS-TVE19L', DeviceType::TELEVISION ],
+    'BUSH-TVE19L'                               => [ 'Bush', 'TVE19L', DeviceType::TELEVISION ],
+    'BUSH-TVE19N'                               => [ 'Bush', 'TVE19N', DeviceType::TELEVISION ],
     'Bush10Nou'                                 => [ 'Bush', 'Bush10Nou' ],
     'Bush Spira B2 7 tablet'                    => [ 'Bush', 'Spira B2 7 tablet', DeviceType::TABLET ],
     'Bush Spira B2 10 tablet'                   => [ 'Bush', 'Spira B2 10 tablet', DeviceType::TABLET ],
@@ -22373,8 +22373,8 @@ DeviceModels::$ANDROID_MODELS = [
     'AiPlus4KMY'                                => [ 'CAIXUN', 'Malaysia' ],
     'Aipro4K'                                   => [ 'CAIXUN', 'South of America' ],
     'AOW4KMCTV'                                 => [ 'CAIXUN', 'Columbia' ],
-    'Apollo Pro4K TV'                           => [ 'CAIXUN', 'South of America' ],
-    'DWsummus 4K SMART TV'                      => [ 'CAIXUN', 'Korea' ],
+    'Apollo Pro4K TV'                           => [ 'CAIXUN', 'South of America', DeviceType::TELEVISION ],
+    'DWsummus 4K SMART TV'                      => [ 'CAIXUN', 'Korea', DeviceType::TELEVISION ],
 
     'Cpad-10'                                   => [ 'Callsky', 'Ctab-10Pro', DeviceType::TABLET ],
     'Ctab-10Pro'                                => [ 'Callsky', 'Cpad-10', DeviceType::TABLET ],
@@ -22516,8 +22516,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Centric CM3331'                            => [ 'Centric', 'L3' ],
     'CM4331'                                    => [ 'Centric', 'G1' ],
 
-    'CTLPlayer'                                 => [ 'CenturyLink', 'PureTV' ],
-    'S60CLI'                                    => [ 'CenturyLink', 'PureTV' ],
+    'CTLPlayer'                                 => [ 'CenturyLink', 'PureTV', DeviceType::TELEVISION ],
+    'S60CLI'                                    => [ 'CenturyLink', 'PureTV', DeviceType::TELEVISION ],
 
     'CTITANULTRAX'                              => [ 'CEPTER', 'CGWT16207P' ],
 
@@ -22528,7 +22528,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'C61P'                                      => [ 'CHAINWAY', 'C61' ],
 
-    'CHALLENGER AndroidTV'                      => [ 'Challenger', '55BO67' ],
+    'CHALLENGER AndroidTV'                      => [ 'Challenger', '55BO67', DeviceType::TELEVISION ],
 
     'E9XG-A05-M'                                => [ 'Chameleon', 'H' ],
 
@@ -22792,7 +22792,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'A015'                                      => [ 'CMF by Nothing', 'Phone 1' ],
 
-    'Cobia 2K Android TV'                       => [ 'Cobia', 'Brazil' ],
+    'Cobia 2K Android TV'                       => [ 'Cobia', 'Brazil', DeviceType::TELEVISION ],
 
     'CTB761'                                    => [ 'Coby', 'CTB761' ],
     'Dorado'                                    => [ 'Coby', 'Dorado' ],
@@ -22825,12 +22825,12 @@ DeviceModels::$ANDROID_MODELS = [
 
     'CTAB-MAX'                                  => [ 'Commodore', 'CTABMAX', DeviceType::TABLET ],
 
-    'COMPAQ ANDROID 2K TV'                      => [ 'Compaq', 'India/Srilanka/Bangladesh/GCC' ],
-    'COMPAQ ANDROID 4K TV'                      => [ 'Compaq', 'India/Srilanka/Bangladesh/GCC' ],
-    'COMPAQ GOOGLE TV'                          => [ 'Compaq', 'South Africa' ],
-    'COMPAQ SMART 2K TV'                        => [ 'Compaq', 'Venezuela' ],
-    'COMPAQ SMART 4K TV'                        => [ 'Compaq', 'Venezuela' ],
-    'COMPAQ TV'                                 => [ 'Compaq', 'Colombia' ],
+    'COMPAQ ANDROID 2K TV'                      => [ 'Compaq', 'India/Srilanka/Bangladesh/GCC', DeviceType::TELEVISION ],
+    'COMPAQ ANDROID 4K TV'                      => [ 'Compaq', 'India/Srilanka/Bangladesh/GCC', DeviceType::TELEVISION ],
+    'COMPAQ GOOGLE TV'                          => [ 'Compaq', 'South Africa', DeviceType::TELEVISION ],
+    'COMPAQ SMART 2K TV'                        => [ 'Compaq', 'Venezuela', DeviceType::TELEVISION ],
+    'COMPAQ SMART 4K TV'                        => [ 'Compaq', 'Venezuela', DeviceType::TELEVISION ],
+    'COMPAQ TV'                                 => [ 'Compaq', 'Colombia', DeviceType::TELEVISION ],
     'Q PAD'                                     => [ 'Compaq', 'QT11AVHE464M' ],
     'Q Pad Plus'                                => [ 'Compaq', 'QT12AVHE6128M' ],
     'Q Tab'                                     => [ 'Compaq', 'QT9AVHE464Q' ],
@@ -22885,13 +22885,13 @@ DeviceModels::$ANDROID_MODELS = [
     'PN500CC'                                   => [ 'ConsumerCellular', 'IRIS Tab', DeviceType::TABLET ],
     'SN512CCM'                                  => [ 'ConsumerCellular', 'SpeakEasy Smart' ],
 
-    'Continental 4K Android TV'                 => [ 'Continental Edison', 'Continential Edison' ],
-    'Continental Android TV'                    => [ 'Continental Edison', 'France' ],
-    'ContinentalEdison 2K Android TV'           => [ 'Continental Edison', 'ContinentalEdison 2K Android' ],
-    'ContinentalEdison 4K Android TV'           => [ 'Continental Edison', 'ContinentalEdison 4K Android' ],
-    'Continental Edison Android TV'             => [ 'Continental Edison', 'France' ],
+    'Continental 4K Android TV'                 => [ 'Continental Edison', 'Continential Edison', DeviceType::TELEVISION ],
+    'Continental Android TV'                    => [ 'Continental Edison', 'France', DeviceType::TELEVISION ],
+    'ContinentalEdison 2K Android TV'           => [ 'Continental Edison', 'ContinentalEdison 2K Android', DeviceType::TELEVISION ],
+    'ContinentalEdison 4K Android TV'           => [ 'Continental Edison', 'ContinentalEdison 4K Android', DeviceType::TELEVISION ],
+    'Continental Edison Android TV'             => [ 'Continental Edison', 'France', DeviceType::TELEVISION ],
 
-    'Continental 2K Android TV'                 => [ 'Continential', 'Edison-Continential' ],
+    'Continental 2K Android TV'                 => [ 'Continential', 'Edison-Continential', DeviceType::TELEVISION ],
 
     'K102'                                      => [ 'Contixo', 'K102E' ],
 
@@ -23078,9 +23078,9 @@ DeviceModels::$ANDROID_MODELS = [
     'Stellar-X5'                                => [ 'Crosscall', 'Stellar-X5' ],
     'TREKKER-M1 CORE'                           => [ 'Crosscall', 'TREKKER-M1 CORE' ],
 
-    'Crown Mustang 2K Android TV'               => [ 'CROWN MUSTANG', 'Argentina' ],
-    'Crown Mustang 4K Android TV'               => [ 'CROWN MUSTANG', 'Argentina' ],
-    'Crown Mustang 4K TV'                       => [ 'CROWN MUSTANG', 'ARGENTINA' ],
+    'Crown Mustang 2K Android TV'               => [ 'CROWN MUSTANG', 'Argentina', DeviceType::TELEVISION ],
+    'Crown Mustang 4K Android TV'               => [ 'CROWN MUSTANG', 'Argentina', DeviceType::TELEVISION ],
+    'Crown Mustang 4K TV'                       => [ 'CROWN MUSTANG', 'ARGENTINA', DeviceType::TELEVISION ],
 
     'CROWNTAB8'                                 => [ 'CrownHeights', '8inchDigitalTablet', DeviceType::TABLET ],
 
@@ -23231,9 +23231,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'DADA1319D'                                 => [ 'Dafeng Media Group', 'D1' ],
 
-    'Daiwa 2K Google TV'                        => [ 'Daiwa', '2K DATV' ],
-    'Daiwa 4K Google TV'                        => [ 'Daiwa', '4K DATV' ],
-    'Daiwa 4K Google TV-Z'                      => [ 'Daiwa', '4K DATV-Z' ],
+    'Daiwa 2K Google TV'                        => [ 'Daiwa', '2K DATV', DeviceType::TELEVISION ],
+    'Daiwa 4K Google TV'                        => [ 'Daiwa', '4K DATV', DeviceType::TELEVISION ],
+    'Daiwa 4K Google TV-Z'                      => [ 'Daiwa', '4K DATV-Z', DeviceType::TELEVISION ],
 
     'SERIE M 300'                               => [ 'DAMASCO', 'MOBILE SERIE M-300 VISION' ],
     'TAB-TK101-4'                               => [ 'DAMASCO', 'tk101 4' ],
@@ -23344,7 +23344,7 @@ DeviceModels::$ANDROID_MODELS = [
     'E15 V EEA'                                 => [ 'DEERTiME', 'E15 V' ],
     'E15 V US'                                  => [ 'DEERTiME', 'E15 V' ],
 
-    'Delephas 4K Android TV'                    => [ 'Delephas', 'Chang Co., Ltd' ],
+    'Delephas 4K Android TV'                    => [ 'Delephas', 'Chang Co., Ltd', DeviceType::TELEVISION ],
 
     'XPS Googlebook'                            => [ 'Dell', 'XPS Googlebook' ],
 
@@ -23569,7 +23569,7 @@ DeviceModels::$ANDROID_MODELS = [
     'DL501'                                     => [ 'Digicel', 'DL501' ],
     'GO Onyx'                                   => [ 'Digicel', 'GO Onyx' ],
 
-    'DigiKing 2K Android TV'                    => [ 'DigiKing', '2K Android' ],
+    'DigiKing 2K Android TV'                    => [ 'DigiKing', '2K Android', DeviceType::TELEVISION ],
 
     '206886-01'                                 => [ 'DigiLand', '206886-01' ],
     '10542843'                                  => [ 'DigiLand', '10542843' ],
@@ -23619,8 +23619,8 @@ DeviceModels::$ANDROID_MODELS = [
     'TP1 N'                                     => [ 'DigiLand', 'TP1 N' ],
     'TPC-705Kids'                               => [ 'DigiLand', 'TPC-705Kids' ],
 
-    'Digiquest 2K Android TV'                   => [ 'Digiquest', 'Italy' ],
-    'Digiquest 4K Android TV'                   => [ 'Digiquest', 'Italy' ],
+    'Digiquest 2K Android TV'                   => [ 'Digiquest', 'Italy', DeviceType::TELEVISION ],
+    'Digiquest 4K Android TV'                   => [ 'Digiquest', 'Italy', DeviceType::TELEVISION ],
 
     'Digit Glory1'                              => [ 'Digit', 'Glory' ],
     'Digit Sonic Pro'                           => [ 'Digit', 'Sonic Pro PK' ],
@@ -23791,7 +23791,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'DIOVDP SC01 EEA'                           => [ 'DiO (fr)', 'DIOVDP SC01' ],
 
-    'AT&T TV'                                   => [ 'DIRECTV', 'STREAM' ],
+    'AT&T TV'                                   => [ 'DIRECTV', 'STREAM', DeviceType::TELEVISION ],
     'c71kw200'                                  => [ 'DIRECTV', 'STREAM' ],
 
     'Celero5G'                                  => [ 'Dish', 'Celero 5G 2.0' ],
@@ -23801,8 +23801,8 @@ DeviceModels::$ANDROID_MODELS = [
     'SN339D-SMT'                                => [ 'Dish', 'Summit 5G' ],
     'WTCELERO5G'                                => [ 'Dish', 'Celero 5G' ],
 
-    'VZY65P'                                    => [ 'DishTV (IN)', 'DISHTV INDIA LTD.' ],
-    'VZY SMART TV'                              => [ 'DishTV (IN)', 'DISHTV INDIA LTD.' ],
+    'VZY65P'                                    => [ 'DishTV (IN)', 'DISHTV INDIA LTD.', DeviceType::TELEVISION ],
+    'VZY SMART TV'                              => [ 'DishTV (IN)', 'DISHTV INDIA LTD.', DeviceType::TELEVISION ],
 
     'SVPro1'                                    => [ 'DishTV-NZ', 'SmartVU Freeview Projector | Google TV', DeviceType::TELEVISION ],
 
@@ -24126,7 +24126,7 @@ DeviceModels::$ANDROID_MODELS = [
     'T12M EEA'                                  => [ 'Dragontouch', 'T12M' ],
     'Y88X A'                                    => [ 'Dragontouch', 'Y88X Plus' ],
 
-    'DREAME SMART 4KTV EU'                      => [ 'Dreame', 'SMART 4KTV' ],
+    'DREAME SMART 4KTV EU'                      => [ 'Dreame', 'SMART 4KTV', DeviceType::TELEVISION ],
     'W5110'                                     => [ 'Dreame', 'Smartphone E1' ],
 
     'DreamPos'                                  => [ 'DreamPos', 'LeoPos7' ],
@@ -24157,13 +24157,13 @@ DeviceModels::$ANDROID_MODELS = [
     'Tablet-P8 EEA'                             => [ 'DUODUOGO', 'Tablet-P8', DeviceType::TABLET ],
     'TAB S2 EEA'                                => [ 'DUODUOGO', 'TAB S2', DeviceType::TABLET ],
 
-    'Durabrand 2K Android TV'                   => [ 'Durabrand', 'Central America' ],
+    'Durabrand 2K Android TV'                   => [ 'Durabrand', 'Central America', DeviceType::TELEVISION ],
 
-    'DWSUMMUS Smart TV'                         => [ 'Dwsummus', 'Korea' ],
+    'DWSUMMUS Smart TV'                         => [ 'Dwsummus', 'Korea', DeviceType::TELEVISION ],
 
     'DL-Google TV36'                            => [ 'Dynalink', 'DL-Google TV', DeviceType::TELEVISION ],
     'DL-GT18'                                   => [ 'Dynalink', 'DL-Google TV', DeviceType::TELEVISION ],
-    'Dynalink TV Box'                           => [ 'Dynalink', 'STI6130-D350' ],
+    'Dynalink TV Box'                           => [ 'Dynalink', 'STI6130-D350', DeviceType::TELEVISION ],
 
     'Eclipse G400M'                             => [ 'E-Boda', 'Eclipse G400M' ],
     'Eclipse G500HD'                            => [ 'E-Boda', 'Eclipse G500HD' ],
@@ -24234,9 +24234,9 @@ DeviceModels::$ANDROID_MODELS = [
     'EB-Q series'                               => [ 'EJBOARD', 'EJ IFPD' ],
     'EP Series'                                 => [ 'EJBOARD', 'EJ IFPD' ],
 
-    'EKO 2K Android TV'                         => [ 'EKO', 'JVC' ],
-    'EKO Android TV'                            => [ 'EKO', 'Australia' ],
-    'EKO Android TV 2K'                         => [ 'EKO', 'Australia' ],
+    'EKO 2K Android TV'                         => [ 'EKO', 'JVC', DeviceType::TELEVISION ],
+    'EKO Android TV'                            => [ 'EKO', 'Australia', DeviceType::TELEVISION ],
+    'EKO Android TV 2K'                         => [ 'EKO', 'Australia', DeviceType::TELEVISION ],
 
     'EKS S45U'                                  => [ 'Eks Mobility', 'S45U' ],
     'X4UPlus'                                   => [ 'Eks Mobility', 'X4U+' ],
@@ -24348,11 +24348,11 @@ DeviceModels::$ANDROID_MODELS = [
     'eSTAR 4K Smart TV'                         => [ 'eSTAR', '4K Smart TV', DeviceType::TELEVISION ],
     'eSTAR BEAUTY 2 HD Quad core'               => [ 'eSTAR', 'BEAUTY 2 HD Quad core' ],
     'eSTAR BEAUTY 3 HD Quad core'               => [ 'eSTAR', 'MID7399' ],
-    'eSTAR FHD Android TV'                      => [ 'eSTAR', 'Lithuania' ],
+    'eSTAR FHD Android TV'                      => [ 'eSTAR', 'Lithuania', DeviceType::TELEVISION ],
     'eSTAR GRAND HD Quad core'                  => [ 'eSTAR', 'GRAND HD Quad Core' ],
     'eSTAR Grand IPS Quad core 3G'              => [ 'eSTAR', 'Grand IPS Quad core 3G' ],
     'eSTAR PAD B8'                              => [ 'eSTAR', 'PAD B8', DeviceType::TABLET ],
-    'eSTAR UHD Android TV'                      => [ 'eSTAR', 'Lithuania' ],
+    'eSTAR UHD Android TV'                      => [ 'eSTAR', 'Lithuania', DeviceType::TELEVISION ],
     'MID1020L'                                  => [ 'eSTAR', 'MID1020L' ],
     'MID1021W'                                  => [ 'eSTAR', '1021W URBAN' ],
     'MID7399 BM'                                => [ 'eSTAR', 'MID7399 BM' ],
@@ -24450,7 +24450,7 @@ DeviceModels::$ANDROID_MODELS = [
     'FUSE4K-Armstrong'                          => [ 'EVO FUSE 4K', 'EVOFUSE4K-AS' ],
     'FUSE4K-Bluestream'                         => [ 'EVO FUSE 4K', 'EVOFUSE4K-BS' ],
 
-    'Pilot'                                     => [ 'Evoca', 'EvocaTV' ],
+    'Pilot'                                     => [ 'Evoca', 'EvocaTV', DeviceType::TELEVISION ],
 
     'FRC1-BlueRidge'                            => [ 'EVOFORCE1', 'FRC1-MDCOM' ],
     'FRC1-ESTL'                                 => [ 'EVOFORCE1', 'FRC1-Eastlink' ],
@@ -24503,7 +24503,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Z7 JP'                                     => [ 'EZDS', 'G-SCAN ZII' ],
 
-    'F and U Android TV'                        => [ 'F&U (Fandu)', 'Greece' ],
+    'F and U Android TV'                        => [ 'F&U (Fandu)', 'Greece', DeviceType::TELEVISION ],
 
     'H2022'                                     => [ 'F150', 'B2021' ],
 
@@ -24682,7 +24682,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'CQS1084LKA01'                              => [ 'FORCO', 'K1028G' ],
 
-    'Formovie Google TV'                        => [ 'Formovie', 'Cinema Edge Laser Projector' ],
+    'Formovie Google TV'                        => [ 'Formovie', 'Cinema Edge Laser Projector', DeviceType::TELEVISION ],
     'Formovie Laser 4K projector'               => [ 'Formovie', 'Theater Laser Projector' ],
     'L206FGN-X2'                                => [ 'Formovie', 'Theater Premium Laser TV', DeviceType::TELEVISION ],
 
@@ -24702,8 +24702,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Gen 6 Wellness Edition'                    => [ 'Fossil', 'Gen 6' ],
     'Grayson'                                   => [ 'Fossil', 'Wear' ],
     'Hugo'                                      => [ 'Fossil', 'Sport' ],
-    'Julianna HR'                               => [ 'Fossil', 'Wear OS by Google Smartwatch' ],
-    'Lexington 2'                               => [ 'Fossil', 'Wear OS by Google Smartwatch' ],
+    'Julianna HR'                               => [ 'Fossil', 'Wear OS by Google Smartwatch', DeviceType::WATCH ],
+    'Lexington 2'                               => [ 'Fossil', 'Wear OS by Google Smartwatch', DeviceType::WATCH ],
     'MK Go'                                     => [ 'Fossil', 'Sport' ],
     'MKGO'                                      => [ 'Fossil', 'Sport' ],
     'PumaSmartwatch'                            => [ 'Fossil', 'Sport' ],
@@ -25239,7 +25239,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'GO700FR'                                   => [ 'GOtv', 'S' ],
     'GO710FR'                                   => [ 'GOtv', 'Y' ],
-    'GO TV Box'                                 => [ 'GOTV', 'SEID04GM' ],
+    'GO TV Box'                                 => [ 'GOTV', 'SEID04GM', DeviceType::TELEVISION ],
 
     'QT8'                                       => [ 'Gowin', 'QT8-T310' ],
 
@@ -25274,8 +25274,8 @@ DeviceModels::$ANDROID_MODELS = [
     'GTB 850'                                   => [ 'Grundig', 'GTB850' ],
     'GTB 1050'                                  => [ 'Grundig', 'GTB1050' ],
 
-    'GRUNKEL FHD Android TV'                    => [ 'Grunkel', 'Spain' ],
-    'GRUNKEL UHD Android TV'                    => [ 'Grunkel', 'Spain' ],
+    'GRUNKEL FHD Android TV'                    => [ 'Grunkel', 'Spain', DeviceType::TELEVISION ],
+    'GRUNKEL UHD Android TV'                    => [ 'Grunkel', 'Spain', DeviceType::TELEVISION ],
 
     'Inspire 4'                                 => [ 'GTPL', 'Inspire 4.0' ],
 
@@ -25294,20 +25294,20 @@ DeviceModels::$ANDROID_MODELS = [
     'AP54'                                      => [ 'Haier', 'AP54' ],
     'AT7003'                                    => [ 'Haier', 'AT7003' ],
     'CANDY Android TV'                          => [ 'Haier', 'candy android TV', DeviceType::TELEVISION ],
-    'CANDY Android TV 2K'                       => [ 'Haier', 'APAC' ],
+    'CANDY Android TV 2K'                       => [ 'Haier', 'APAC', DeviceType::TELEVISION ],
     'CANDY Android TV DVB'                      => [ 'Haier', 'CANDY Android TV DVB', DeviceType::TELEVISION ],
     'CANDY Android TV DVB2K'                    => [ 'Haier', 'CANDY Android TV DVB2K', DeviceType::TELEVISION ],
     'CANDY Android TV FF Pro'                   => [ 'Haier', 'CANDY Android TV FF Pro', DeviceType::TELEVISION ],
     'CANDY Android TV PRO'                      => [ 'Haier', 'CANDY Android TV PRO', DeviceType::TELEVISION ],
-    'CANDY MatrixTV BE'                         => [ 'Haier', 'CANDY MatrixTV BE' ],
-    'CANDY MatrixTV CE'                         => [ 'Haier', 'CANDY MatrixTV CE' ],
-    'CANDY MatrixTV DE'                         => [ 'Haier', 'CANDY MatrixTV DE' ],
-    'CANDY MatrixTV DR'                         => [ 'Haier', 'CANDY MatrixTV DR' ],
-    'CANDY MatrixTV EE'                         => [ 'Haier', 'CANDY MatrixTV EE' ],
-    'CANDY MatrixTV ER'                         => [ 'Haier', 'CANDY MatrixTV ER' ],
-    'CANDY MatrixTV GE'                         => [ 'Haier', 'CANDY MatrixTV GE' ],
-    'CANDY MatrixTV GE1'                        => [ 'Haier', 'CANDY MatrixTV GE1' ],
-    'CANDY MatrixTV HE'                         => [ 'Haier', 'CANDY MatrixTV HE' ],
+    'CANDY MatrixTV BE'                         => [ 'Haier', 'CANDY MatrixTV BE', DeviceType::TELEVISION ],
+    'CANDY MatrixTV CE'                         => [ 'Haier', 'CANDY MatrixTV CE', DeviceType::TELEVISION ],
+    'CANDY MatrixTV DE'                         => [ 'Haier', 'CANDY MatrixTV DE', DeviceType::TELEVISION ],
+    'CANDY MatrixTV DR'                         => [ 'Haier', 'CANDY MatrixTV DR', DeviceType::TELEVISION ],
+    'CANDY MatrixTV EE'                         => [ 'Haier', 'CANDY MatrixTV EE', DeviceType::TELEVISION ],
+    'CANDY MatrixTV ER'                         => [ 'Haier', 'CANDY MatrixTV ER', DeviceType::TELEVISION ],
+    'CANDY MatrixTV GE'                         => [ 'Haier', 'CANDY MatrixTV GE', DeviceType::TELEVISION ],
+    'CANDY MatrixTV GE1'                        => [ 'Haier', 'CANDY MatrixTV GE1', DeviceType::TELEVISION ],
+    'CANDY MatrixTV HE'                         => [ 'Haier', 'CANDY MatrixTV HE', DeviceType::TELEVISION ],
     'CDP7TAB4C8'                                => [ 'Haier', 'CDP7TAB4C8', DeviceType::TABLET ],
     'CDP8TAB16SD'                               => [ 'Haier', 'CDP8TAB16SD', DeviceType::TABLET ],
     'CEDTAB70616W8'                             => [ 'Haier', 'CEDTAB70616W8', DeviceType::TABLET ],
@@ -25322,7 +25322,7 @@ DeviceModels::$ANDROID_MODELS = [
     'E9'                                        => [ 'Haier', 'Elegance E9' ],
     'E13'                                       => [ 'Haier', 'Elegance E13' ],
     'E30ID'                                     => [ 'Haier', 'IFPD' ],
-    'EVVO 2K Android TV'                        => [ 'Haier', 'Ecuador' ],
+    'EVVO 2K Android TV'                        => [ 'Haier', 'Ecuador', DeviceType::TELEVISION ],
     'EVVO 4K Android TV'                        => [ 'Haier', 'EVVO Android TV', DeviceType::TELEVISION ],
     'FORZA'                                     => [ 'Haier', 'HW-I509-W' ],
     'G7s'                                       => [ 'Haier', 'G7s' ],
@@ -25345,44 +25345,44 @@ DeviceModels::$ANDROID_MODELS = [
     'Haier Android TV ISDB2K'                   => [ 'Haier', 'Android TV ISDB2K', DeviceType::TELEVISION ],
     'Haier Android TV PRO'                      => [ 'Haier', 'Android TV PRO', DeviceType::TELEVISION ],
     'Haier Android TV PRO ISDB'                 => [ 'Haier', 'Android TV PRO ISDB', DeviceType::TELEVISION ],
-    'haierATV'                                  => [ 'Haier', 'haierATV' ],
-    'haierATVhongik'                            => [ 'Haier', 'haierATVhongik' ],
-    'haierATVnippori'                           => [ 'Haier', 'haierATVnippori' ],
-    'haierATVuguisudani'                        => [ 'Haier', 'haierATVuguisudani' ],
+    'haierATV'                                  => [ 'Haier', 'haierATV', DeviceType::TELEVISION ],
+    'haierATVhongik'                            => [ 'Haier', 'haierATVhongik', DeviceType::TELEVISION ],
+    'haierATVnippori'                           => [ 'Haier', 'haierATVnippori', DeviceType::TELEVISION ],
+    'haierATVuguisudani'                        => [ 'Haier', 'haierATVuguisudani', DeviceType::TELEVISION ],
     'Haier i50'                                 => [ 'Haier', 'i50' ],
-    'Haier MatrixTV AE'                         => [ 'Haier', 'MatrixTV AE' ],
-    'Haier MatrixTV AEL'                        => [ 'Haier', 'MatrixTV AEL' ],
-    'Haier MatrixTV AR'                         => [ 'Haier', 'MatrixTV AR' ],
-    'Haier MatrixTV AS'                         => [ 'Haier', 'MatrixTV AS' ],
-    'Haier MatrixTV BE'                         => [ 'Haier', 'MatrixTV BE' ],
-    'Haier MatrixTV BN'                         => [ 'Haier', 'MatrixTV BN' ],
-    'Haier MatrixTV BS'                         => [ 'Haier', 'MatrixTV BS' ],
-    'Haier MatrixTV CE'                         => [ 'Haier', 'MatrixTV CE' ],
-    'Haier MatrixTV CN'                         => [ 'Haier', 'MatrixTV CN' ],
-    'Haier MatrixTV CS'                         => [ 'Haier', 'MatrixTV CS' ],
-    'Haier MatrixTV DE'                         => [ 'Haier', 'MatrixTV DE' ],
-    'Haier MatrixTV DR'                         => [ 'Haier', 'MatrixTV DR' ],
-    'Haier MatrixTV EE'                         => [ 'Haier', 'MatrixTV EE' ],
-    'Haier MatrixTV ER'                         => [ 'Haier', 'MatrixTV ER' ],
-    'Haier MatrixTV FE'                         => [ 'Haier', 'MatrixTV FE' ],
-    'Haier MatrixTV FR'                         => [ 'Haier', 'MatrixTV FR' ],
-    'Haier MatrixTV GE'                         => [ 'Haier', 'MatrixTV GE' ],
-    'Haier MatrixTV GE1'                        => [ 'Haier', 'MatrixTV GE1' ],
-    'Haier MatrixTV HE'                         => [ 'Haier', 'MatrixTV HE' ],
+    'Haier MatrixTV AE'                         => [ 'Haier', 'MatrixTV AE', DeviceType::TELEVISION ],
+    'Haier MatrixTV AEL'                        => [ 'Haier', 'MatrixTV AEL', DeviceType::TELEVISION ],
+    'Haier MatrixTV AR'                         => [ 'Haier', 'MatrixTV AR', DeviceType::TELEVISION ],
+    'Haier MatrixTV AS'                         => [ 'Haier', 'MatrixTV AS', DeviceType::TELEVISION ],
+    'Haier MatrixTV BE'                         => [ 'Haier', 'MatrixTV BE', DeviceType::TELEVISION ],
+    'Haier MatrixTV BN'                         => [ 'Haier', 'MatrixTV BN', DeviceType::TELEVISION ],
+    'Haier MatrixTV BS'                         => [ 'Haier', 'MatrixTV BS', DeviceType::TELEVISION ],
+    'Haier MatrixTV CE'                         => [ 'Haier', 'MatrixTV CE', DeviceType::TELEVISION ],
+    'Haier MatrixTV CN'                         => [ 'Haier', 'MatrixTV CN', DeviceType::TELEVISION ],
+    'Haier MatrixTV CS'                         => [ 'Haier', 'MatrixTV CS', DeviceType::TELEVISION ],
+    'Haier MatrixTV DE'                         => [ 'Haier', 'MatrixTV DE', DeviceType::TELEVISION ],
+    'Haier MatrixTV DR'                         => [ 'Haier', 'MatrixTV DR', DeviceType::TELEVISION ],
+    'Haier MatrixTV EE'                         => [ 'Haier', 'MatrixTV EE', DeviceType::TELEVISION ],
+    'Haier MatrixTV ER'                         => [ 'Haier', 'MatrixTV ER', DeviceType::TELEVISION ],
+    'Haier MatrixTV FE'                         => [ 'Haier', 'MatrixTV FE', DeviceType::TELEVISION ],
+    'Haier MatrixTV FR'                         => [ 'Haier', 'MatrixTV FR', DeviceType::TELEVISION ],
+    'Haier MatrixTV GE'                         => [ 'Haier', 'MatrixTV GE', DeviceType::TELEVISION ],
+    'Haier MatrixTV GE1'                        => [ 'Haier', 'MatrixTV GE1', DeviceType::TELEVISION ],
+    'Haier MatrixTV HE'                         => [ 'Haier', 'MatrixTV HE', DeviceType::TELEVISION ],
     'Haier OLED TV AE'                          => [ 'Haier', 'OLED TV AE', DeviceType::TELEVISION ],
-    'Haier OLED TV AS'                          => [ 'Haier', 'MatrixTV AS' ],
+    'Haier OLED TV AS'                          => [ 'Haier', 'MatrixTV AS', DeviceType::TELEVISION ],
     'Haier T50'                                 => [ 'Haier', 'T50' ],
     'Haier T52P'                                => [ 'Haier', 'T52P' ],
     'Haier T54P'                                => [ 'Haier', 'T54P' ],
     'Haier TV'                                  => [ 'Haier', 'TV', DeviceType::TELEVISION ],
     'Haier TV FF'                               => [ 'Haier', 'TV FF', DeviceType::TELEVISION ],
     'Haitech Android TV'                        => [ 'Haier', 'Haitech android TV', DeviceType::TELEVISION ],
-    'Haitech Android TV 2K'                     => [ 'Haier', 'PA' ],
+    'Haitech Android TV 2K'                     => [ 'Haier', 'PA', DeviceType::TELEVISION ],
     'HEC Android TV'                            => [ 'Haier', 'HEC Android TV', DeviceType::TELEVISION ],
     'HEC Android TV 2K'                         => [ 'Haier', 'HEC Android TV 2K', DeviceType::TELEVISION ],
     'HEC Android TV DVB'                        => [ 'Haier', 'HEC Android TV DVB', DeviceType::TELEVISION ],
     'HEC Android TV DVB2K'                      => [ 'Haier', 'HEC Android TV DVB2K', DeviceType::TELEVISION ],
-    'HEC MatrixTV ER'                           => [ 'Haier', 'HEC MatrixTV ER' ],
+    'HEC MatrixTV ER'                           => [ 'Haier', 'HEC MatrixTV ER', DeviceType::TELEVISION ],
     'HG-9041'                                   => [ 'Haier', 'HG-9041' ],
     'HM-G152-FL'                                => [ 'Haier', 'L11' ],
     'HM-G552-FL'                                => [ 'Haier', 'G7' ],
@@ -25398,7 +25398,7 @@ DeviceModels::$ANDROID_MODELS = [
     'I6 Infinity'                               => [ 'Haier', 'I6 Infinity' ],
     'I7A-LE'                                    => [ 'Haier', 'GF88' ],
     'INGO-TAB'                                  => [ 'Haier', 'INGO-TAB', DeviceType::TABLET ],
-    'INNOVA 2K Android TV'                      => [ 'Haier', 'Ecuador' ],
+    'INNOVA 2K Android TV'                      => [ 'Haier', 'Ecuador', DeviceType::TELEVISION ],
     'INNOVA 4K Android TV'                      => [ 'Haier', 'INNOVA android TV', DeviceType::TELEVISION ],
     'Kogan Agora 8'                             => [ 'Haier', 'Kogan Agora 8' ],
     'Konnect 350'                               => [ 'Haier', 'Konnect 350' ],
@@ -25812,7 +25812,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Hisense Y83'                               => [ 'Hisense', 'U70 Pro' ],
     'Hisense Y83 Pro'                           => [ 'Hisense', 'HLTE243E' ],
     'HiSmart 4K A4FFM'                          => [ 'Hisense', 'laohushan' ],
-    'HiSmart 4K ATV4'                           => [ 'Hisense', 'xinhaoshan' ],
+    'HiSmart 4K ATV4'                           => [ 'Hisense', 'xinhaoshan', DeviceType::TELEVISION ],
     'HITV101C'                                  => [ 'Hisense', 'HITV101C' ],
     'HITV102C'                                  => [ 'Hisense', 'E22' ],
     'HITV103C'                                  => [ 'Hisense', 'E23' ],
@@ -25821,7 +25821,7 @@ DeviceModels::$ANDROID_MODELS = [
     'HITV201C'                                  => [ 'Hisense', 'E30' ],
     'HITV300C'                                  => [ 'Hisense', 'HITV300C' ],
     'HITV512C'                                  => [ 'Hisense', 'HITV512C' ],
-    'HJ4KAndroidTV'                             => [ 'Hisense', 'qingshan hisense' ],
+    'HJ4KAndroidTV'                             => [ 'Hisense', 'qingshan hisense', DeviceType::TELEVISION ],
     'HKU7A'                                     => [ 'Hisense', 'laoshan HK' ],
     'HLTE100E 10'                               => [ 'Hisense', 'U963' ],
     'HLTE100M'                                  => [ 'Hisense', 'HLTE100M' ],
@@ -25879,7 +25879,7 @@ DeviceModels::$ANDROID_MODELS = [
     'HWCD102E'                                  => [ 'Hisense', 'U605' ],
     'K220 FHD'                                  => [ 'Hisense', 'K220 FHD' ],
     'L697'                                      => [ 'Hisense', 'L697' ],
-    'LaserTV 4K'                                => [ 'Hisense', 'LaserTV 4k' ],
+    'LaserTV 4K'                                => [ 'Hisense', 'LaserTV 4k', DeviceType::TELEVISION ],
     'LT-W1'                                     => [ 'Hisense', 'E100TAE' ],
     'LT100K6900A'                               => [ 'Hisense', 'LT100K6900A' ],
     'LT610'                                     => [ 'Hisense', 'LT610' ],
@@ -25911,8 +25911,8 @@ DeviceModels::$ANDROID_MODELS = [
     'SKi630t'                                   => [ 'Hisense', 'SKi630t' ],
     'SMART 4G HD Voice'                         => [ 'Hisense', 'M821T' ],
     'SmartLaser 4K'                             => [ 'Hisense', 'SmartLaser 4K' ],
-    'SmartTV 4K FFM SE'                         => [ 'Hisense', 'SmartTV 4K FFM SE' ],
-    'SmartTV 8K FFM'                            => [ 'Hisense', '9980' ],
+    'SmartTV 4K FFM SE'                         => [ 'Hisense', 'SmartTV 4K FFM SE', DeviceType::TELEVISION ],
+    'SmartTV 8K FFM'                            => [ 'Hisense', '9980', DeviceType::TELEVISION ],
     'SX40'                                      => [ 'Hisense', 'C30 Lite' ],
     'TYH201H'                                   => [ 'Hisense', '天翼1号' ],
     'U98'                                       => [ 'Hisense', 'HS-U98' ],
@@ -25963,7 +25963,7 @@ DeviceModels::$ANDROID_MODELS = [
     'KP1'                                       => [ 'Homatics', 'Kickpi' ],
     'XR Theater G'                              => [ 'Homatics', 'XG Glasses' ],
 
-    'HCA-6010'                                  => [ 'Homeplustv', 'Homeplus ATV HCA-6010' ],
+    'HCA-6010'                                  => [ 'Homeplustv', 'Homeplus ATV HCA-6010', DeviceType::TELEVISION ],
 
     'ALFA 7RS'                                  => [ 'Hometech', 'EMEA' ],
     'Alfa10LA'                                  => [ 'Hometech', 'MID1032 MR' ],
@@ -26446,7 +26446,7 @@ DeviceModels::$ANDROID_MODELS = [
     'H1711z'                                    => [ 'Huawei', 'Elate™' ],
     'HDL-AL09'                                  => [ 'Huawei', '荣耀Waterplay 8英寸' ],
     'HDL-W09'                                   => [ 'Huawei', '荣耀Waterplay 8英寸' ],
-    'HiTV-M1'                                   => [ 'Huawei', 'Honor Box Pro' ],
+    'HiTV-M1'                                   => [ 'Huawei', 'Honor Box Pro', DeviceType::TELEVISION ],
     'Honor T1 8.0'                              => [ 'Huawei', 't1 8p0lte' ],
     'HRY-AL00'                                  => [ 'Huawei', 'Honor 10 Lite' ],
     'HRY-AL00a'                                 => [ 'Huawei', 'Honor 10 Lite' ],
@@ -26647,8 +26647,8 @@ DeviceModels::$ANDROID_MODELS = [
     'E601F'                                     => [ 'Hyundai', 'E601F' ],
     'E602'                                      => [ 'Hyundai', 'E602' ],
     'E603'                                      => [ 'Hyundai', 'E603' ],
-    'EcoTV1 Plus'                               => [ 'Hyundai', 'EcoTV1 Plus' ],
-    'EcoTV FHD'                                 => [ 'Hyundai', 'EcoTV FHD' ],
+    'EcoTV1 Plus'                               => [ 'Hyundai', 'EcoTV1 Plus', DeviceType::TELEVISION ],
+    'EcoTV FHD'                                 => [ 'Hyundai', 'EcoTV FHD', DeviceType::TELEVISION ],
     'Eternity G25'                              => [ 'Hyundai', 'Eternity G25' ],
     'Eternity H66'                              => [ 'Hyundai', 'Eternity H66' ],
     'Eternity H68'                              => [ 'Hyundai', 'Eternity H68' ],
@@ -26699,7 +26699,7 @@ DeviceModels::$ANDROID_MODELS = [
     'HyTab Plus 10LC2'                          => [ 'Hyundai', 'HyTab Plus 10LC2', DeviceType::TABLET ],
     'HyTab Pro 10LC1'                           => [ 'Hyundai', 'HyTab Pro 10LC1', DeviceType::TABLET ],
     'HYUNDAI 2K AI Smart TV'                    => [ 'Hyundai', '2K AI Smart TV', DeviceType::TELEVISION ],
-    'HYUNDAI2KAndroidTV'                        => [ 'Hyundai', 'HYUNDAI2KAndroidTV' ],
+    'HYUNDAI2KAndroidTV'                        => [ 'Hyundai', 'HYUNDAI2KAndroidTV', DeviceType::TELEVISION ],
     'HYUNDAI 2K Android TV-A'                   => [ 'Hyundai', '2K Android TV-A', DeviceType::TELEVISION ],
     'HYUNDAI 2K Google TV'                      => [ 'Hyundai', '2K Google TV', DeviceType::TELEVISION ],
     'HYUNDAI 2K Google TV-E'                    => [ 'Hyundai', '2K Google TV-E', DeviceType::TELEVISION ],
@@ -26713,8 +26713,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Hyundai Eternity G57L'                     => [ 'Hyundai', 'Eternity G57' ],
     'Hyundai Eternity G60'                      => [ 'Hyundai', 'Eternity G60' ],
     'HYUNDAI Google TV'                         => [ 'Hyundai', 'Google TV', DeviceType::TELEVISION ],
-    'HYUNDAI SMART 2K TV'                       => [ 'Hyundai', 'BOLIVIA' ],
-    'HYUNDAI SMART 4K TV'                       => [ 'Hyundai', 'BOLIVIA' ],
+    'HYUNDAI SMART 2K TV'                       => [ 'Hyundai', 'BOLIVIA', DeviceType::TELEVISION ],
+    'HYUNDAI SMART 4K TV'                       => [ 'Hyundai', 'BOLIVIA', DeviceType::TELEVISION ],
     'HYUNDAI SMART TV'                          => [ 'Hyundai', 'SMART TV', DeviceType::TELEVISION ],
     'HYUNDAI Super TV'                          => [ 'Hyundai', 'Super TV', DeviceType::TELEVISION ],
     'Hyundai TV'                                => [ 'Hyundai', 'TV', DeviceType::TELEVISION ],
@@ -26907,7 +26907,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'IMTOS Pro'                                 => [ 'IMOTOR', 'TP Serials' ],
 
-    'Impex Smart TV'                            => [ 'IMPEX', 'Saudi Arabia' ],
+    'Impex Smart TV'                            => [ 'IMPEX', 'Saudi Arabia', DeviceType::TELEVISION ],
 
     'ImPAD P101'                                => [ 'Impression', 'ImPAD P101', DeviceType::TABLET ],
     'ImPAD P701'                                => [ 'Impression', 'ImPAD P701', DeviceType::TABLET ],
@@ -26944,7 +26944,7 @@ DeviceModels::$ANDROID_MODELS = [
     'R10 4G'                                    => [ 'incar', 'OMR104GT25-L' ],
 
     'INFINITON 4K Smart TV'                     => [ 'INFINITON', 'INITON 4K SMART TV', DeviceType::TELEVISION ],
-    'INFINITON Android TV'                      => [ 'INFINITON', 'SPAIN, MOROCCO, PORTUGAL' ],
+    'INFINITON Android TV'                      => [ 'INFINITON', 'SPAIN, MOROCCO, PORTUGAL', DeviceType::TELEVISION ],
 
     'InfinityPro-Y1'                            => [ 'InfinityPro', 'IN-9679' ],
 
@@ -27235,12 +27235,12 @@ DeviceModels::$ANDROID_MODELS = [
     'EU15'                                      => [ 'innex', 'Meeting Hub' ],
     'Eu Lite'                                   => [ 'innex', 'EU Lite 3576' ],
 
-    'IMTM5000R'                                 => [ 'Innopia', 'KCTV' ],
+    'IMTM5000R'                                 => [ 'Innopia', 'KCTV', DeviceType::TELEVISION ],
 
-    'Innos2KAndroidTV'                          => [ 'Innos', 'Innos2KAndroidTV' ],
+    'Innos2KAndroidTV'                          => [ 'Innos', 'Innos2KAndroidTV', DeviceType::TELEVISION ],
     'innos 2K Google TV'                        => [ 'Innos', '2K Google TV', DeviceType::TELEVISION ],
     'innos 2K Google TV-A'                      => [ 'Innos', '2K Google TV-A', DeviceType::TELEVISION ],
-    'Innos4KAndroidTV'                          => [ 'Innos', 'Innos4KAndroidTV' ],
+    'Innos4KAndroidTV'                          => [ 'Innos', 'Innos4KAndroidTV', DeviceType::TELEVISION ],
     'innos 4K Google TV'                        => [ 'Innos', '4K Google TV', DeviceType::TELEVISION ],
     'innos 4K Google TV-A'                      => [ 'Innos', '4K Google TV-A', DeviceType::TELEVISION ],
     'innos Google TV'                           => [ 'Innos', 'Google TV', DeviceType::TELEVISION ],
@@ -27329,11 +27329,11 @@ DeviceModels::$ANDROID_MODELS = [
 
     'int999G'                                   => [ 'INTOUCH', 'Smartboard' ],
 
-    'INVES SMART TV'                            => [ 'Invens', 'Spain' ],
+    'INVES SMART TV'                            => [ 'Invens', 'Spain', DeviceType::TELEVISION ],
     'NOTE 18P'                                  => [ 'Invens', 'NOTE 18P RU' ],
 
-    'INVES FHD Android TV'                      => [ 'Inves', 'Spain' ],
-    'INVES UHD Android TV'                      => [ 'Inves', 'Spain' ],
+    'INVES FHD Android TV'                      => [ 'Inves', 'Spain', DeviceType::TELEVISION ],
+    'INVES UHD Android TV'                      => [ 'Inves', 'Spain', DeviceType::TELEVISION ],
 
     'BLK-L03'                                   => [ 'iotapk', 'T10' ],
     'BLK-L09'                                   => [ 'iotapk', 'HONOR CHOICE T10' ],
@@ -27535,7 +27535,7 @@ DeviceModels::$ANDROID_MODELS = [
     'DDA800R'                                   => [ 'iRiver', 'DMT580D' ],
     'DMT580D'                                   => [ 'iRiver', 'DMT580D' ],
     'I-K1'                                      => [ 'iRiver', 'ULALA' ],
-    'Iriver4KAndroidTV'                         => [ 'iRiver', 'Iriver4KAndroidTV' ],
+    'Iriver4KAndroidTV'                         => [ 'iRiver', 'Iriver4KAndroidTV', DeviceType::TELEVISION ],
     'Iriver 4K Android TV'                      => [ 'iRiver', '4K Android TV', DeviceType::TELEVISION ],
     'ITQ700'                                    => [ 'iRiver', 'Wow(Window of the world)' ],
     'ITQ701'                                    => [ 'iRiver', 'Wow TAB +', DeviceType::TABLET ],
@@ -27648,8 +27648,8 @@ DeviceModels::$ANDROID_MODELS = [
     'itel A6611L'                               => [ 'iTel', 'A100C' ],
     'itel A6612L'                               => [ 'iTel', 'A300C' ],
     'itel A6613L'                               => [ 'iTel', 'A300X' ],
-    'itel AndroidTV'                            => [ 'iTel', 'G4350' ],
-    'itel Android TV'                           => [ 'iTel', 'G5550' ],
+    'itel AndroidTV'                            => [ 'iTel', 'G4350', DeviceType::TELEVISION ],
+    'itel Android TV'                           => [ 'iTel', 'G5550', DeviceType::TELEVISION ],
     'itel C671L'                                => [ 'iTel', 'City100' ],
     'itel C672L'                                => [ 'iTel', 'CITY 200+' ],
     'itel C672N'                                => [ 'iTel', 'CITY 300 5G' ],
@@ -27847,7 +27847,7 @@ DeviceModels::$ANDROID_MODELS = [
     'LS1542QW'                                  => [ 'Jio', 'JioPhone Next' ],
     'LS1542QWN'                                 => [ 'Jio', 'JioPhone Next' ],
 
-    'JLC 4K GOOGLE TV'                          => [ 'JLC ELECTRONICS', 'Colombia' ],
+    'JLC 4K GOOGLE TV'                          => [ 'JLC ELECTRONICS', 'Colombia', DeviceType::TELEVISION ],
 
     'K92A'                                      => [ 'JMGO', 'N1S Infinity' ],
     'K93A'                                      => [ 'JMGO', 'N1S Pro' ],
@@ -27910,12 +27910,12 @@ DeviceModels::$ANDROID_MODELS = [
     'J10 US'                                    => [ 'JUSYEA', 'J10' ],
 
     'DM65UXR'                                   => [ 'JVC', 'DM65UXR\\\\DM65USR\\\\DM85UXR' ],
-    'JVC 4K Smart TV'                           => [ 'JVC', 'Australia' ],
-    'JVC Android TV SA'                         => [ 'JVC', 'South Africa' ],
+    'JVC 4K Smart TV'                           => [ 'JVC', 'Australia', DeviceType::TELEVISION ],
+    'JVC Android TV SA'                         => [ 'JVC', 'South Africa', DeviceType::TELEVISION ],
     'JVC eplay 4KTV FF'                         => [ 'JVC', '4K Smart TV NZ', DeviceType::TELEVISION ],
-    'JVCUS 2K Google TV'                        => [ 'JVC', 'MTC' ],
-    'Premium 4K GTV'                            => [ 'JVC', 'KR' ],
-    'UK 4K Android TV'                          => [ 'JVC', 'Dixons' ],
+    'JVCUS 2K Google TV'                        => [ 'JVC', 'MTC', DeviceType::TELEVISION ],
+    'Premium 4K GTV'                            => [ 'JVC', 'KR', DeviceType::TELEVISION ],
+    'UK 4K Android TV'                          => [ 'JVC', 'Dixons', DeviceType::TELEVISION ],
 
     'K-Lite TAB X'                              => [ 'K-Lite,', 'KLITE TAB Z', DeviceType::TABLET ],
 
@@ -27927,7 +27927,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Pace 2'                                    => [ 'K-Touch', 'Pace 2' ],
     'Pace 2 Lite'                               => [ 'K-Touch', 'Pace 2 Lite' ],
 
-    'KAGIS Android TV'                          => [ 'KAGIS', 'Australia' ],
+    'KAGIS Android TV'                          => [ 'KAGIS', 'Australia', DeviceType::TELEVISION ],
 
     'Black 5'                                   => [ 'Kalley', 'Black 5C' ],
     'Black E2'                                  => [ 'Kalley', 'Black E2C' ],
@@ -27937,9 +27937,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'MT1001'                                    => [ 'KanDao', 'Meeting Ultra' ],
 
-    'KANJI 2K Android TV'                       => [ 'Kanji', 'ARGENTINA' ],
-    'KANJI 4K Android TV'                       => [ 'Kanji', 'ARGENTINA' ],
-    'KANJI 4K TV'                               => [ 'Kanji', 'ARGENTINA' ],
+    'KANJI 2K Android TV'                       => [ 'Kanji', 'ARGENTINA', DeviceType::TELEVISION ],
+    'KANJI 4K Android TV'                       => [ 'Kanji', 'ARGENTINA', DeviceType::TELEVISION ],
+    'KANJI 4K TV'                               => [ 'Kanji', 'ARGENTINA', DeviceType::TELEVISION ],
     'KJ-AC05'                                   => [ 'Kanji', 'AC05' ],
 
     'KAP11000'                                  => [ 'Kapsys', 'SmartVision2' ],
@@ -28039,8 +28039,8 @@ DeviceModels::$ANDROID_MODELS = [
     'KJ-YUBI'                                   => [ 'Kinstone', 'SA070' ],
     'KST102SA-EEA'                              => [ 'Kinstone', 'KST102SA' ],
 
-    'KIOTO 2K Android TV'                       => [ 'KIOTO', 'Chile' ],
-    'KIOTO 4K Android TV'                       => [ 'KIOTO', 'CHILE' ],
+    'KIOTO 2K Android TV'                       => [ 'KIOTO', 'Chile', DeviceType::TELEVISION ],
+    'KIOTO 4K Android TV'                       => [ 'KIOTO', 'CHILE', DeviceType::TELEVISION ],
     'MID1021'                                   => [ 'KIOTO', 'MID1021' ],
     'MID1036'                                   => [ 'KIOTO', 'MID1036' ],
 
@@ -28086,15 +28086,15 @@ DeviceModels::$ANDROID_MODELS = [
     'KATB21064CPA'                              => [ 'Kogan', 'KATB21064CPA' ],
     'Kogan 4K Android TV'                       => [ 'Kogan', '4K Android TV', DeviceType::TELEVISION ],
     'Kogan 4K PRO Android TV'                   => [ 'Kogan', '4K PRO Android TV', DeviceType::TELEVISION ],
-    'Kogan 4K TV'                               => [ 'Kogan', 'Australia and New Zeeland' ],
+    'Kogan 4K TV'                               => [ 'Kogan', 'Australia and New Zeeland', DeviceType::TELEVISION ],
     'Kogan Agora 9'                             => [ 'Kogan', 'Agora 9' ],
     'Kogan G5'                                  => [ 'Kogan', 'G5' ],
     'Kogan G7'                                  => [ 'Kogan', 'G7' ],
-    'Kogan SmarterTV'                           => [ 'Kogan', 'SmarterTV' ],
-    'Kogan SmarterTV 2K'                        => [ 'Kogan', 'Australia' ],
+    'Kogan SmarterTV'                           => [ 'Kogan', 'SmarterTV', DeviceType::TELEVISION ],
+    'Kogan SmarterTV 2K'                        => [ 'Kogan', 'Australia', DeviceType::TELEVISION ],
     'KoganTVAP'                                 => [ 'Kogan', 'Australia' ],
 
-    'Konchris 2K Android TV'                    => [ 'Konchris', '2K Android' ],
+    'Konchris 2K Android TV'                    => [ 'Konchris', '2K Android', DeviceType::TELEVISION ],
 
     'Cygnus'                                    => [ 'Konka', 'Cygnus' ],
     'HK 2K Google TV'                           => [ 'Konka', 'HK 2K Google TV', DeviceType::TELEVISION ],
@@ -28117,9 +28117,9 @@ DeviceModels::$ANDROID_MODELS = [
     'KONKA 4K Android TV'                       => [ 'Konka', '4K Android TV', DeviceType::TELEVISION ],
     'KONKA 4K Android TV-A'                     => [ 'Konka', '4K Android TV-A', DeviceType::TELEVISION ],
     'KONKA 4K Android TV-B'                     => [ 'Konka', '4K Android TV-B', DeviceType::TELEVISION ],
-    'KONKA 4K Google TV'                        => [ 'Konka', 'KKRTK2851FGTV K' ],
-    'KONKA 4KP Google TV'                       => [ 'Konka', 'KKRTK2875P K' ],
-    'KONKA Android TV 2K'                       => [ 'Konka', 'Asia Pacific, Europe, MiddleEast，Africa' ],
+    'KONKA 4K Google TV'                        => [ 'Konka', 'KKRTK2851FGTV K', DeviceType::TELEVISION ],
+    'KONKA 4KP Google TV'                       => [ 'Konka', 'KKRTK2875P K', DeviceType::TELEVISION ],
+    'KONKA Android TV 2K'                       => [ 'Konka', 'Asia Pacific, Europe, MiddleEast，Africa', DeviceType::TELEVISION ],
     'KONKA Android TV 4K'                       => [ 'Konka', 'Android TV 4K', DeviceType::TELEVISION ],
     'KONKA U4K Google TV'                       => [ 'Konka', 'U4K Google TV', DeviceType::TELEVISION ],
     'M27S'                                      => [ 'Konka', 'M27S' ],
@@ -28182,37 +28182,37 @@ DeviceModels::$ANDROID_MODELS = [
     'Eco Smart Display Lite'                    => [ 'KTC', 'SD GM03' ],
     'Eco Smart Display ME'                      => [ 'KTC', 'SD GM02' ],
     'Eco Smart Display Pro'                     => [ 'KTC', 'Pisces' ],
-    'EcoTV'                                     => [ 'KTC', 'EcoTVISDB' ],
-    'EcoTV C'                                   => [ 'KTC', 'EcoTVCOL' ],
-    'EcoTV D'                                   => [ 'KTC', 'EcoTVDVB' ],
+    'EcoTV'                                     => [ 'KTC', 'EcoTVISDB', DeviceType::TELEVISION ],
+    'EcoTV C'                                   => [ 'KTC', 'EcoTVCOL', DeviceType::TELEVISION ],
+    'EcoTV D'                                   => [ 'KTC', 'EcoTVDVB', DeviceType::TELEVISION ],
     'W83B-F2-RK3576'                            => [ 'KTC', 'W83B-LANGO3576' ],
 
-    '2K Siera SMART TV'                         => [ 'KTCtv', 'SIERA' ],
-    '2K SMART ISDB TV'                          => [ 'KTCtv', 'VIOTTO' ],
-    '4K Siera SMART TV'                         => [ 'KTCtv', 'Siera' ],
+    '2K Siera SMART TV'                         => [ 'KTCtv', 'SIERA', DeviceType::TELEVISION ],
+    '2K SMART ISDB TV'                          => [ 'KTCtv', 'VIOTTO', DeviceType::TELEVISION ],
+    '4K Siera SMART TV'                         => [ 'KTCtv', 'Siera', DeviceType::TELEVISION ],
     '40DCOL'                                    => [ 'KTCtv', 'COL' ],
     '40DNA'                                     => [ 'KTCtv', 'NA' ],
     '43FCOL'                                    => [ 'KTCtv', 'COL' ],
     '43FNA'                                     => [ 'KTCtv', 'NA' ],
-    'Butterfly Smart TV'                        => [ 'KTCtv', 'BUTTERFLY' ],
-    'DIGGIO GOOGLE TV'                          => [ 'KTCtv', 'DIGGIO' ],
-    'DIGGIO GOOGLE TV 4K'                       => [ 'KTCtv', 'DIGGIO' ],
+    'Butterfly Smart TV'                        => [ 'KTCtv', 'BUTTERFLY', DeviceType::TELEVISION ],
+    'DIGGIO GOOGLE TV'                          => [ 'KTCtv', 'DIGGIO', DeviceType::TELEVISION ],
+    'DIGGIO GOOGLE TV 4K'                       => [ 'KTCtv', 'DIGGIO', DeviceType::TELEVISION ],
     'EcoTV J'                                   => [ 'KTCtv', 'Leading Smart TV', DeviceType::TELEVISION ],
-    'EcoTV Plus'                                => [ 'KTCtv', 'SA' ],
-    'INCLO GOOGLE TV 4K'                        => [ 'KTCtv', 'INCLO' ],
-    'INNOVA GOOGLE TV'                          => [ 'KTCtv', 'INNOVA' ],
-    'INNOVA GOOGLE TV 4K'                       => [ 'KTCtv', 'INNOVA' ],
-    'JAMUNA SMART TV'                           => [ 'KTCtv', 'JAMUNA' ],
-    'MAXIPOWER SMART TV'                        => [ 'KTCtv', 'MAXIPOWER' ],
-    'NAKAMICHI GOOGLE TV'                       => [ 'KTCtv', 'NAKAMICHI' ],
-    'NAKAMICHI GOOGLE TV 4K'                    => [ 'KTCtv', 'NAKAMICHI' ],
-    'NEXTSTAR SMART TV'                         => [ 'KTCtv', 'NEXTSTAR' ],
-    'NITORI SMART TV'                           => [ 'KTCtv', 'NITORI' ],
-    'RANCON GOOGLE TV'                          => [ 'KTCtv', 'RANCON' ],
-    'STAR-TRACK 4K SMART TV'                    => [ 'KTCtv', 'STAR-TRACK' ],
-    'VIMEEL GOOGLE TV'                          => [ 'KTCtv', 'VIMEEL' ],
-    'VIMEEL GOOGLE TV 4K'                       => [ 'KTCtv', 'VIMEEL' ],
-    'VIOTTO SMART TV'                           => [ 'KTCtv', 'VIOTTO' ],
+    'EcoTV Plus'                                => [ 'KTCtv', 'SA', DeviceType::TELEVISION ],
+    'INCLO GOOGLE TV 4K'                        => [ 'KTCtv', 'INCLO', DeviceType::TELEVISION ],
+    'INNOVA GOOGLE TV'                          => [ 'KTCtv', 'INNOVA', DeviceType::TELEVISION ],
+    'INNOVA GOOGLE TV 4K'                       => [ 'KTCtv', 'INNOVA', DeviceType::TELEVISION ],
+    'JAMUNA SMART TV'                           => [ 'KTCtv', 'JAMUNA', DeviceType::TELEVISION ],
+    'MAXIPOWER SMART TV'                        => [ 'KTCtv', 'MAXIPOWER', DeviceType::TELEVISION ],
+    'NAKAMICHI GOOGLE TV'                       => [ 'KTCtv', 'NAKAMICHI', DeviceType::TELEVISION ],
+    'NAKAMICHI GOOGLE TV 4K'                    => [ 'KTCtv', 'NAKAMICHI', DeviceType::TELEVISION ],
+    'NEXTSTAR SMART TV'                         => [ 'KTCtv', 'NEXTSTAR', DeviceType::TELEVISION ],
+    'NITORI SMART TV'                           => [ 'KTCtv', 'NITORI', DeviceType::TELEVISION ],
+    'RANCON GOOGLE TV'                          => [ 'KTCtv', 'RANCON', DeviceType::TELEVISION ],
+    'STAR-TRACK 4K SMART TV'                    => [ 'KTCtv', 'STAR-TRACK', DeviceType::TELEVISION ],
+    'VIMEEL GOOGLE TV'                          => [ 'KTCtv', 'VIMEEL', DeviceType::TELEVISION ],
+    'VIMEEL GOOGLE TV 4K'                       => [ 'KTCtv', 'VIMEEL', DeviceType::TELEVISION ],
+    'VIOTTO SMART TV'                           => [ 'KTCtv', 'VIOTTO', DeviceType::TELEVISION ],
 
     'TMS-KR01P'                                 => [ 'KTS (JP)', 'IPN99 RTD1319 TOA' ],
 
@@ -28638,7 +28638,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'LGT-08QA-2301'                             => [ 'Leica', 'CSX8' ],
 
-    'LENCO 4K smart TV'                         => [ 'Lenco', 'Israel' ],
+    'LENCO 4K smart TV'                         => [ 'Lenco', 'Israel', DeviceType::TELEVISION ],
     'Lenovo TB-8506N'                           => [ 'Lenco', 'Lenovo Tab K8', DeviceType::TABLET ],
 
     'H67A2'                                     => [ 'LENIX', 'MAX' ],
@@ -28652,7 +28652,7 @@ DeviceModels::$ANDROID_MODELS = [
     'A301LV'                                    => [ 'Lenovo', 'A301LV' ],
     'A401LV'                                    => [ 'Lenovo', 'TAB8', DeviceType::TABLET ],
     'A7700'                                     => [ 'Lenovo', 'A7700' ],
-    'AQUOS 60LX765A'                            => [ 'Lenovo', 'LenovoTV 40S9;LenovoTV 50S9;AQUOS 40U1;AQUOS 50U1；AQUOS 58U1; AQUOS 60LX765A' ],
+    'AQUOS 60LX765A'                            => [ 'Lenovo', 'LenovoTV 40S9;LenovoTV 50S9;AQUOS 40U1;AQUOS 50U1；AQUOS 58U1; AQUOS 60LX765A', DeviceType::TELEVISION ],
     'AQUOS 65UR30A'                             => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A' ],
     'AQUOS 70UD30A'                             => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A' ],
     'AQUOS 70UG30A'                             => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A' ],
@@ -28813,12 +28813,12 @@ DeviceModels::$ANDROID_MODELS = [
     'Lenovo TB128XU'                            => [ 'Lenovo', 'Tab M10 Plus 3rd Gen', DeviceType::TABLET ],
     'Lenovo TB223FC'                            => [ 'Lenovo', '启天K10 Pro' ],
     'Lenovo TB226XC'                            => [ 'Lenovo', '启天K10 Pro' ],
-    'Lenovo TV 32A3'                            => [ 'Lenovo', '32A3 40A3 43A3 49A3' ],
-    'Lenovo TV 40S9'                            => [ 'Lenovo', 'LenovoTV 40S9;LenovoTV 50S9;AQUOS 40U1;AQUOS 50U1；AQUOS 58U1; AQUOS 60LX765A' ],
-    'Lenovo TV 49E82'                           => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A' ],
-    'Lenovo TV 50S52'                           => [ 'Lenovo', 'LenovoTV 50S52;AQUOS LCD-50S1A' ],
-    'Lenovo TV 55E82'                           => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A' ],
-    'Lenovo TV 58S9'                            => [ 'Lenovo', 'LenovoTV 40S9;LenovoTV 50S9;AQUOS 40U1;AQUOS 50U1；AQUOS 58U1; AQUOS 60LX765A' ],
+    'Lenovo TV 32A3'                            => [ 'Lenovo', '32A3 40A3 43A3 49A3', DeviceType::TELEVISION ],
+    'Lenovo TV 40S9'                            => [ 'Lenovo', 'LenovoTV 40S9;LenovoTV 50S9;AQUOS 40U1;AQUOS 50U1；AQUOS 58U1; AQUOS 60LX765A', DeviceType::TELEVISION ],
+    'Lenovo TV 49E82'                           => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A', DeviceType::TELEVISION ],
+    'Lenovo TV 50S52'                           => [ 'Lenovo', 'LenovoTV 50S52;AQUOS LCD-50S1A', DeviceType::TELEVISION ],
+    'Lenovo TV 55E82'                           => [ 'Lenovo', '55E82,49E82,50U3A,58U3A,70UD30A,60UD30A,80UD30A,65UR30A', DeviceType::TELEVISION ],
+    'Lenovo TV 58S9'                            => [ 'Lenovo', 'LenovoTV 40S9;LenovoTV 50S9;AQUOS 40U1;AQUOS 50U1；AQUOS 58U1; AQUOS 60LX765A', DeviceType::TELEVISION ],
     'Lenovo X2Pt5'                              => [ 'Lenovo', 'X2 Pro' ],
     'Lenovo X3c70'                              => [ 'Lenovo', 'X3c70' ],
     'Lenovo YT-J706X'                           => [ 'Lenovo', 'Yoga Tab 11', DeviceType::TABLET ],
@@ -28928,7 +28928,7 @@ DeviceModels::$ANDROID_MODELS = [
     'M309-EEA'                                  => [ 'LEVIRTU', 'M309' ],
     'M893-EEA'                                  => [ 'LEVIRTU', 'M893' ],
 
-    'LEXA SMART 2K TV'                          => [ 'LEXA', 'Uruguay' ],
+    'LEXA SMART 2K TV'                          => [ 'LEXA', 'Uruguay', DeviceType::TELEVISION ],
 
     'LBOX500'                                   => [ 'Lexibook', 'Playdroid' ],
     'LT10'                                      => [ 'Lexibook', 'LT10' ],
@@ -29085,7 +29085,7 @@ DeviceModels::$ANDROID_MODELS = [
     'LPD-11W'                                   => [ 'LitByLeia', 'LUME' ],
 
     'LLO41F'                                    => [ 'LLOYD', 'Havells India Ltd' ],
-    'LLOYD SMART TV 2K'                         => [ 'LLOYD', 'Havells India Ltd' ],
+    'LLOYD SMART TV 2K'                         => [ 'LLOYD', 'Havells India Ltd', DeviceType::TELEVISION ],
 
     'H11-EEA'                                   => [ 'LNMBBS', 'H11' ],
     'L18-EEA'                                   => [ 'LNMBBS', 'L18' ],
@@ -29396,7 +29396,7 @@ DeviceModels::$ANDROID_MODELS = [
     'M820-EEA'                                  => [ 'MAGCH', 'M820' ],
     'M821-EEA'                                  => [ 'MAGCH', 'M821' ],
 
-    'MagentaTV Stick (2. Generation)'           => [ 'MagentaTV', 'Stick (2. Gen.)' ],
+    'MagentaTV Stick (2. Generation)'           => [ 'MagentaTV', 'Stick (2. Gen.)', DeviceType::TELEVISION ],
 
     'JACK'                                      => [ 'Majestic', 'JACK' ],
     'JOE'                                       => [ 'Majestic', 'JOE' ],
@@ -29440,7 +29440,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Mara Phones X1'                            => [ 'Mara Phones', 'Mara X1' ],
     'Mara Phones Z1'                            => [ 'Mara Phones', 'Mara Z1' ],
 
-    'MARCEL Android TV'                         => [ 'Marcel', 'Asia, EU (Including UK), Australia, Africa' ],
+    'MARCEL Android TV'                         => [ 'Marcel', 'Asia, EU (Including UK), Australia, Africa', DeviceType::TELEVISION ],
 
     'Pad M11 EEA'                               => [ 'MARVUE', 'Pad M11', DeviceType::TABLET ],
 
@@ -29501,7 +29501,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'MASETR-G Android Monitor'                  => [ 'Master-G', 'Chile,Bolivia,Peru' ],
     'MASTER-G Android Monitor'                  => [ 'Master-G', 'Chile,Bolivia,Peru' ],
-    'MASTER-G Android TV'                       => [ 'Master-G', 'Chile, Bolivia,Peru,Argentina' ],
+    'MASTER-G Android TV'                       => [ 'Master-G', 'Chile, Bolivia,Peru,Argentina', DeviceType::TELEVISION ],
 
     'HP4411'                                    => [ 'MauritiusTelecom', 'HP4411-MT' ],
 
@@ -29754,8 +29754,8 @@ DeviceModels::$ANDROID_MODELS = [
     'MEOBox 4K (HP4C02)'                        => [ 'MEO(Portugal)', 'MEOBox Android TV 4K', DeviceType::TELEVISION ],
     'MEOBox 4K (VSB3918)'                       => [ 'MEO(Portugal)', 'MEOBox 4K VSB' ],
     'MEOBox 4K DV8985'                          => [ 'MEO(Portugal)', 'MEO TV Box 4K', DeviceType::TELEVISION ],
-    'MEO TV Box 4K (DIW377)'                    => [ 'MEO(Portugal)', 'MEOBox 4K v2' ],
-    'MEO TV Box 4K (DIW3930)'                   => [ 'MEO(Portugal)', 'MEOBox 4K' ],
+    'MEO TV Box 4K (DIW377)'                    => [ 'MEO(Portugal)', 'MEOBox 4K v2', DeviceType::TELEVISION ],
+    'MEO TV Box 4K (DIW3930)'                   => [ 'MEO(Portugal)', 'MEOBox 4K', DeviceType::TELEVISION ],
 
     'METHOD XI 8600'                            => [ 'METHOD_XI', 'KW IWB' ],
 
@@ -29860,7 +29860,7 @@ DeviceModels::$ANDROID_MODELS = [
     'MACH 10'                                   => [ 'MicroTouch', 'M1 IC0 N702' ],
     'MACH MP'                                   => [ 'MicroTouch', 'M1 IC0 N702 MP' ],
 
-    'MILECTRIC Android TV'                      => [ 'MILECTRIC', 'SPAIN, MOROCCO, PORTUGAL' ],
+    'MILECTRIC Android TV'                      => [ 'MILECTRIC', 'SPAIN, MOROCCO, PORTUGAL', DeviceType::TELEVISION ],
 
     'MimioProG5'                                => [ 'Mimio', 'MimioPro-G XX5' ],
 
@@ -29903,9 +29903,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Miramage Smart Display'                    => [ 'Miramage', 'MTJ-X43FLS' ],
 
-    'mirarel JTB Google TV'                     => [ 'mirarel', '16MBTW+' ],
+    'mirarel JTB Google TV'                     => [ 'mirarel', '16MBTW+', DeviceType::TELEVISION ],
 
-    'Miray 4k google tv'                        => [ 'MIRAY', 'Peru' ],
+    'Miray 4k google tv'                        => [ 'MIRAY', 'Peru', DeviceType::TELEVISION ],
     'TPM4G E108'                                => [ 'MIRAY', 'TPM4G E108 A' ],
 
     'N630'                                      => [ 'Mitac', 'N630' ],
@@ -30026,18 +30026,18 @@ DeviceModels::$ANDROID_MODELS = [
     'V Pro 2'                                   => [ 'Mobiwire', 'V Pro 2 4G' ],
     'WM26'                                      => [ 'Mobiwire', 'MobiTab', DeviceType::TABLET ],
 
-    'Ticwatch E'                                => [ 'Mobvoi', 'Ticwatch S Smartwatch; Ticwatch E Smartwatch' ],
-    'TicWatch E2'                               => [ 'Mobvoi', 'TicWatch E2/S2' ],
-    'TicWatch Pro 3'                            => [ 'Mobvoi', 'TicWatch Pro 3 Cellular/LTE; TicWatch Pro 3 Ultra' ],
-    'TicWatch Pro 3 GPS'                        => [ 'Mobvoi', 'TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS' ],
-    'TicWatch Pro 3 Ultra'                      => [ 'Mobvoi', 'TicWatch Pro 3 Cellular/LTE; TicWatch Pro 3 Ultra' ],
-    'TicWatch Pro 3 Ultra GPS'                  => [ 'Mobvoi', 'TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS' ],
-    'TicWatch Pro 3U'                           => [ 'Mobvoi', 'TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS' ],
-    'TicWatch Pro 5'                            => [ 'Mobvoi', 'TicWatch Atlas;TicWatch Pro 5;TicWatch Pro 5 Enduro' ],
-    'TicWatch Pro S'                            => [ 'Mobvoi', 'TicWatch Pro' ],
-    'TicWatch Pro X'                            => [ 'Mobvoi', 'TicWatch Pro 3' ],
-    'Ticwatch S'                                => [ 'Mobvoi', 'Ticwatch S Smartwatch; Ticwatch E Smartwatch' ],
-    'TicWatch S2'                               => [ 'Mobvoi', 'TicWatch E2/S2' ],
+    'Ticwatch E'                                => [ 'Mobvoi', 'Ticwatch S Smartwatch; Ticwatch E Smartwatch', DeviceType::WATCH ],
+    'TicWatch E2'                               => [ 'Mobvoi', 'TicWatch E2/S2', DeviceType::WATCH ],
+    'TicWatch Pro 3'                            => [ 'Mobvoi', 'TicWatch Pro 3 Cellular/LTE; TicWatch Pro 3 Ultra', DeviceType::WATCH ],
+    'TicWatch Pro 3 GPS'                        => [ 'Mobvoi', 'TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS', DeviceType::WATCH ],
+    'TicWatch Pro 3 Ultra'                      => [ 'Mobvoi', 'TicWatch Pro 3 Cellular/LTE; TicWatch Pro 3 Ultra', DeviceType::WATCH ],
+    'TicWatch Pro 3 Ultra GPS'                  => [ 'Mobvoi', 'TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS', DeviceType::WATCH ],
+    'TicWatch Pro 3U'                           => [ 'Mobvoi', 'TicWatch Pro 3 GPS; TicWatch Pro 3 Ultra GPS', DeviceType::WATCH ],
+    'TicWatch Pro 5'                            => [ 'Mobvoi', 'TicWatch Atlas;TicWatch Pro 5;TicWatch Pro 5 Enduro', DeviceType::WATCH ],
+    'TicWatch Pro S'                            => [ 'Mobvoi', 'TicWatch Pro', DeviceType::WATCH ],
+    'TicWatch Pro X'                            => [ 'Mobvoi', 'TicWatch Pro 3', DeviceType::WATCH ],
+    'Ticwatch S'                                => [ 'Mobvoi', 'Ticwatch S Smartwatch; Ticwatch E Smartwatch', DeviceType::WATCH ],
+    'TicWatch S2'                               => [ 'Mobvoi', 'TicWatch E2/S2', DeviceType::WATCH ],
 
     'MD-07P'                                    => [ 'Mode1', 'Mode1Pocket' ],
     'MD G1212U'                                 => [ 'Mode1', 'MP1' ],
@@ -30072,7 +30072,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Defy 2'                                    => [ 'Motorola', 'Defy 2' ],
     'DVM4KA01'                                  => [ 'Motorola', 'DVM4KA01' ],
     'fijisc'                                    => [ 'Motorola', 'moto e(6i)' ],
-    'FlipkartTVPro'                             => [ 'Motorola', 'FlipkartTVPro' ],
+    'FlipkartTVPro'                             => [ 'Motorola', 'FlipkartTVPro', DeviceType::TELEVISION ],
     'HS1'                                       => [ 'Motorola', 'HS1' ],
     'Lenovo K10'                                => [ 'Motorola', 'Lenovo K10' ],
     'Lenovo K11 Power'                          => [ 'Motorola', 'Lenovo K11 Power' ],
@@ -30231,7 +30231,7 @@ DeviceModels::$ANDROID_MODELS = [
     'moto z3'                                   => [ 'Motorola', 'Moto Z(3)' ],
     'moto[SPACE]g(50)'                          => [ 'Motorola', 'moto g51' ],
     'penangf'                                   => [ 'Motorola', 'moto g13' ],
-    'rolaTV'                                    => [ 'Motorola', 'MotorolaTV' ],
+    'rolaTV'                                    => [ 'Motorola', 'MotorolaTV', DeviceType::TELEVISION ],
     'SabahLite'                                 => [ 'Motorola', 'moto e13' ],
     'Smart FHD TV'                              => [ 'Motorola', 'Smart FHD TV', DeviceType::TELEVISION ],
     'ThinkPhone 25 by motorola'                 => [ 'Motorola', 'ThinkPhone 25 by motorola' ],
@@ -30310,7 +30310,7 @@ DeviceModels::$ANDROID_MODELS = [
     'L452'                                      => [ 'Moviltelco Trade', 'mtt L452' ],
 
     'Jappy Kids'                                => [ 'Movistar', 'Jappy Kids' ],
-    'VIP5242A'                                  => [ 'Movistar', 'Telefonica ATV' ],
+    'VIP5242A'                                  => [ 'Movistar', 'Telefonica ATV', DeviceType::TELEVISION ],
 
     'T2310'                                     => [ 'Moxee Technologies', 'Moxee T2310' ],
 
@@ -30340,41 +30340,41 @@ DeviceModels::$ANDROID_MODELS = [
 
     'L200'                                      => [ 'Mswipe', 'WiseposGo' ],
 
-    'ANAM4KAndroidTV'                           => [ 'MTC', 'ANAM' ],
-    'andrino 4K Android TV'                     => [ 'MTC', 'ANDRINO' ],
-    'DWSUMMUS4KAndroidTV'                       => [ 'MTC', 'DWSUMMUS' ],
+    'ANAM4KAndroidTV'                           => [ 'MTC', 'ANAM', DeviceType::TELEVISION ],
+    'andrino 4K Android TV'                     => [ 'MTC', 'ANDRINO', DeviceType::TELEVISION ],
+    'DWSUMMUS4KAndroidTV'                       => [ 'MTC', 'DWSUMMUS', DeviceType::TELEVISION ],
     'DWSUMMUS 4K Android TV'                    => [ 'MTC', 'DWSUMMUS 4K Android TV', DeviceType::TELEVISION ],
-    'ENTV 4K Android TV'                        => [ 'MTC', 'ENTV' ],
-    'ENTV4KAndroidTV'                           => [ 'MTC', 'ENTV' ],
-    'GRANZ4KAndroidTV'                          => [ 'MTC', 'GRANZ' ],
-    'Hansung 4K Android TV'                     => [ 'MTC', 'Hansung' ],
-    'Hansung4KAndroidTV'                        => [ 'MTC', 'Hansung' ],
-    'Infiniton 2K Android TV'                   => [ 'MTC', 'Infiniton' ],
-    'Infiniton 4K Android TV'                   => [ 'MTC', 'Infiniton' ],
+    'ENTV 4K Android TV'                        => [ 'MTC', 'ENTV', DeviceType::TELEVISION ],
+    'ENTV4KAndroidTV'                           => [ 'MTC', 'ENTV', DeviceType::TELEVISION ],
+    'GRANZ4KAndroidTV'                          => [ 'MTC', 'GRANZ', DeviceType::TELEVISION ],
+    'Hansung 4K Android TV'                     => [ 'MTC', 'Hansung', DeviceType::TELEVISION ],
+    'Hansung4KAndroidTV'                        => [ 'MTC', 'Hansung', DeviceType::TELEVISION ],
+    'Infiniton 2K Android TV'                   => [ 'MTC', 'Infiniton', DeviceType::TELEVISION ],
+    'Infiniton 4K Android TV'                   => [ 'MTC', 'Infiniton', DeviceType::TELEVISION ],
     'JAHAN VINESH 4K'                           => [ 'MTC', 'JAHANVINESH' ],
-    'JVC TV Ultra'                              => [ 'MTC', 'JVC' ],
-    'JVC US 4K Android TV'                      => [ 'MTC', 'JVC' ],
-    'KIVI 4K Android TV'                        => [ 'MTC', 'KIVI' ],
-    'KLEINZ4KAndroidTV'                         => [ 'MTC', 'KLEINZ' ],
-    'Monex4KAndroidTV'                          => [ 'MTC', 'Monex' ],
-    'Olive 2K Android TV'                       => [ 'MTC', 'Olive' ],
-    'Olive 4K Android TV'                       => [ 'MTC', 'Olive' ],
+    'JVC TV Ultra'                              => [ 'MTC', 'JVC', DeviceType::TELEVISION ],
+    'JVC US 4K Android TV'                      => [ 'MTC', 'JVC', DeviceType::TELEVISION ],
+    'KIVI 4K Android TV'                        => [ 'MTC', 'KIVI', DeviceType::TELEVISION ],
+    'KLEINZ4KAndroidTV'                         => [ 'MTC', 'KLEINZ', DeviceType::TELEVISION ],
+    'Monex4KAndroidTV'                          => [ 'MTC', 'Monex', DeviceType::TELEVISION ],
+    'Olive 2K Android TV'                       => [ 'MTC', 'Olive', DeviceType::TELEVISION ],
+    'Olive 4K Android TV'                       => [ 'MTC', 'Olive', DeviceType::TELEVISION ],
     'Osmartphona'                               => [ 'MTC', 'Osmartphona' ],
     'Osmartphona Tablet'                        => [ 'MTC', 'Osmartphona Tablet', DeviceType::TABLET ],
     'Posfic 4K Android TV'                      => [ 'MTC', 'Posfic 4K Android TV', DeviceType::TELEVISION ],
     'S2000-Z0C11'                               => [ 'MTC', 'chile' ],
     'S4000-C0C10'                               => [ 'MTC', 'S4000-C0C10' ],
-    'SANSUI4KAndroidTV'                         => [ 'MTC', 'Sansui' ],
-    'SmartEver 4K Android TV'                   => [ 'MTC', 'SmartEver' ],
-    'SmartEver4KAndroidTV'                      => [ 'MTC', 'SmartEver' ],
+    'SANSUI4KAndroidTV'                         => [ 'MTC', 'Sansui', DeviceType::TELEVISION ],
+    'SmartEver 4K Android TV'                   => [ 'MTC', 'SmartEver', DeviceType::TELEVISION ],
+    'SmartEver4KAndroidTV'                      => [ 'MTC', 'SmartEver', DeviceType::TELEVISION ],
     'Smart Light'                               => [ 'MTC', 'Smart Light' ],
-    'STARGOLD 2KTV'                             => [ 'MTC', 'STARGOLD' ],
-    'STARGOLD 4K UHDTV'                         => [ 'MTC', 'STARGOLD' ],
-    'Tesla4KAndroidTV'                          => [ 'MTC', 'Tesla' ],
-    'VINCENT 2K Android TV'                     => [ 'MTC', 'VINCENT' ],
-    'VINCENT 4K Android TV'                     => [ 'MTC', 'VINCENT' ],
+    'STARGOLD 2KTV'                             => [ 'MTC', 'STARGOLD', DeviceType::TELEVISION ],
+    'STARGOLD 4K UHDTV'                         => [ 'MTC', 'STARGOLD', DeviceType::TELEVISION ],
+    'Tesla4KAndroidTV'                          => [ 'MTC', 'Tesla', DeviceType::TELEVISION ],
+    'VINCENT 2K Android TV'                     => [ 'MTC', 'VINCENT', DeviceType::TELEVISION ],
+    'VINCENT 4K Android TV'                     => [ 'MTC', 'VINCENT', DeviceType::TELEVISION ],
     'WasabiMango 4K Android TV'                 => [ 'MTC', 'WasabiMango 4K Android TV', DeviceType::TELEVISION ],
-    'WasabiMango4KAndroidTV'                    => [ 'MTC', 'WasabiMango' ],
+    'WasabiMango4KAndroidTV'                    => [ 'MTC', 'WasabiMango', DeviceType::TELEVISION ],
 
     'HP44H-mtel'                                => [ 'Mtel', 'HP44H' ],
 
@@ -30390,7 +30390,7 @@ DeviceModels::$ANDROID_MODELS = [
     'MTN-S810'                                  => [ 'MTN Group', 'MTN Smart S810' ],
     'MTN-TBW5982C3'                             => [ 'MTN Group', '5982C3' ],
 
-    'DV9135'                                    => [ 'MTS (RU)', 'IPTVSTB' ],
+    'DV9135'                                    => [ 'MTS (RU)', 'IPTVSTB', DeviceType::TELEVISION ],
 
     'KB10T'                                     => [ 'MUISOO', 'KB10T E' ],
 
@@ -30481,7 +30481,7 @@ DeviceModels::$ANDROID_MODELS = [
     'MS70'                                      => [ 'Multilaser', 'MS70' ],
     'MS80X'                                     => [ 'Multilaser', 'MS80X' ],
     'Multi Google TV'                           => [ 'Multilaser', 'Multi Google TV', DeviceType::TELEVISION ],
-    'Multilaser Android TV'                     => [ 'Multilaser', 'Brazil' ],
+    'Multilaser Android TV'                     => [ 'Multilaser', 'Brazil', DeviceType::TELEVISION ],
     'Multilaser E'                              => [ 'Multilaser', 'E' ],
     'Multilaser E 2'                            => [ 'Multilaser', 'E 2' ],
     'Multilaser E Lite'                         => [ 'Multilaser', 'E Lite' ],
@@ -30513,9 +30513,9 @@ DeviceModels::$ANDROID_MODELS = [
     'OBASMART 3'                                => [ 'Multilaser', 'OBASMART 3' ],
     'ULTRA 10'                                  => [ 'Multilaser', 'ULTRA 10' ],
 
-    'MULTYNET TV G4K'                           => [ 'MULTYNET', 'Parkistan' ],
+    'MULTYNET TV G4K'                           => [ 'MULTYNET', 'Parkistan', DeviceType::TELEVISION ],
 
-    'MundoGoTV'                                 => [ 'Mundo', 'Chile' ],
+    'MundoGoTV'                                 => [ 'Mundo', 'Chile', DeviceType::TELEVISION ],
 
     'COMEK SMART 20Pro'                         => [ 'MYCOM', 'COMEK SMART 20' ],
     'COMEK Tab'                                 => [ 'MYCOM', 'COMEKPad', DeviceType::TABLET ],
@@ -30649,11 +30649,11 @@ DeviceModels::$ANDROID_MODELS = [
     'NBFP07PMKG'                                => [ 'Nabi', 'Fisher Price Learning Tablet', DeviceType::TABLET ],
     'SNB02-NV7A'                                => [ 'Nabi', '2S Tablet', DeviceType::TABLET ],
 
-    'Nano 2K SMART TV'                          => [ 'Nano', 'Thailand' ],
-    'Nano 4K SMART TV'                          => [ 'Nano', 'Thailand' ],
-    'Nano Android TV'                           => [ 'Nano', 'Thailand' ],
-    'Nano FHD Android TV'                       => [ 'Nano', 'Thailand' ],
-    'Nano UHD Android TV'                       => [ 'Nano', 'Thailand' ],
+    'Nano 2K SMART TV'                          => [ 'Nano', 'Thailand', DeviceType::TELEVISION ],
+    'Nano 4K SMART TV'                          => [ 'Nano', 'Thailand', DeviceType::TELEVISION ],
+    'Nano Android TV'                           => [ 'Nano', 'Thailand', DeviceType::TELEVISION ],
+    'Nano FHD Android TV'                       => [ 'Nano', 'Thailand', DeviceType::TELEVISION ],
+    'Nano UHD Android TV'                       => [ 'Nano', 'Thailand', DeviceType::TELEVISION ],
 
     'X1LTE'                                     => [ 'Natcom', 'X1LTE' ],
 
@@ -30825,7 +30825,7 @@ DeviceModels::$ANDROID_MODELS = [
     'NOA N8'                                    => [ 'NOA Mobile', 'N8' ],
 
     '4K Smart FF TV'                            => [ 'Noblex', '4K Smart FF TV', DeviceType::TELEVISION ],
-    '4K Smart GMTV'                             => [ 'Noblex', '4K Smart GMTV' ],
+    '4K Smart GMTV'                             => [ 'Noblex', '4K Smart GMTV', DeviceType::TELEVISION ],
     'A50UNS'                                    => [ 'Noblex', 'A50' ],
     'A60UNS'                                    => [ 'Noblex', 'A60' ],
     'B30'                                       => [ 'Noblex', 'B30' ],
@@ -30842,7 +30842,7 @@ DeviceModels::$ANDROID_MODELS = [
     'NBX-T7014'                                 => [ 'Noblex', 'NBX-T7014' ],
     'NOBLEX Smart TV'                           => [ 'Noblex', 'Smart TV', DeviceType::TELEVISION ],
     'Noblex TV'                                 => [ 'Noblex', 'TV', DeviceType::TELEVISION ],
-    'NoblexTV'                                  => [ 'Noblex', 'NoblexTV' ],
+    'NoblexTV'                                  => [ 'Noblex', 'NoblexTV', DeviceType::TELEVISION ],
     'NS 2K SMART TV'                            => [ 'Noblex', 'NS 2K SMART TV', DeviceType::TELEVISION ],
     'NS 4K SMART TV'                            => [ 'Noblex', 'NS 4K SMART TV', DeviceType::TELEVISION ],
     'Smart TV 4K'                               => [ 'Noblex', 'Smart TV 4K', DeviceType::TELEVISION ],
@@ -30979,7 +30979,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'NOVAT-10'                                  => [ 'NOVATAB', 'T10' ],
 
-    'Now TV Android TV 3103A'                   => [ 'NowTV', '3103A' ],
+    'Now TV Android TV 3103A'                   => [ 'NowTV', '3103A', DeviceType::TELEVISION ],
 
     'A502ZT'                                    => [ 'Nubia', 'Fold' ],
     'NX779J'                                    => [ 'Nubia', 'REDMAGIC 10 Air' ],
@@ -31112,8 +31112,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Titan 10'                                  => [ 'Odys', 'Titan 10 LTE' ],
     'XELIO HD10'                                => [ 'Odys', 'XELIO HD10' ],
 
-    'OK 4K Android TV'                          => [ 'OK (Mediamark)', 'OK' ],
-    'OK Google TV'                              => [ 'OK (Mediamark)', 'OK' ],
+    'OK 4K Android TV'                          => [ 'OK (Mediamark)', 'OK', DeviceType::TELEVISION ],
+    'OK Google TV'                              => [ 'OK (Mediamark)', 'OK', DeviceType::TELEVISION ],
 
     'TK708 EEA'                                 => [ 'okayseamedia', 'TK708' ],
 
@@ -31125,7 +31125,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'CT3'                                       => [ 'Olive Oil', 'OliveOil Model 3' ],
     'Octopus A83 CT4'                           => [ 'Olive Oil', 'CT4' ],
-    'Olive 4K UHDTV'                            => [ 'Olive Oil', 'Olive' ],
+    'Olive 4K UHDTV'                            => [ 'Olive Oil', 'Olive', DeviceType::TELEVISION ],
 
     'FORM300'                                   => [ 'Olivetti', 'FORM300' ],
 
@@ -31295,7 +31295,7 @@ DeviceModels::$ANDROID_MODELS = [
     '100146663'                                 => [ 'onn.', 'onn. 12 Tablet Pro', DeviceType::TABLET ],
     'sti6140d360'                               => [ 'onn.', 'onn. 4k TV', DeviceType::TELEVISION ],
 
-    'ONVO TV'                                   => [ 'ONVO', 'EMEA' ],
+    'ONVO TV'                                   => [ 'ONVO', 'EMEA', DeviceType::TELEVISION ],
 
     'Model A'                                   => [ 'ONYX', 'AKA Model A' ],
 
@@ -31859,8 +31859,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'OrbitWorld Tablet'                         => [ 'OrbitWorld', 'OrbitHome Tablet', DeviceType::TABLET ],
 
-    'ORCA FHD Android TV'                       => [ 'ORCA', 'Kuwait' ],
-    'ORCA UHD Android TV'                       => [ 'ORCA', 'Kuwait' ],
+    'ORCA FHD Android TV'                       => [ 'ORCA', 'Kuwait', DeviceType::TELEVISION ],
+    'ORCA UHD Android TV'                       => [ 'ORCA', 'Kuwait', DeviceType::TELEVISION ],
 
     'Pad 13'                                    => [ 'OSCAL', 'Pad13 RU', DeviceType::TABLET ],
     'Pad 50 Kids'                               => [ 'OSCAL', 'Pad 50 Kids RU', DeviceType::TABLET ],
@@ -32149,23 +32149,23 @@ DeviceModels::$ANDROID_MODELS = [
     'R16Pro PAD EEA'                            => [ 'PAITANRY', 'R16Pro PAD', DeviceType::TABLET ],
     'R16Pro PAD ROW'                            => [ 'PAITANRY', 'R16Pro PAD', DeviceType::TABLET ],
 
-    '2KTV-2TH'                                  => [ 'Panasonic', 'R3' ],
-    '2KTV-3MH'                                  => [ 'Panasonic', 'R3 GTV' ],
-    '2KTV-5SH'                                  => [ 'Panasonic', '2KTV-5SH' ],
-    '2KTV-5SHP'                                 => [ 'Panasonic', '2KTV-5SHP' ],
-    '2KTV-6SH'                                  => [ 'Panasonic', '2KTV-6SH' ],
-    '4KTV-0SU'                                  => [ 'Panasonic', '4KTV-0SU' ],
-    '4KTV-0SUF'                                 => [ 'Panasonic', '4KTV-0SUF' ],
-    '4KTV-0SUW'                                 => [ 'Panasonic', '4KTV-0SUW' ],
-    '4KTV-3MUP'                                 => [ 'Panasonic', 'R4 GTV' ],
-    '4KTV-3SU'                                  => [ 'Panasonic', '4KTV-3SU' ],
-    '4KTV-3SUC'                                 => [ 'Panasonic', '4KTV-3SUC' ],
-    '4KTV-3SUF'                                 => [ 'Panasonic', '4KTV-3SUF' ],
-    '4KTV-3SUP'                                 => [ 'Panasonic', '4KTV-3SUP' ],
-    '4KTV-4SUH'                                 => [ 'Panasonic', '4KTV-4SUH' ],
-    '4KTV-6SU'                                  => [ 'Panasonic', '4KTV-6SU' ],
-    '4KTV-6SUF'                                 => [ 'Panasonic', '4KTV-6SUF' ],
-    '4KTV-JUP'                                  => [ 'Panasonic', '4KTV-JUP' ],
+    '2KTV-2TH'                                  => [ 'Panasonic', 'R3', DeviceType::TELEVISION ],
+    '2KTV-3MH'                                  => [ 'Panasonic', 'R3 GTV', DeviceType::TELEVISION ],
+    '2KTV-5SH'                                  => [ 'Panasonic', '2KTV-5SH', DeviceType::TELEVISION ],
+    '2KTV-5SHP'                                 => [ 'Panasonic', '2KTV-5SHP', DeviceType::TELEVISION ],
+    '2KTV-6SH'                                  => [ 'Panasonic', '2KTV-6SH', DeviceType::TELEVISION ],
+    '4KTV-0SU'                                  => [ 'Panasonic', '4KTV-0SU', DeviceType::TELEVISION ],
+    '4KTV-0SUF'                                 => [ 'Panasonic', '4KTV-0SUF', DeviceType::TELEVISION ],
+    '4KTV-0SUW'                                 => [ 'Panasonic', '4KTV-0SUW', DeviceType::TELEVISION ],
+    '4KTV-3MUP'                                 => [ 'Panasonic', 'R4 GTV', DeviceType::TELEVISION ],
+    '4KTV-3SU'                                  => [ 'Panasonic', '4KTV-3SU', DeviceType::TELEVISION ],
+    '4KTV-3SUC'                                 => [ 'Panasonic', '4KTV-3SUC', DeviceType::TELEVISION ],
+    '4KTV-3SUF'                                 => [ 'Panasonic', '4KTV-3SUF', DeviceType::TELEVISION ],
+    '4KTV-3SUP'                                 => [ 'Panasonic', '4KTV-3SUP', DeviceType::TELEVISION ],
+    '4KTV-4SUH'                                 => [ 'Panasonic', '4KTV-4SUH', DeviceType::TELEVISION ],
+    '4KTV-6SU'                                  => [ 'Panasonic', '4KTV-6SU', DeviceType::TELEVISION ],
+    '4KTV-6SUF'                                 => [ 'Panasonic', '4KTV-6SUF', DeviceType::TELEVISION ],
+    '4KTV-JUP'                                  => [ 'Panasonic', '4KTV-JUP', DeviceType::TELEVISION ],
     '4S806 Z31S'                                => [ 'Panasonic', 'TH-43JX580C' ],
     '9 inch SDU'                                => [ 'Panasonic', 'SDU' ],
     '9S61Z ZQ20S'                               => [ 'Panasonic', '43GX580C' ],
@@ -32368,7 +32368,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Philips Google TV TA6 LT'                  => [ 'Philips', 'Google TV TA6', DeviceType::TELEVISION ],
     'Philips Google TV TA7'                     => [ 'Philips', 'Google TV TA7', DeviceType::TELEVISION ],
     'Philips Google TV TB3'                     => [ 'Philips', 'Google TV TB3', DeviceType::TELEVISION ],
-    'Philips Google TV TC1'                     => [ 'Philips', '7231 series' ],
+    'Philips Google TV TC1'                     => [ 'Philips', '7231 series', DeviceType::TELEVISION ],
     'Philips S257'                              => [ 'Philips', 'S257' ],
     'Philips S260'                              => [ 'Philips', 'S260' ],
     'Philips S310X'                             => [ 'Philips', 'S310X' ],
@@ -32531,7 +32531,7 @@ DeviceModels::$ANDROID_MODELS = [
     'TAB TS101S'                                => [ 'Point Of View', 'TAB TS101S LTE', DeviceType::TABLET ],
 
     'A7X PTAB735X'                              => [ 'Polaroid', 'A7X PTAB735X', DeviceType::TABLET ],
-    'AQUOS-TVE19K'                              => [ 'Polaroid', 'AQUOS-TVE19K' ],
+    'AQUOS-TVE19K'                              => [ 'Polaroid', 'AQUOS-TVE19K', DeviceType::TELEVISION ],
     'BDL0232PR'                                 => [ 'Polaroid', 'BDL0232PR' ],
     'BDL424'                                    => [ 'Polaroid', 'BDL424' ],
     'BDL1064PR001'                              => [ 'Polaroid', 'BDL1064PR001' ],
@@ -32574,12 +32574,12 @@ DeviceModels::$ANDROID_MODELS = [
     'P5047A'                                    => [ 'Polaroid', 'Cosmo Z' ],
     'P5526A'                                    => [ 'Polaroid', 'P5526A' ],
     'PMID7102DC'                                => [ 'Polaroid', 'PMID7102DC' ],
-    'POCMTV000'                                 => [ 'Polaroid', 'POCMTV000' ],
-    'POLA-TVE19K'                               => [ 'Polaroid', 'POLA-TVE19K' ],
-    'POLA-TVE19M'                               => [ 'Polaroid', 'POLA-TVE19M' ],
+    'POCMTV000'                                 => [ 'Polaroid', 'POCMTV000', DeviceType::TELEVISION ],
+    'POLA-TVE19K'                               => [ 'Polaroid', 'POLA-TVE19K', DeviceType::TELEVISION ],
+    'POLA-TVE19M'                               => [ 'Polaroid', 'POLA-TVE19M', DeviceType::TELEVISION ],
     'Polaroid 2K Android TV'                    => [ 'Polaroid', '2K Android TV', DeviceType::TELEVISION ],
     'Polaroid 4K Android TV'                    => [ 'Polaroid', '4K Android TV', DeviceType::TELEVISION ],
-    'Polaroid4KAndroidTV'                       => [ 'Polaroid', 'Polaroid4KAndroidTV' ],
+    'Polaroid4KAndroidTV'                       => [ 'Polaroid', 'Polaroid4KAndroidTV', DeviceType::TELEVISION ],
     'Polaroid Android TV'                       => [ 'Polaroid', 'Android TV', DeviceType::TELEVISION ],
     'POMDTB002'                                 => [ 'Polaroid', 'POMDTB002' ],
     'POMDTB005'                                 => [ 'Polaroid', 'POMDTB005' ],
@@ -33039,14 +33039,14 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Q LINE Series'                             => [ 'Q_LINE', 'Easy Touch Q LINE' ],
 
-    'Qbell 4K Android TV'                       => [ 'QBell', 'Italy' ],
-    'Qbell FHD Android TV'                      => [ 'QBell', 'Italy' ],
-    'Qbell UHD Android TV'                      => [ 'QBell', 'Italy' ],
+    'Qbell 4K Android TV'                       => [ 'QBell', 'Italy', DeviceType::TELEVISION ],
+    'Qbell FHD Android TV'                      => [ 'QBell', 'Italy', DeviceType::TELEVISION ],
+    'Qbell UHD Android TV'                      => [ 'QBell', 'Italy', DeviceType::TELEVISION ],
 
     'QSmart Plus'                               => [ 'QCELL', 'Qsmart' ],
 
-    'Qilive 4K Smart TV'                        => [ 'Qilive', 'France' ],
-    'Qilive Android TV'                         => [ 'Qilive', 'France, Spain, Portugal, Poland, Romania, Hungary' ],
+    'Qilive 4K Smart TV'                        => [ 'Qilive', 'France', DeviceType::TELEVISION ],
+    'Qilive Android TV'                         => [ 'Qilive', 'France, Spain, Portugal, Poland, Romania, Hungary', DeviceType::TELEVISION ],
     'QT21101'                                   => [ 'Qilive', 'Q1-21' ],
     'QT21101L'                                  => [ 'Qilive', 'QT201101L' ],
 
@@ -33637,7 +33637,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Rego'                                      => [ 'Rego', 'Chocolate' ],
 
     'BPL Smart'                                 => [ 'Reliance', 'Retail Limited' ],
-    'BPL Smart TV'                              => [ 'Reliance', 'Retail Limited' ],
+    'BPL Smart TV'                              => [ 'Reliance', 'Retail Limited', DeviceType::TELEVISION ],
     'IPSetTopBox'                               => [ 'Reliance', 'MCM3000' ],
     'RC505L-RW'                                 => [ 'Reliance', 'Orbic RC505L-RW' ],
 
@@ -33721,10 +33721,10 @@ DeviceModels::$ANDROID_MODELS = [
     'M132-EEA'                                  => [ 'RUSHAR', 'M132' ],
     'M159-EEA'                                  => [ 'RUSHAR', 'M159' ],
 
-    'SVISION 2K Android TV'                     => [ 'S Vision', 'SVISION' ],
+    'SVISION 2K Android TV'                     => [ 'S Vision', 'SVISION', DeviceType::TELEVISION ],
     'SVISION Android Monitor'                   => [ 'S Vision', 'Japan,USA,Australia, Italy,German' ],
     'Svision Android TV'                        => [ 'S Vision', 'S android TV', DeviceType::TELEVISION ],
-    'Svision Android TV 2K'                     => [ 'S Vision', 'Australia' ],
+    'Svision Android TV 2K'                     => [ 'S Vision', 'Australia', DeviceType::TELEVISION ],
 
     'Neon Smarta 2 H'                           => [ 'Safaricom', 'Neon Smarta 2' ],
     'Neon Smarta 2 K'                           => [ 'Safaricom', 'Neon Smarta 2' ],
@@ -34630,7 +34630,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'AiPro2K'                                   => [ 'Sansui', 'AiPro2K' ],
     'AiPro2KN'                                  => [ 'Sansui', 'AiPro2KN' ],
-    'AOW4KMNTV'                                 => [ 'Sansui', 'AOW4KMNTV' ],
+    'AOW4KMNTV'                                 => [ 'Sansui', 'AOW4KMNTV', DeviceType::TELEVISION ],
     'Apollo Premium2K TV'                       => [ 'Sansui', 'Apollo Premium2K TV', DeviceType::TELEVISION ],
     'ETAB I7043G'                               => [ 'Sansui', 'Tab 7"', DeviceType::TABLET ],
     'ETAB I7043G VP3'                           => [ 'Sansui', 'Tab 7"', DeviceType::TABLET ],
@@ -34646,11 +34646,11 @@ DeviceModels::$ANDROID_MODELS = [
     'Sansui Fun'                                => [ 'Sansui', 'Fun' ],
     'Sansui Nova'                               => [ 'Sansui', 'Nova' ],
     'Sansui Play'                               => [ 'Sansui', 'Play' ],
-    'SANSUI SmartTV'                            => [ 'Sansui', 'SmartTV' ],
+    'SANSUI SmartTV'                            => [ 'Sansui', 'SmartTV', DeviceType::TELEVISION ],
     'Sansui Switch'                             => [ 'Sansui', 'Switch' ],
     'SANSUI TV'                                 => [ 'Sansui', 'TV', DeviceType::TELEVISION ],
     'SANSUI TV FF'                              => [ 'Sansui', 'TV FF', DeviceType::TELEVISION ],
-    'SANSUITV UHD'                              => [ 'Sansui', 'SANSUITV UHD' ],
+    'SANSUITV UHD'                              => [ 'Sansui', 'SANSUITV UHD', DeviceType::TELEVISION ],
 
     '31TL04'                                    => [ 'Sanyo', 'Benesse' ],
     '40TL04'                                    => [ 'Sanyo', 'Benesse' ],
@@ -34659,11 +34659,11 @@ DeviceModels::$ANDROID_MODELS = [
 
     'P1+'                                       => [ 'SARL WISE TECHNOLOGIE', 'P1 Plus' ],
 
-    'HMB2213PW22WA'                             => [ 'Sasktel', 'maxTV Stream' ],
+    'HMB2213PW22WA'                             => [ 'Sasktel', 'maxTV Stream', DeviceType::TELEVISION ],
 
-    'SCEPTRE AndroidTV'                         => [ 'Sceptre', 'A557CV-UMRBX' ],
+    'SCEPTRE AndroidTV'                         => [ 'Sceptre', 'A557CV-UMRBX', DeviceType::TELEVISION ],
 
-    'SCHNEIDER AndroidTV'                       => [ 'SCHNEIDER', 'GMS55A1G' ],
+    'SCHNEIDER AndroidTV'                       => [ 'SCHNEIDER', 'GMS55A1G', DeviceType::TELEVISION ],
 
     'Schok Volt SV10Q'                          => [ 'Schok', 'SV10Q' ],
     'Schok Volt SV67Q'                          => [ 'Schok', 'SV67Q' ],
@@ -34750,7 +34750,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'ST11 EEA'                                  => [ 'SEWOO', 'ST11' ],
 
-    'Connect TV de SFR'                         => [ 'SFR.fr', 'Connect V3' ],
+    'Connect TV de SFR'                         => [ 'SFR.fr', 'Connect V3', DeviceType::TELEVISION ],
     'DV8219 SFR'                                => [ 'SFR.fr', 'FR' ],
 
     'SGIN X10 EEA'                              => [ 'SGIN', 'X10' ],
@@ -34808,63 +34808,63 @@ DeviceModels::$ANDROID_MODELS = [
     'A604SH'                                    => [ 'Sharp', 'AQUOS wish6' ],
     'A605SH'                                    => [ 'Sharp', 'AQUOS sense11' ],
     'AN-NP40'                                   => [ 'Sharp', 'AN-NP40' ],
-    'AQUOS-2KTVJ24-2'                           => [ 'Sharp', '2T-C**GF1/GF2' ],
-    'AQUOS-4KTVJ17'                             => [ 'Sharp', 'LC-US5/LC-UH5/4T-C**AJ1/4T-C70AU1' ],
-    'AQUOS-4KTVJ22'                             => [ 'Sharp', '4T-C**EN1/EQ1/ES1/EU1/EP1/FN1/FS1/FQ1' ],
-    'AQUOS-4KTVJ22-2'                           => [ 'Sharp', '4T-C**EN2/EL1/EJ1/EQ2/FN2/FL1/GQ3' ],
-    'AQUOS-4KTVJ23-1'                           => [ 'Sharp', '4T-C**GP1/GS1/GQ1/GN1' ],
-    'AQUOS-4KTVJ23-2'                           => [ 'Sharp', '4T-C**GP2/GQ2/GN2' ],
-    'AQUOS-4KTVJ24-2'                           => [ 'Sharp', '4T-C**GL1/GJ1/GJ2' ],
-    'AQUOS-4KTVJ25-1'                           => [ 'Sharp', '4T-C**HP1/HS1/HQ1/HV1, 4T-C65HN2, 4T-65L51A' ],
-    'AQUOS-4KTVJ25-2'                           => [ 'Sharp', '4T-C**HP2/HQ2/HN2, 4T-**L51A' ],
-    'AQUOS-4KTVJ26-1'                           => [ 'Sharp', '4T-**S9A/X9A' ],
-    'AQUOS-4KTVJ26-2'                           => [ 'Sharp', '4T-**S7A/X7A/X5A, 4T-48S9A' ],
-    'AQUOS-4KTVT17'                             => [ 'Sharp', 'LC-UA6800T/4T-C**AM1T' ],
-    'AQUOS-4KTVX17'                             => [ 'Sharp', 'LC-UA6800X' ],
-    'AQUOS-8KTVJ19'                             => [ 'Sharp', '8T-C**BW1' ],
-    'AQUOS-8KTVJ20'                             => [ 'Sharp', '8T-C**CX1' ],
-    'AQUOS-8KTVJ21'                             => [ 'Sharp', '8T-C**DW1/DX1' ],
-    'AQUOS-TVE19A'                              => [ 'Sharp', 'AQUOS-TVE19A' ],
-    'AQUOS-TVE19C'                              => [ 'Sharp', 'AQUOS-TVE19C' ],
-    'AQUOS-TVE19G'                              => [ 'Sharp', 'AQUOS-TVE19G' ],
-    'AQUOS-TVE21A'                              => [ 'Sharp', 'EQ3/DN5' ],
-    'AQUOS-TVE21A2'                             => [ 'Sharp', 'AQUOS-TVE21A2' ],
-    'AQUOS-TVE21B'                              => [ 'Sharp', 'AQUOS-TVE21B' ],
-    'AQUOS-TVE21C'                              => [ 'Sharp', 'AQUOS-TVE21C' ],
-    'AQUOS-TVE21F'                              => [ 'Sharp', 'EN3/EL3' ],
-    'AQUOS-TVE23A'                              => [ 'Sharp', 'FQ' ],
-    'AQUOS-TVH21A'                              => [ 'Sharp', '8T-C**DW1X' ],
-    'AQUOS-TVH21B'                              => [ 'Sharp', 'DL1X' ],
-    'AQUOS-TVH22A'                              => [ 'Sharp', 'EG1' ],
-    'AQUOS-TVH23C'                              => [ 'Sharp', 'FK1' ],
-    'AQUOS-TVJ18'                               => [ 'Sharp', '4T-C**AM1/AN1/AL1, 8T-C**AX1/AW1' ],
-    'AQUOS-TVJ19'                               => [ 'Sharp', '4T-C**BL1/BJ1/BN1/CL1/CN1/CQ1' ],
-    'AQUOS-TVJ19B'                              => [ 'Sharp', '4T-C**BN1/BL1' ],
-    'AQUOS-TVJ20B'                              => [ 'Sharp', '4T-C**BN1H/BL1H' ],
-    'AQUOS-TVJ21'                               => [ 'Sharp', '4T-C**DS1/DN1/DP1' ],
-    'AQUOS-TVJ21-2'                             => [ 'Sharp', '4T-C**DL1/DJ1/DQ1/DN2' ],
-    'AQUOS-TVL23A'                              => [ 'Sharp', 'AQUOS-TVL23A' ],
-    'AQUOS-TVL23B'                              => [ 'Sharp', 'AQUOS-TVL23B' ],
-    'AQUOS-TVN23A'                              => [ 'Sharp', 'AQUOS-TVN23A' ],
-    'AQUOS-TVP21A'                              => [ 'Sharp', 'DL1X' ],
-    'AQUOS-TVP22A'                              => [ 'Sharp', 'EG1' ],
-    'AQUOS-TVT18'                               => [ 'Sharp', 'AQUOS 8T-**AX1T' ],
-    'AQUOS-TVT23A'                              => [ 'Sharp', 'FV1' ],
-    'AQUOS-TVT23C'                              => [ 'Sharp', 'FK1' ],
-    'AQUOS-TVU19A'                              => [ 'Sharp', '4T-C60BK2UD' ],
-    'AQUOS-TVU23A'                              => [ 'Sharp', 'FV1' ],
-    'AQUOS-TVW21A'                              => [ 'Sharp', 'DJ1' ],
-    'AQUOS-TVW24A'                              => [ 'Sharp', 'HU8500' ],
-    'AQUOS-TVW24B'                              => [ 'Sharp', 'HL6500' ],
-    'AQUOS-TVW24C'                              => [ 'Sharp', 'HJ6000' ],
-    'AQUOS-TVX18'                               => [ 'Sharp', 'AQUOS 4T/8T-C**AL1X/AL2X/AX1X' ],
-    'AQUOS-TVX21A'                              => [ 'Sharp', '8T-C**DW1X/DW2X' ],
-    'AQUOS-TVX21B'                              => [ 'Sharp', 'DL1X' ],
-    'AQUOS-TVX22A'                              => [ 'Sharp', 'EG1' ],
-    'AQUOS-TVX23A'                              => [ 'Sharp', 'FV1' ],
-    'AQUOS-TVX23C'                              => [ 'Sharp', 'FK1' ],
-    'AQUOS-TVX26A'                              => [ 'Sharp', 'AQUOS-TVX26A' ],
-    'AQUOS TVE19A'                              => [ 'Sharp', 'AQUOS TVE19A' ],
+    'AQUOS-2KTVJ24-2'                           => [ 'Sharp', '2T-C**GF1/GF2', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ17'                             => [ 'Sharp', 'LC-US5/LC-UH5/4T-C**AJ1/4T-C70AU1', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ22'                             => [ 'Sharp', '4T-C**EN1/EQ1/ES1/EU1/EP1/FN1/FS1/FQ1', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ22-2'                           => [ 'Sharp', '4T-C**EN2/EL1/EJ1/EQ2/FN2/FL1/GQ3', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ23-1'                           => [ 'Sharp', '4T-C**GP1/GS1/GQ1/GN1', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ23-2'                           => [ 'Sharp', '4T-C**GP2/GQ2/GN2', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ24-2'                           => [ 'Sharp', '4T-C**GL1/GJ1/GJ2', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ25-1'                           => [ 'Sharp', '4T-C**HP1/HS1/HQ1/HV1, 4T-C65HN2, 4T-65L51A', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ25-2'                           => [ 'Sharp', '4T-C**HP2/HQ2/HN2, 4T-**L51A', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ26-1'                           => [ 'Sharp', '4T-**S9A/X9A', DeviceType::TELEVISION ],
+    'AQUOS-4KTVJ26-2'                           => [ 'Sharp', '4T-**S7A/X7A/X5A, 4T-48S9A', DeviceType::TELEVISION ],
+    'AQUOS-4KTVT17'                             => [ 'Sharp', 'LC-UA6800T/4T-C**AM1T', DeviceType::TELEVISION ],
+    'AQUOS-4KTVX17'                             => [ 'Sharp', 'LC-UA6800X', DeviceType::TELEVISION ],
+    'AQUOS-8KTVJ19'                             => [ 'Sharp', '8T-C**BW1', DeviceType::TELEVISION ],
+    'AQUOS-8KTVJ20'                             => [ 'Sharp', '8T-C**CX1', DeviceType::TELEVISION ],
+    'AQUOS-8KTVJ21'                             => [ 'Sharp', '8T-C**DW1/DX1', DeviceType::TELEVISION ],
+    'AQUOS-TVE19A'                              => [ 'Sharp', 'AQUOS-TVE19A', DeviceType::TELEVISION ],
+    'AQUOS-TVE19C'                              => [ 'Sharp', 'AQUOS-TVE19C', DeviceType::TELEVISION ],
+    'AQUOS-TVE19G'                              => [ 'Sharp', 'AQUOS-TVE19G', DeviceType::TELEVISION ],
+    'AQUOS-TVE21A'                              => [ 'Sharp', 'EQ3/DN5', DeviceType::TELEVISION ],
+    'AQUOS-TVE21A2'                             => [ 'Sharp', 'AQUOS-TVE21A2', DeviceType::TELEVISION ],
+    'AQUOS-TVE21B'                              => [ 'Sharp', 'AQUOS-TVE21B', DeviceType::TELEVISION ],
+    'AQUOS-TVE21C'                              => [ 'Sharp', 'AQUOS-TVE21C', DeviceType::TELEVISION ],
+    'AQUOS-TVE21F'                              => [ 'Sharp', 'EN3/EL3', DeviceType::TELEVISION ],
+    'AQUOS-TVE23A'                              => [ 'Sharp', 'FQ', DeviceType::TELEVISION ],
+    'AQUOS-TVH21A'                              => [ 'Sharp', '8T-C**DW1X', DeviceType::TELEVISION ],
+    'AQUOS-TVH21B'                              => [ 'Sharp', 'DL1X', DeviceType::TELEVISION ],
+    'AQUOS-TVH22A'                              => [ 'Sharp', 'EG1', DeviceType::TELEVISION ],
+    'AQUOS-TVH23C'                              => [ 'Sharp', 'FK1', DeviceType::TELEVISION ],
+    'AQUOS-TVJ18'                               => [ 'Sharp', '4T-C**AM1/AN1/AL1, 8T-C**AX1/AW1', DeviceType::TELEVISION ],
+    'AQUOS-TVJ19'                               => [ 'Sharp', '4T-C**BL1/BJ1/BN1/CL1/CN1/CQ1', DeviceType::TELEVISION ],
+    'AQUOS-TVJ19B'                              => [ 'Sharp', '4T-C**BN1/BL1', DeviceType::TELEVISION ],
+    'AQUOS-TVJ20B'                              => [ 'Sharp', '4T-C**BN1H/BL1H', DeviceType::TELEVISION ],
+    'AQUOS-TVJ21'                               => [ 'Sharp', '4T-C**DS1/DN1/DP1', DeviceType::TELEVISION ],
+    'AQUOS-TVJ21-2'                             => [ 'Sharp', '4T-C**DL1/DJ1/DQ1/DN2', DeviceType::TELEVISION ],
+    'AQUOS-TVL23A'                              => [ 'Sharp', 'AQUOS-TVL23A', DeviceType::TELEVISION ],
+    'AQUOS-TVL23B'                              => [ 'Sharp', 'AQUOS-TVL23B', DeviceType::TELEVISION ],
+    'AQUOS-TVN23A'                              => [ 'Sharp', 'AQUOS-TVN23A', DeviceType::TELEVISION ],
+    'AQUOS-TVP21A'                              => [ 'Sharp', 'DL1X', DeviceType::TELEVISION ],
+    'AQUOS-TVP22A'                              => [ 'Sharp', 'EG1', DeviceType::TELEVISION ],
+    'AQUOS-TVT18'                               => [ 'Sharp', 'AQUOS 8T-**AX1T', DeviceType::TELEVISION ],
+    'AQUOS-TVT23A'                              => [ 'Sharp', 'FV1', DeviceType::TELEVISION ],
+    'AQUOS-TVT23C'                              => [ 'Sharp', 'FK1', DeviceType::TELEVISION ],
+    'AQUOS-TVU19A'                              => [ 'Sharp', '4T-C60BK2UD', DeviceType::TELEVISION ],
+    'AQUOS-TVU23A'                              => [ 'Sharp', 'FV1', DeviceType::TELEVISION ],
+    'AQUOS-TVW21A'                              => [ 'Sharp', 'DJ1', DeviceType::TELEVISION ],
+    'AQUOS-TVW24A'                              => [ 'Sharp', 'HU8500', DeviceType::TELEVISION ],
+    'AQUOS-TVW24B'                              => [ 'Sharp', 'HL6500', DeviceType::TELEVISION ],
+    'AQUOS-TVW24C'                              => [ 'Sharp', 'HJ6000', DeviceType::TELEVISION ],
+    'AQUOS-TVX18'                               => [ 'Sharp', 'AQUOS 4T/8T-C**AL1X/AL2X/AX1X', DeviceType::TELEVISION ],
+    'AQUOS-TVX21A'                              => [ 'Sharp', '8T-C**DW1X/DW2X', DeviceType::TELEVISION ],
+    'AQUOS-TVX21B'                              => [ 'Sharp', 'DL1X', DeviceType::TELEVISION ],
+    'AQUOS-TVX22A'                              => [ 'Sharp', 'EG1', DeviceType::TELEVISION ],
+    'AQUOS-TVX23A'                              => [ 'Sharp', 'FV1', DeviceType::TELEVISION ],
+    'AQUOS-TVX23C'                              => [ 'Sharp', 'FK1', DeviceType::TELEVISION ],
+    'AQUOS-TVX26A'                              => [ 'Sharp', 'AQUOS-TVX26A', DeviceType::TELEVISION ],
+    'AQUOS TVE19A'                              => [ 'Sharp', 'AQUOS TVE19A', DeviceType::TELEVISION ],
     'd-41A'                                     => [ 'Sharp', 'dtab d-41A', DeviceType::TABLET ],
     'd-51C'                                     => [ 'Sharp', 'dtab d-51C', DeviceType::TABLET ],
     'FS8008'                                    => [ 'Sharp', 'AQUOS S2 Plus' ],
@@ -35053,10 +35053,10 @@ DeviceModels::$ANDROID_MODELS = [
     'SHARP 2K TV'                               => [ 'Sharp', '2K TV', DeviceType::TELEVISION ],
     'Sharp 4K Android TV'                       => [ 'Sharp', '4K Android TV', DeviceType::TELEVISION ],
     'SHARP 4K EU Android TV'                    => [ 'Sharp', '4K EU Android TV', DeviceType::TELEVISION ],
-    'Sharp 4K Google 5.0 TV'                    => [ 'Sharp', 'Dominica' ],
-    'SHARP 4K TVH'                              => [ 'Sharp', '4K TVH' ],
-    'SHARP 4K TVT'                              => [ 'Sharp', '4K TVT' ],
-    'SHARP 4K UHDTV'                            => [ 'Sharp', '4K UHDTV' ],
+    'Sharp 4K Google 5.0 TV'                    => [ 'Sharp', 'Dominica', DeviceType::TELEVISION ],
+    'SHARP 4K TVH'                              => [ 'Sharp', '4K TVH', DeviceType::TELEVISION ],
+    'SHARP 4K TVT'                              => [ 'Sharp', '4K TVT', DeviceType::TELEVISION ],
+    'SHARP 4K UHDTV'                            => [ 'Sharp', '4K UHDTV', DeviceType::TELEVISION ],
     'SHARP Android TV'                          => [ 'Sharp', 'Android TV', DeviceType::TELEVISION ],
     'SHARP FHD TV'                              => [ 'Sharp', 'FHD TV', DeviceType::TELEVISION ],
     'Sharp Google TV'                           => [ 'Sharp', 'Google TV', DeviceType::TELEVISION ],
@@ -35094,7 +35094,7 @@ DeviceModels::$ANDROID_MODELS = [
     'X4-SH'                                     => [ 'Sharp', 'X4' ],
 
     '4K Dongle Research'                        => [ 'Shenzhen SEI Robotics', '4K Dongle' ],
-    'ANDROID TV MEDIA BOX'                      => [ 'Shenzhen SEI Robotics', 'SEI103V' ],
+    'ANDROID TV MEDIA BOX'                      => [ 'Shenzhen SEI Robotics', 'SEI103V', DeviceType::TELEVISION ],
     'planck'                                    => [ 'Shenzhen SEI Robotics', 'AMLogic Ref' ],
 
     'SKIEDLA65'                                 => [ 'Shiarffe', 'Smart Board' ],
@@ -35104,7 +35104,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'X 50 EEA'                                  => [ 'shoudum', 'X 50' ],
 
-    'SHOWNIC 4K Google TV'                      => [ 'SHOWNIC', 'EMEA' ],
+    'SHOWNIC 4K Google TV'                      => [ 'SHOWNIC', 'EMEA', DeviceType::TELEVISION ],
 
     'Si01BB'                                    => [ 'SiAL', 'Bic camera' ],
 
@@ -35165,9 +35165,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'SOLARIN'                                   => [ 'Sirin', 'LABS SOLARIN' ],
 
-    'BAS-AT800'                                 => [ 'SK Broadband', 'BTV' ],
+    'BAS-AT800'                                 => [ 'SK Broadband', 'BTV', DeviceType::TELEVISION ],
     'BFX-UA300'                                 => [ 'SK Broadband', 'SWAN' ],
-    'BID-AI100'                                 => [ 'SK broadband', 'AI2 ATV' ],
+    'BID-AI100'                                 => [ 'SK broadband', 'AI2 ATV', DeviceType::TELEVISION ],
     'BID-AT200'                                 => [ 'SK broadband', 'SMART3' ],
     'BIP-AI100'                                 => [ 'SK broadband', 'AI2' ],
     'BIP-EB100'                                 => [ 'SK broadband', 'PlayZ' ],
@@ -35331,7 +35331,7 @@ DeviceModels::$ANDROID_MODELS = [
     'METZ 2K TV'                                => [ 'Skyworth', 'METZ 2K TV', DeviceType::TELEVISION ],
     'NT-01'                                     => [ 'Skyworth', 'NT-01' ],
     'SA 2K TV'                                  => [ 'Skyworth', 'SA 2K TV', DeviceType::TELEVISION ],
-    'UrTV1'                                     => [ 'Skyworth', 'UrTV1' ],
+    'UrTV1'                                     => [ 'Skyworth', 'UrTV1', DeviceType::TELEVISION ],
     'VGK02'                                     => [ 'Skyworth', 'VGK02' ],
 
     'TAB PRO 14'                                => [ 'SLIDER', 'S1000' ],
@@ -35401,12 +35401,12 @@ DeviceModels::$ANDROID_MODELS = [
     'A502SO'                                    => [ 'Sony', 'Xperia 10 VII' ],
     'A601SO'                                    => [ 'Sony', 'Xperia 1 VIII' ],
     'A602SO'                                    => [ 'Sony', 'Xperia 10 VIII' ],
-    'BRAVIA 2K GB ATV3'                         => [ 'Sony', 'BRAVIA 2K GB ATV3' ],
+    'BRAVIA 2K GB ATV3'                         => [ 'Sony', 'BRAVIA 2K GB ATV3', DeviceType::TELEVISION ],
     'BRAVIA 2K VH2'                             => [ 'Sony', 'BRAVIA VH2' ],
     'BRAVIA 4K AE1'                             => [ 'Sony', 'BRAVIA AE M6L' ],
     'BRAVIA 4K AE2'                             => [ 'Sony', 'BRAVIA AE2' ],
     'BRAVIA 4K AE3'                             => [ 'Sony', 'BRAVIA AE3' ],
-    'BRAVIA 4K GB ATV3'                         => [ 'Sony', 'BRAVIA 4K GB ATV3' ],
+    'BRAVIA 4K GB ATV3'                         => [ 'Sony', 'BRAVIA 4K GB ATV3', DeviceType::TELEVISION ],
     'BRAVIA 4K UR1'                             => [ 'Sony', 'BRAVIA 4K UR1' ],
     'BRAVIA 4K UR2'                             => [ 'Sony', 'BRAVIA 4K UR2' ],
     'BRAVIA 4K UR3'                             => [ 'Sony', 'BRAVIA 4K UR3' ],
@@ -35605,7 +35605,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Smooth 5'                                  => [ 'SSmooth', 'SMV15523216' ],
 
-    'STAR-X 2K Android TV'                      => [ 'Star-X', 'United Arab Emirates' ],
+    'STAR-X 2K Android TV'                      => [ 'Star-X', 'United Arab Emirates', DeviceType::TELEVISION ],
 
     'TE YL'                                     => [ 'StarBoard', 'Solution Inc' ],
 
@@ -35615,7 +35615,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'iHunt S26 ULTRA'                           => [ 'Starlight', 'Alpha 300' ],
     'NOTE TK02'                                 => [ 'Starlight', 'Alpha 300' ],
-    'STARLIGHT Android TV'                      => [ 'Starlight', 'Rumania' ],
+    'STARLIGHT Android TV'                      => [ 'Starlight', 'Rumania', DeviceType::TELEVISION ],
 
     'PLAY Click LTE'                            => [ 'Starmobile', 'PLAY Click LTE' ],
     'Starmobile PLAY GO'                        => [ 'Starmobile', 'Play Go' ],
@@ -35628,7 +35628,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Y11'                                       => [ 'Starmobile', 'Y11' ],
     'Y15'                                       => [ 'Starmobile', 'Y15' ],
 
-    'StarSat 4K TV'                             => [ 'STARSAT', 'United Arab Emirates' ],
+    'StarSat 4K TV'                             => [ 'STARSAT', 'United Arab Emirates', DeviceType::TELEVISION ],
 
     'HP44J-stc-tv-3.0'                          => [ 'stc myhome', 'stc-tv', DeviceType::TELEVISION ],
 
@@ -35651,7 +35651,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Tab7Q11'                                   => [ 'Storex', 'eZee\'Tab7Q11-M', DeviceType::TABLET ],
 
     '4K Hybrid STB'                             => [ 'Strong', 'SRT420' ],
-    'FHD Google TV Stick'                       => [ 'Strong', 'LEAP-UNA+' ],
+    'FHD Google TV Stick'                       => [ 'Strong', 'LEAP-UNA+', DeviceType::TELEVISION ],
     'Strong 2K Android TV'                      => [ 'Strong', '2K Android TV', DeviceType::TELEVISION ],
     'Strong 4K Android TV'                      => [ 'Strong', '4K Android TV', DeviceType::TELEVISION ],
 
@@ -35729,7 +35729,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'L4'                                        => [ 'SUNPHONE', 'L3' ],
 
-    'SUNSTECH SD ANDROID TV'                    => [ 'Sunstech', 'Spain / Portugal' ],
+    'SUNSTECH SD ANDROID TV'                    => [ 'Sunstech', 'Spain / Portugal', DeviceType::TELEVISION ],
 
     'CHIPPY'                                    => [ 'SUNTAK', 'CHIPPY S' ],
 
@@ -35765,7 +35765,7 @@ DeviceModels::$ANDROID_MODELS = [
     'SC 4317'                                   => [ 'Supersonic', 'SC 4317' ],
     'SC 4317BT'                                 => [ 'Supersonic', 'SC 4317BT' ],
     'SUPERSONIC 2K Smart TV'                    => [ 'Supersonic', '2K Smart TV', DeviceType::TELEVISION ],
-    'SUPERSONIC UHD Android TV'                 => [ 'Supersonic', 'USA' ],
+    'SUPERSONIC UHD Android TV'                 => [ 'Supersonic', 'USA', DeviceType::TELEVISION ],
     'TAB7091'                                   => [ 'Supersonic', 'TAB7091', DeviceType::TABLET ],
 
     'VOLT 5XL'                                  => [ 'Surgephone', 'SURGE' ],
@@ -36118,7 +36118,7 @@ DeviceModels::$ANDROID_MODELS = [
     '9491G'                                     => [ 'TCL', 'NXTPAPER 14' ],
     'A1 Alpha 21'                               => [ 'TCL', '20Y' ],
     'A600DL'                                    => [ 'TCL', 'A3X' ],
-    'BeyondTV2'                                 => [ 'TCL', 'BeyondTV2' ],
+    'BeyondTV2'                                 => [ 'TCL', 'BeyondTV2', DeviceType::TELEVISION ],
     'BPL TV'                                    => [ 'TCL', 'Percee TV', DeviceType::TELEVISION ],
     'MICROMAX TV'                               => [ 'TCL', 'Percee TV', DeviceType::TELEVISION ],
     'movo'                                      => [ 'TCL', 'LE50UHDE5692G' ],
@@ -36268,7 +36268,7 @@ DeviceModels::$ANDROID_MODELS = [
     'T952K'                                     => [ 'TCL', 'P80 Ultra' ],
     'T952P'                                     => [ 'TCL', 'P80 Ultra' ],
     'UnionTV'                                   => [ 'TCL', 'Union TV', DeviceType::TELEVISION ],
-    'WelcomeTV'                                 => [ 'TCL', 'HotelTV' ],
+    'WelcomeTV'                                 => [ 'TCL', 'HotelTV', DeviceType::TELEVISION ],
 
     'TeachmintX 75 Pro'                         => [ 'TeachmintX', 'Teachmint X PRO' ],
 
@@ -36893,11 +36893,11 @@ DeviceModels::$ANDROID_MODELS = [
 
     'RKG107 EEA'                                => [ 'Telas', 'RKG107' ],
 
-    'TELESYSTEM 4K Android TV'                  => [ 'TELE System', 'Italy，Poland,Czech,BeNeLux' ],
+    'TELESYSTEM 4K Android TV'                  => [ 'TELE System', 'Italy，Poland,Czech,BeNeLux', DeviceType::TELEVISION ],
 
     'Tele2'                                     => [ 'Tele2', 'Midi' ],
 
-    'Telecable ATV'                             => [ 'Telecable', 'tedi' ],
+    'Telecable ATV'                             => [ 'Telecable', 'tedi', DeviceType::TELEVISION ],
 
     'SmartTAB 1002'                             => [ 'Teleepoch', 'Essentiel B SmartTab 1002', DeviceType::TABLET ],
     'U680C'                                     => [ 'Teleepoch', 'UMX U680C' ],
@@ -36909,12 +36909,12 @@ DeviceModels::$ANDROID_MODELS = [
     'TEL-1013GIQA'                              => [ 'Telefunken', 'TEL-1013GIQA' ],
     'TEL-1014GIQ'                               => [ 'Telefunken', 'TEL-1014GIQ' ],
     'TEL-1014GIQA'                              => [ 'Telefunken', 'TEL-1014GIQA' ],
-    'Telefunken 2K SmartTV'                     => [ 'Telefunken', '2K SmartTV' ],
+    'Telefunken 2K SmartTV'                     => [ 'Telefunken', '2K SmartTV', DeviceType::TELEVISION ],
     'TELEFUNKEN 2K TV'                          => [ 'Telefunken', '2K TV', DeviceType::TELEVISION ],
     'TELEFUNKEN 4K TV'                          => [ 'Telefunken', '4K TV', DeviceType::TELEVISION ],
     'TELEFUNKEN 4K TV FF'                       => [ 'Telefunken', '4K TV FF', DeviceType::TELEVISION ],
     'TELEFUNKEN SMART TV'                       => [ 'Telefunken', 'SMART TV', DeviceType::TELEVISION ],
-    'TelefunkenTV'                              => [ 'Telefunken', 'TelefunkenTV' ],
+    'TelefunkenTV'                              => [ 'Telefunken', 'TelefunkenTV', DeviceType::TELEVISION ],
     'TF5X'                                      => [ 'Telefunken', 'TF5X' ],
     'TF6'                                       => [ 'Telefunken', 'TF6' ],
     'TF501 EC'                                  => [ 'Telefunken', 'TF501 EC' ],
@@ -36966,13 +36966,13 @@ DeviceModels::$ANDROID_MODELS = [
     'Teracube 2s'                               => [ 'Teracube', '2s' ],
     'Teracube One'                              => [ 'Teracube', 'One' ],
 
-    'AQUOS-TVE19J'                              => [ 'Tesco', 'Technika' ],
+    'AQUOS-TVE19J'                              => [ 'Tesco', 'Technika', DeviceType::TELEVISION ],
     'TECH-TVE19J'                               => [ 'Tesco', 'Technika' ],
     'W032I C3'                                  => [ 'Tesco', 'W032I C3' ],
 
-    'Tesla 2K Android TV'                       => [ 'Tesla', 'Venezuela' ],
-    'Tesla 4K Android TV'                       => [ 'Tesla', 'South American' ],
-    'Tesla Android TV'                          => [ 'Tesla', 'Venezuela' ],
+    'Tesla 2K Android TV'                       => [ 'Tesla', 'Venezuela', DeviceType::TELEVISION ],
+    'Tesla 4K Android TV'                       => [ 'Tesla', 'South American', DeviceType::TELEVISION ],
+    'Tesla Android TV'                          => [ 'Tesla', 'Venezuela', DeviceType::TELEVISION ],
     'Tesla L7.1'                                => [ 'Tesla', 'Tablet L7 1', DeviceType::TABLET ],
     'Tesla L8.1'                                => [ 'Tesla', 'Tablet L8.1', DeviceType::TABLET ],
     'Tesla SP3 4'                               => [ 'Tesla', 'Smartphone 3.4' ],
@@ -37019,13 +37019,13 @@ DeviceModels::$ANDROID_MODELS = [
     'Origin 679'                                => [ 'Thomson', 'Origin 679' ],
     'Origin 1010'                               => [ 'Thomson', 'Origin 1010' ],
     'Pad SE'                                    => [ 'Thomson', 'Pad SE', DeviceType::TABLET ],
-    'SPPL 2K GOOGLE TV'                         => [ 'Thomson', 'SPPL' ],
-    'SPPL 2K GSmartTV'                          => [ 'Thomson', 'SPPL 2K GSmartTV' ],
+    'SPPL 2K GOOGLE TV'                         => [ 'Thomson', 'SPPL', DeviceType::TELEVISION ],
+    'SPPL 2K GSmartTV'                          => [ 'Thomson', 'SPPL 2K GSmartTV', DeviceType::TELEVISION ],
     'SPPL4K'                                    => [ 'Thomson', 'SPPL' ],
     'SPPL 4K 65P'                               => [ 'Thomson', 'SPPL' ],
-    'SPPL 4K Google TV'                         => [ 'Thomson', 'SPPL' ],
-    'SPPL 4K GSmartTV'                          => [ 'Thomson', 'SPPL 4K GSmartTV' ],
-    'SPPL 4K GSmartTV FF'                       => [ 'Thomson', 'SPPL 4K GSmartTV FF' ],
+    'SPPL 4K Google TV'                         => [ 'Thomson', 'SPPL', DeviceType::TELEVISION ],
+    'SPPL 4K GSmartTV'                          => [ 'Thomson', 'SPPL 4K GSmartTV', DeviceType::TELEVISION ],
+    'SPPL 4K GSmartTV FF'                       => [ 'Thomson', 'SPPL 4K GSmartTV FF', DeviceType::TELEVISION ],
     'SPTEO10BK16'                               => [ 'Thomson', 'TEO10' ],
     'T13M4BK64LTE'                              => [ 'Thomson', 'T13M4BK64LTE' ],
     'TEO7RK'                                    => [ 'Thomson', 'TEO7RK' ],
@@ -37042,7 +37042,7 @@ DeviceModels::$ANDROID_MODELS = [
     'TEOX102'                                   => [ 'Thomson', 'TEOX102' ],
     'TEOX103'                                   => [ 'Thomson', 'TEOX103' ],
     'Thomson2K'                                 => [ 'Thomson', 'Thomson2K' ],
-    'Thomson 4K Smart TV'                       => [ 'Thomson', 'EMEA' ],
+    'Thomson 4K Smart TV'                       => [ 'Thomson', 'EMEA', DeviceType::TELEVISION ],
     'Thomson 140G'                              => [ 'Thomson', '140G' ],
     'Thomson 150'                               => [ 'Thomson', '150' ],
     'Thomson 240G'                              => [ 'Thomson', 'T240G' ],
@@ -37052,7 +37052,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Thomson Smart TV'                          => [ 'Thomson', 'Smart TV', DeviceType::TELEVISION ],
     'Thomson T50'                               => [ 'Thomson', 'T50' ],
     'Thomson TV'                                => [ 'Thomson', 'TV', DeviceType::TELEVISION ],
-    'ThomsonTV'                                 => [ 'Thomson', 'ThomsonTV' ],
+    'ThomsonTV'                                 => [ 'Thomson', 'ThomsonTV', DeviceType::TELEVISION ],
 
     'A10 A16 EU'                                => [ 'Tibuta', 'A10 A16' ],
     'A10 M EU'                                  => [ 'Tibuta', 'A10 M' ],
@@ -37074,9 +37074,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'T847 EEA'                                  => [ 'TOKECY', 'T847' ],
 
-    'TOKYO 4K GOOGLE TV'                        => [ 'TOKYO', 'Paraguay' ],
-    'TOKYO SMART 2K TV'                         => [ 'TOKYO', 'Paraguay' ],
-    'TOKYO SMART 4K TV'                         => [ 'TOKYO', 'Paraguay' ],
+    'TOKYO 4K GOOGLE TV'                        => [ 'TOKYO', 'Paraguay', DeviceType::TELEVISION ],
+    'TOKYO SMART 2K TV'                         => [ 'TOKYO', 'Paraguay', DeviceType::TELEVISION ],
+    'TOKYO SMART 4K TV'                         => [ 'TOKYO', 'Paraguay', DeviceType::TELEVISION ],
 
     'TL66'                                      => [ 'Tonino Lamborghini', 'Antares' ],
 
@@ -37119,8 +37119,8 @@ DeviceModels::$ANDROID_MODELS = [
     'l4300'                                     => [ 'Toshiba', 'L4300' ],
     'l5550'                                     => [ 'Toshiba', 'L5550/L5551/L5552' ],
     'l9450'                                     => [ 'Toshiba', 'L9450' ],
-    'SmartTV FFM'                               => [ 'Toshiba', 'taishan-jpT' ],
-    'ToshibaTV'                                 => [ 'Toshiba', 'ToshibaTV' ],
+    'SmartTV FFM'                               => [ 'Toshiba', 'taishan-jpT', DeviceType::TELEVISION ],
+    'ToshibaTV'                                 => [ 'Toshiba', 'ToshibaTV', DeviceType::TELEVISION ],
     'Toshiba TV with MIC'                       => [ 'Toshiba', 'TV with MIC', DeviceType::TELEVISION ],
     'TOSPASB'                                   => [ 'Toshiba', 'STB10' ],
     'U7900'                                     => [ 'Toshiba', 'laoshan Toshiba' ],
@@ -37218,9 +37218,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Fire II WiFi'                              => [ 'Turbo-X', 'Fire II (2GB) Tablet 10.1" WIFI', DeviceType::TABLET ],
     'TURBO-X Android TV'                        => [ 'Turbo-X', 'Android TV', DeviceType::TELEVISION ],
-    'TURBO-X FHD Android TV'                    => [ 'Turbo-X', 'Greece' ],
+    'TURBO-X FHD Android TV'                    => [ 'Turbo-X', 'Greece', DeviceType::TELEVISION ],
     'Turbo-X Smart TV'                          => [ 'Turbo-X', 'Smart TV', DeviceType::TELEVISION ],
-    'TURBO-X UHD Android TV'                    => [ 'Turbo-X', 'Greek and Bulgarian' ],
+    'TURBO-X UHD Android TV'                    => [ 'Turbo-X', 'Greek and Bulgarian', DeviceType::TELEVISION ],
     'Turbo X8'                                  => [ 'Turbo-X', 'Turbo X8' ],
 
     'Turbokids Star'                            => [ 'Turbokids', 'TurbokidsStarA100' ],
@@ -37229,11 +37229,11 @@ DeviceModels::$ANDROID_MODELS = [
 
     'TurboX Ray'                                => [ 'Turbopad', 'TurboX' ],
 
-    'TV StickL'                                 => [ 'TVCore', 'ts401l' ],
+    'TV StickL'                                 => [ 'TVCore', 'ts401l', DeviceType::TELEVISION ],
 
     '2E E450 2018'                              => [ 'TWOE', '2E E450A 2018' ],
 
-    'UD SMART TV'                               => [ 'UD (EU)', 'UD' ],
+    'UD SMART TV'                               => [ 'UD (EU)', 'UD', DeviceType::TELEVISION ],
 
     'UT2'                                       => [ 'ugee', 'UT1Lite NOEEA' ],
     'UT3'                                       => [ 'ugee', 'UT3 Drawing Pad', DeviceType::TABLET ],
@@ -37467,7 +37467,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Titan Slim'                                => [ 'Unihertz', 'Titan Slim' ],
     'UNIA62 S01'                                => [ 'Unihertz', 'TickTock-E' ],
 
-    'Unionaire Android TV'                      => [ 'Unionaire', 'UnionaireATV4K' ],
+    'Unionaire Android TV'                      => [ 'Unionaire', 'UnionaireATV4K', DeviceType::TELEVISION ],
 
     's6w'                                       => [ 'Uniscope', 's6w' ],
 
@@ -37582,9 +37582,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'UIT'                                       => [ 'VECT', 'IFPD' ],
 
-    'VEGA 4K Android TV'                        => [ 'Vega', 'European and African countries' ],
-    'VEGA FHD Android TV'                       => [ 'Vega', 'Tunisa, Europe and Algeria' ],
-    'VEGA UHD Android TV'                       => [ 'Vega', 'Tunisa, Europe and Algeria' ],
+    'VEGA 4K Android TV'                        => [ 'Vega', 'European and African countries', DeviceType::TELEVISION ],
+    'VEGA FHD Android TV'                       => [ 'Vega', 'Tunisa, Europe and Algeria', DeviceType::TELEVISION ],
+    'VEGA UHD Android TV'                       => [ 'Vega', 'Tunisa, Europe and Algeria', DeviceType::TELEVISION ],
 
     'GetMi Plus 95'                             => [ 'Veidoo', 'T30 PLUS' ],
     'OA-DUNE'                                   => [ 'Veidoo', 'T30 PLUS' ],
@@ -37754,7 +37754,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'B866V2'                                    => [ 'Viettel', 'B866V2' ],
     'V8802'                                     => [ 'Viettel', 'V8802' ],
-    'ViettelTV 4K BOX'                          => [ 'Viettel', 'ViettelTV 4K BOX' ],
+    'ViettelTV 4K BOX'                          => [ 'Viettel', 'ViettelTV 4K BOX', DeviceType::TELEVISION ],
 
     'Viewedge Tab 11'                           => [ 'VIEWEDGE', 'V11' ],
 
@@ -38557,7 +38557,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Neon Ultra 2 TZ'                           => [ 'Vodacom', 'Neon Ultra 2' ],
 
-    'GigaTV'                                    => [ 'Vodafone', 'GigaTV Net' ],
+    'GigaTV'                                    => [ 'Vodafone', 'GigaTV Net', DeviceType::TELEVISION ],
     'Maxis VFD700'                              => [ 'Vodafone', 'Smart ultra 7' ],
     'SmartV22'                                  => [ 'Vodafone', 'SmartV22' ],
     'VFD 310'                                   => [ 'Vodafone', 'Smart mini 7 ve' ],
@@ -38621,9 +38621,9 @@ DeviceModels::$ANDROID_MODELS = [
     'MERCURY Tough'                             => [ 'Vsun', 'MERCURY Tough' ],
     'SATURN SELFIE'                             => [ 'Vsun', 'SATURN Selfie' ],
 
-    'Smart 2K ATV4'                             => [ 'Vu Televisions', 'fushan vu' ],
-    'VU SMART TV'                               => [ 'Vu Televisions', '43GloLED' ],
-    'VU TV'                                     => [ 'Vu Televisions', 'huangshan emV' ],
+    'Smart 2K ATV4'                             => [ 'Vu Televisions', 'fushan vu', DeviceType::TELEVISION ],
+    'VU SMART TV'                               => [ 'Vu Televisions', '43GloLED', DeviceType::TELEVISION ],
+    'VU TV'                                     => [ 'Vu Televisions', 'huangshan emV', DeviceType::TELEVISION ],
 
     'N8 EEA'                                    => [ 'VUCATIMES', 'N8' ],
     'VucaPad NS20 EEA'                          => [ 'VUCATIMES', 'VucaPad NS20', DeviceType::TABLET ],
@@ -38770,14 +38770,14 @@ DeviceModels::$ANDROID_MODELS = [
     'WALPAD 10P'                                => [ 'Walton', 'WALPAD 10P', DeviceType::TABLET ],
     'WALPAD 11G'                                => [ 'Walton', 'WALPAD 11G', DeviceType::TABLET ],
     'Walpad11G'                                 => [ 'Walton', 'Walpad11G', DeviceType::TABLET ],
-    'WALTON GOOGLE TV5.0'                       => [ 'Walton', 'GOOGLE TV5.0' ],
+    'WALTON GOOGLE TV5.0'                       => [ 'Walton', 'GOOGLE TV5.0', DeviceType::TELEVISION ],
     'WALTON GOOGLE TV FF'                       => [ 'Walton', 'GOOGLE TV FF', DeviceType::TELEVISION ],
-    'WALTON GSMART 2KTV'                        => [ 'Walton', 'GSMART 2KTV' ],
-    'WALTON GSMART 4KTV'                        => [ 'Walton', 'GSMART 4KTV' ],
-    'WALTON GSMART 4KTV FF'                     => [ 'Walton', 'GSMART 4KTV FF' ],
-    'WALTON GSMART5.0 2KTV'                     => [ 'Walton', 'GSMART5.0 2KTV' ],
-    'WALTON GSMART5.0 4KTV'                     => [ 'Walton', 'GSMART5.0 4KTV' ],
-    'WALTON GSMART5.0 4KTV FF'                  => [ 'Walton', 'GSMART5.0 4KTV FF' ],
+    'WALTON GSMART 2KTV'                        => [ 'Walton', 'GSMART 2KTV', DeviceType::TELEVISION ],
+    'WALTON GSMART 4KTV'                        => [ 'Walton', 'GSMART 4KTV', DeviceType::TELEVISION ],
+    'WALTON GSMART 4KTV FF'                     => [ 'Walton', 'GSMART 4KTV FF', DeviceType::TELEVISION ],
+    'WALTON GSMART5.0 2KTV'                     => [ 'Walton', 'GSMART5.0 2KTV', DeviceType::TELEVISION ],
+    'WALTON GSMART5.0 4KTV'                     => [ 'Walton', 'GSMART5.0 4KTV', DeviceType::TELEVISION ],
+    'WALTON GSMART5.0 4KTV FF'                  => [ 'Walton', 'GSMART5.0 4KTV FF', DeviceType::TELEVISION ],
     'Walton Primo X5'                           => [ 'Walton', 'Primo X5' ],
     'WALTON UHD GOOGLE TV 5.0'                  => [ 'Walton', 'UHD GOOGLE TV 5.0', DeviceType::TELEVISION ],
     'WAS2KA11'                                  => [ 'Walton', 'WAS2KA11' ],
@@ -38832,9 +38832,9 @@ DeviceModels::$ANDROID_MODELS = [
     'KT1028'                                    => [ 'Whitedeer', 'KT1028A' ],
     'X7L'                                       => [ 'Whitedeer', 'X7' ],
 
-    'WIDEVU Google TV'                          => [ 'Widevu', '4K ATV5S' ],
-    'WIDEVU Smart TV'                           => [ 'Widevu', 'korea' ],
-    'Widevu UHD Android TV'                     => [ 'Widevu', 'Korea' ],
+    'WIDEVU Google TV'                          => [ 'Widevu', '4K ATV5S', DeviceType::TELEVISION ],
+    'WIDEVU Smart TV'                           => [ 'Widevu', 'korea', DeviceType::TELEVISION ],
+    'Widevu UHD Android TV'                     => [ 'Widevu', 'Korea', DeviceType::TELEVISION ],
 
     'Aix-AN00'                                  => [ 'Wiko', 'T20' ],
     'ArkF-AF00'                                 => [ 'Wiko', 'T40' ],
@@ -39082,8 +39082,8 @@ DeviceModels::$ANDROID_MODELS = [
     'ZPB17'                                     => [ 'X-View', 'ZPB17' ],
     'ZPB18'                                     => [ 'X-View', 'ZPB18' ],
 
-    'XD 2K Andriod TV'                          => [ 'XD-DML', 'XD' ],
-    'XD 4K Andriod TV'                          => [ 'XD-DML', 'ITALY' ],
+    'XD 2K Andriod TV'                          => [ 'XD-DML', 'XD', DeviceType::TELEVISION ],
+    'XD 4K Andriod TV'                          => [ 'XD-DML', 'ITALY', DeviceType::TELEVISION ],
 
     'G0035'                                     => [ 'XGIMI', 'MoGo 3 Pro' ],
     'H0031'                                     => [ 'XGIMI', 'MoGo 2 Plus' ],
@@ -39626,43 +39626,43 @@ DeviceModels::$ANDROID_MODELS = [
     'MiTV-AFKR0'                                => [ 'Xiaomi', 'TV Box S (2nd Gen)', DeviceType::TELEVISION ],
     'MiTV-AFMU0'                                => [ 'Xiaomi', 'TV Box S', DeviceType::TELEVISION ],
     'MiTV-AFMU1'                                => [ 'Xiaomi', 'TV Stick 4K (2nd Gen)', DeviceType::TELEVISION ],
-    'MiTV-AXFR0'                                => [ 'Xiaomi', 'Redmi MiTV' ],
-    'MiTV-AXFR1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-AXFR2'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-AXFU0'                                => [ 'Xiaomi', 'MiTV-AXFU0' ],
-    'MiTV-AXFU1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-AXSO0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-AXSO1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-AXSO2'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-AXTU0'                                => [ 'Xiaomi', 'MiTV-AXTU0' ],
-    'MiTV-AYFR0'                                => [ 'Xiaomi', 'MiTV-AYFR0' ],
-    'MiTV-MOEU0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOEU1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOQ0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOQ1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOQ2'                                => [ 'Xiaomi', 'MiTV' ],
+    'MiTV-AXFR0'                                => [ 'Xiaomi', 'Redmi MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXFR1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXFR2'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXFU0'                                => [ 'Xiaomi', 'MiTV-AXFU0', DeviceType::TELEVISION ],
+    'MiTV-AXFU1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXSO0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXSO1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXSO2'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-AXTU0'                                => [ 'Xiaomi', 'MiTV-AXTU0', DeviceType::TELEVISION ],
+    'MiTV-AYFR0'                                => [ 'Xiaomi', 'MiTV-AYFR0', DeviceType::TELEVISION ],
+    'MiTV-MOEU0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOEU1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOQ0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOQ1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOQ2'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
     'MiTV-MOOQ3'                                => [ 'Xiaomi', 'Redmi Smart TV', DeviceType::TELEVISION ],
-    'MiTV-MOOR0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOR1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOR2'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOR3'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOR4'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOOR6'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOSR0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOSR1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOSR2'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOSR3'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MOSR4'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MSOR0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MSSP0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MSSP1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MSSP2'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MSSP3'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MZTU0'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV-MZTU1'                                => [ 'Xiaomi', 'MiTV' ],
-    'MiTV3S'                                    => [ 'Xiaomi', 'MITV3S' ],
-    'MiTV4C'                                    => [ 'Xiaomi', 'MiTV4C' ],
-    'MiTV4I'                                    => [ 'Xiaomi', 'MiTV' ],
+    'MiTV-MOOR0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOR1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOR2'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOR3'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOR4'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOOR6'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOSR0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOSR1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOSR2'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOSR3'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MOSR4'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MSOR0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MSSP0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MSSP1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MSSP2'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MSSP3'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MZTU0'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV-MZTU1'                                => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
+    'MiTV3S'                                    => [ 'Xiaomi', 'MITV3S', DeviceType::TELEVISION ],
+    'MiTV4C'                                    => [ 'Xiaomi', 'MiTV4C', DeviceType::TELEVISION ],
+    'MiTV4I'                                    => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
     'Mi Watch'                                  => [ 'Xiaomi', '小米手表' ],
     'ONC'                                       => [ 'Xiaomi', 'Redmi 7' ],
     'pine'                                      => [ 'Xiaomi', 'Redmi 7A' ],
@@ -39728,7 +39728,7 @@ DeviceModels::$ANDROID_MODELS = [
     'XTouch X'                                  => [ 'Xtouch', 'X' ],
     'XTOUCH X10'                                => [ 'Xtouch', 'X10' ],
 
-    'XTRATECH Android TV'                       => [ 'Xtratech', 'South America,Ecuador' ],
+    'XTRATECH Android TV'                       => [ 'Xtratech', 'South America,Ecuador', DeviceType::TELEVISION ],
 
     'Quantum Q10x+'                             => [ 'XView', 'QUANTUM Q10XPLUS' ],
 
@@ -39942,10 +39942,10 @@ DeviceModels::$ANDROID_MODELS = [
     'CINEMAX PRIME'                             => [ 'Zen', 'Cinemax Prime' ],
     'M72 Smart'                                 => [ 'Zen', 'M72 Smart' ],
 
-    'Zephir 4K Android TV'                      => [ 'Zephir', 'Italy' ],
+    'Zephir 4K Android TV'                      => [ 'Zephir', 'Italy', DeviceType::TELEVISION ],
     'ZEPHIR Android TV 2K'                      => [ 'Zephir', '2K android TV', DeviceType::TELEVISION ],
-    'Zephir FHD Android TV'                     => [ 'Zephir', 'Italy' ],
-    'Zephir UHD Android TV'                     => [ 'Zephir', 'Italy' ],
+    'Zephir FHD Android TV'                     => [ 'Zephir', 'Italy', DeviceType::TELEVISION ],
+    'Zephir UHD Android TV'                     => [ 'Zephir', 'Italy', DeviceType::TELEVISION ],
 
     'Zettaly Avy ZA-407'                        => [ 'Zettaly', 'ZA-407' ],
 

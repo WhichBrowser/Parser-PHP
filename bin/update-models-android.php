@@ -74,6 +74,23 @@ const TABLET_LINES = [
     'Touchbook',        /* BLU */
 ];
 
+/*
+ * Televisions and TV boxes: "TV" in capitals inside a word, such as MatrixTV, MiTV,
+ * 4KTV or AQUOS-TVE19A, apart from the words in NOT_TV_WORDS, phones with a TV
+ * tuner, whose names end in DTV, and Hisense Infinity phones, HITV and a number.
+ */
+const NOT_TV_WORDS = [
+    'gtvr10s',          /* Ghia, a tablet maker */
+    'letv',             /* A brand that also makes phones */
+    'purektv',          /* A karaoke box */
+    'tv46410b01',       /* Vitumi 10.1 */
+];
+
+/* Watches: "watch" inside a word, such as TicWatch or ZenWatch, apart from these */
+const NOT_WATCH_WORDS = [
+    'lifewatch',        /* Kyocera LifeWatch, a medical gateway */
+];
+
 $options = getopt('', [ 'csv:', 'report:' ]);
 
 $source = isset($options['csv']) ? $options['csv'] : SOURCE_URL;
@@ -505,6 +522,60 @@ function isTabletName($name)
     return false;
 }
 
+function isWatchName($name)
+{
+    preg_match_all('/[\p{L}\p{N}]+/u', $name, $matches);
+
+    foreach ($matches[0] as $word) {
+        if (stripos($word, 'watch') !== false && !in_array(strtolower($word), NOT_WATCH_WORDS)) {
+            return true;
+        }
+    }
+
+    return false;
+}
+
+function isTelevisionName($name)
+{
+    if (preg_match('/\b(TV|Television)\b/i', $name)) {
+        return true;
+    }
+
+    preg_match_all('/[\p{L}\p{N}]+/u', $name, $matches);
+
+    foreach ($matches[0] as $word) {
+        if (strpos($word, 'TV') === false || in_array(strtolower($word), NOT_TV_WORDS)) {
+            continue;
+        }
+
+        /* Phones with a TV tuner, and Hisense Infinity phones */
+        if (preg_match('/(?<!UH)DTV$|^HITV\d/i', $word)) {
+            continue;
+        }
+
+        return true;
+    }
+
+    return false;
+}
+
+/*
+ * Model codes of phones often contain TV too (Wiko W-K380-TVM, HTC HTV33), so a model
+ * only counts when it spells out a television: Android TV, 4K TV, TV Box, ATV,
+ * AQUOS-TV, a brand followed by TV, or a lowercase word glued to TV (BouygtelTV).
+ */
+function isTelevisionModel($model)
+{
+    $phrases = '/(?:android|andriod|google(?:\s[\d.]+)?|smart|isdb|\dk|uhd|fhd)\s?tv\b'
+             . '|\btv\s?(?:box|stick)|^aquos-(?:\dk)?tv|^[a-z&]+ tv\b|\batv\d*\b|\bgtv\b/i';
+
+    if (preg_match('/^HITV\d/i', $model)) {
+        return false;
+    }
+
+    return preg_match($phrases, $model) === 1 || preg_match('/[a-z]TV\b/', $model) === 1;
+}
+
 function getDeviceType($name, &$doubtful, $entry)
 {
     $types = [];
@@ -513,11 +584,11 @@ function getDeviceType($name, &$doubtful, $entry)
         $types[] = 'TABLET';
     }
 
-    if (preg_match('/\bWatch\s?\d*\b/i', $name)) {
+    if (isWatchName($name)) {
         $types[] = 'WATCH';
     }
 
-    if (preg_match('/\b(TV|Television)\b/i', $name)) {
+    if (isTelevisionName($name) || isTelevisionModel($entry['key'])) {
         $types[] = 'TELEVISION';
     }
 
