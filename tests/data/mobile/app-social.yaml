@@ -134,3 +134,11 @@
     headers: 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 12_0_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Snapchat/10.43.0.25 (iPhone7,2; iOS 12.0.1; gzip)'
     readable: 'Snapchat 10.43.0.25 on an Apple iPhone 6 running iOS 12.0.1'
     result: { browser: { name: Snapchat, version: 10.43.0.25, type: 'app:social' }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, version: 12.0.1 }, device: { type: mobile, subtype: smart, manufacturer: Apple, model: 'iPhone 6' } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/23B85 [FBAN/FBIOS;FBAV/530.0.0.41.106;FBBV/812345678;FBDV/iPhone18,1;FBMD/iPhone;FBSN/iOS;FBSV/26.1;FBSS/3;FBID/phone;FBLC/en_US;FBOP/5;FBRV/0]'
+    readable: 'Facebook on an Apple iPhone 17 Pro running iOS 26.1'
+    result: { browser: { name: Facebook, type: 'app:social' }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, version: '26.1' }, device: { type: mobile, subtype: smart, manufacturer: Apple, model: 'iPhone 17 Pro' } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (iPad; CPU OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/22G86 [FBAN/FBIOS;FBAV/530.0.0.41.106;FBBV/812345678;FBDV/iPad16,3;FBMD/iPad;FBSN/iPadOS;FBSV/18.6;FBSS/2;FBID/tablet;FBLC/en_US;FBOP/5;FBRV/0]'
+    readable: 'Facebook on an Apple iPad Pro (11.0″, M4) running iPadOS 18.6'
+    result: { browser: { name: Facebook, type: 'app:social' }, engine: { name: Webkit, version: 605.1.15 }, os: { name: iOS, alias: iPadOS, version: '18.6' }, device: { type: tablet, manufacturer: Apple, model: 'iPad Pro (11.0″, M4)' } }
