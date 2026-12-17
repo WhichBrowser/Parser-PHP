@@ -18,6 +18,9 @@ use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
  * the User-Agent states unless that value is one Chromium freezes in its reduced
  * User-Agent (the Chrome version, Android 10, macOS 10.15.7, Windows NT 10.0).
  *
+ * Sec-CH-UA-Mobile is not read: it states a preference for a mobile experience,
+ * which a desktop browser can also send, not what the device is.
+ *
  * @internal
  */
 
@@ -130,14 +133,37 @@ class ClientHints
         }
 
         $definition = self::BRANDS[$best];
-        $version = !empty($full[$best]) ? $full[$best] : (!empty($brands[$best]) ? $brands[$best] : null);
+        $fullVersion = !empty($full[$best]) ? $full[$best] : $this->getFullVersion(isset($brands[$best]) ? $brands[$best] : '');
+        $version = !is_null($fullVersion) ? $fullVersion : (!empty($brands[$best]) ? $brands[$best] : null);
 
         if (isset($definition['using'])) {
             $this->applyUsing($definition['using'], $version);
             return;
         }
 
-        $this->applyBrowser($definition, $version, !empty($full[$best]));
+        $this->applyBrowser($definition, $version, !is_null($fullVersion));
+    }
+
+
+    /**
+     * Sec-CH-UA-Full-Version is the deprecated hint that Sec-CH-UA-Full-Version-List replaces.
+     * It carries the full version of the browser, so it only counts when it belongs to the
+     * same release as the brand version.
+     */
+
+    private function getFullVersion($significant)
+    {
+        $version = StructuredField::parseString($this->getHint('sec-ch-ua-full-version'));
+
+        if (is_null($version) || !preg_match('/^[0-9]+(\.[0-9]+)*$/', $version) || $significant === '') {
+            return null;
+        }
+
+        if (explode('.', $version)[0] != explode('.', $significant)[0]) {
+            return null;
+        }
+
+        return $version;
     }
 
 

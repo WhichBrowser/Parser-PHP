@@ -166,4 +166,36 @@ class ClientHintsTest extends TestCase
 
         $this->assertEquals('mobile', $result->device->type);
     }
+
+    public function testDeprecatedFullVersionRefinesTheVersion()
+    {
+        /* The Sec-CH-UA-Full-Version example from MDN */
+
+        $headers = [
+            'User-Agent'                => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.0.0 Safari/537.36',
+            'Sec-CH-UA'                 => '" Not A;Brand";v="99", "Chromium";v="96", "Google Chrome";v="96"',
+            'Sec-CH-UA-Mobile'          => '?0',
+            'Sec-CH-UA-Full-Version'    => '"96.0.4664.110"',
+            'Sec-CH-UA-Platform'        => '"Windows"',
+        ];
+
+        $result = new Parser($headers);
+        $this->assertEquals('96.0.4664.110', $result->browser->version->value);
+
+        $headers['Sec-CH-UA-Full-Version'] = '"95.0.4638.69"';
+        $result = new Parser($headers);
+        $this->assertEquals('96.0.0.0', $result->browser->version->value);
+    }
+
+    public function testFullVersionListWinsOverTheDeprecatedFullVersion()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.0.0 Safari/537.36',
+            'Sec-CH-UA'                     => '" Not A;Brand";v="99", "Chromium";v="98", "Google Chrome";v="98"',
+            'Sec-CH-UA-Full-Version'        => '"98.0.4750.1"',
+            'Sec-CH-UA-Full-Version-List'   => '" Not A;Brand";v="99.0.0.0", "Chromium";v="98.0.4750.0", "Google Chrome";v="98.0.4750.0"',
+        ]);
+
+        $this->assertEquals('98.0.4750.0', $result->browser->version->value);
+    }
 }
