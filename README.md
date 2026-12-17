@@ -102,10 +102,10 @@ or:
 $result = new WhichBrowser\Parser($_SERVER['HTTP_USER_AGENT']);
 ```
 
-Chromium based browsers reduce their useragent string and send the details in the User-Agent Client Hints headers instead. WhichBrowser reads these headers when they are present: `Sec-CH-UA` identifies browsers such as Brave, Vivaldi and DuckDuckGo that send the same useragent string as Chrome, and `Sec-CH-UA-Platform-Version` tells Windows 11 apart from Windows 10 and gives the real version of macOS and Android. Browsers send `Sec-CH-UA`, `Sec-CH-UA-Mobile` and `Sec-CH-UA-Platform` by default, the other hints only after the server asks for them with the `Accept-CH` response header:
+Chromium based browsers reduce their useragent string and send the details in the User-Agent Client Hints headers instead. WhichBrowser reads these headers when they are present: `Sec-CH-UA` identifies browsers such as Brave, Vivaldi and DuckDuckGo that send the same useragent string as Chrome, `Sec-CH-UA-Platform-Version` tells Windows 11 apart from Windows 10 and gives the real version of macOS and Android, `Sec-CH-UA-Model` gives the Android device model the useragent string hides, and `Sec-CH-UA-Form-Factors` tells headsets and large tablets apart from desktops. Browsers send `Sec-CH-UA`, `Sec-CH-UA-Mobile` and `Sec-CH-UA-Platform` by default, the other hints only after the server asks for them with the `Accept-CH` response header:
 
 ```php
-header('Accept-CH: Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform-Version');
+header('Accept-CH: Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform-Version, Sec-CH-UA-Model, Sec-CH-UA-Form-Factors');
 ```
 
 The browser then sends these hints with the following requests. Without the platform version, Windows NT 10.0 is reported as Windows 10/11, because the useragent string is the same on both, for Chrome 94 and Firefox 93 and later: the versions that were current when Windows 11 came out in October 2021. Older versions are reported as Windows 10. They can run on Windows 11 too if they were never updated, so this is a guess, but most of them run on the Windows 10 they were installed on.

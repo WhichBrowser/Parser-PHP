@@ -3,6 +3,8 @@ namespace WhichBrowserTest;
 
 use PHPUnit\Framework\TestCase;
 use WhichBrowser\Parser;
+use WhichBrowser\Model\Main;
+use WhichBrowser\Analyser\Header\ClientHints;
 use WhichBrowser\Analyser\Header\ClientHints\StructuredField;
 
 /**
@@ -144,6 +146,78 @@ class ClientHintsTest extends TestCase
         ]);
 
         $this->assertEquals('Chrome 140 on Windows 10/11', $result->toString());
+    }
+
+    public function testModelInTheUseragentWins()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Linux; Android 10; SM-G960F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36',
+            'Sec-CH-UA-Platform'            => '"Android"',
+            'Sec-CH-UA-Model'               => '"Pixel 8"',
+        ]);
+
+        $this->assertEquals('Samsung', $result->device->manufacturer);
+        $this->assertEquals('Galaxy S9', $result->device->model);
+    }
+
+    public function testModelNeedsAnAndroidPlatform()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36',
+            'Sec-CH-UA-Platform'            => '"Linux"',
+            'Sec-CH-UA-Model'               => '"SM-A125U"',
+        ]);
+
+        $this->assertEquals('Chrome 140 on Android 10', $result->toString());
+    }
+
+    public function testMostSpecificFormFactorWinsInAnyOrder()
+    {
+        foreach ([ '"Desktop", "XR"', '"XR", "Desktop"' ] as $formFactors) {
+            $result = new Parser([
+                'User-Agent'                => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+                'Sec-CH-UA-Form-Factors'    => $formFactors,
+            ]);
+
+            $this->assertEquals('headset', $result->device->type);
+        }
+    }
+
+    public function testFormFactorKeepsTheManufacturerAndModel()
+    {
+        $data = new Main();
+        $data->engine->name = 'Blink';
+        $data->device->type = 'desktop';
+        $data->device->manufacturer = 'Lenovo';
+        $data->device->model = 'ThinkPad X13';
+
+        new ClientHints([ 'sec-ch-ua-form-factors' => '"Tablet"' ], $data);
+
+        $this->assertEquals('tablet', $data->device->type);
+        $this->assertEquals('Lenovo', $data->device->manufacturer);
+        $this->assertEquals('ThinkPad X13', $data->device->model);
+    }
+
+    public function testFormFactorDropsTheSamsungDexGuessForAnotherFormFactorOnly()
+    {
+        $useragent = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/29.0 Chrome/136.0.0.0 Safari/537.36';
+
+        $headset = new Parser([ 'User-Agent' => $useragent, 'Sec-CH-UA-Form-Factors' => '"XR"' ]);
+        $this->assertEquals('Samsung Internet 29.0 on Android', $headset->toString());
+        $this->assertEquals('headset', $headset->device->type);
+
+        $desktop = new Parser([ 'User-Agent' => $useragent, 'Sec-CH-UA-Form-Factors' => '"Desktop"' ]);
+        $this->assertEquals('Samsung Internet 29.0 on a Samsung DeX running Android', $desktop->toString());
+    }
+
+    public function testFormFactorDoesNotReplaceAMobileType()
+    {
+        $result = new Parser([
+            'User-Agent'                    => 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36',
+            'Sec-CH-UA-Form-Factors'        => '"XR"',
+        ]);
+
+        $this->assertEquals('mobile', $result->device->type);
     }
 
     public function testDeprecatedFullVersionRefinesTheVersion()
