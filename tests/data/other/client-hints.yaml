@@ -24,12 +24,12 @@
     result: { browser: { name: Chrome, version: '149', type: browser }, engine: { name: Blink }, os: { name: 'OS X', alias: macOS, version: { value: '27.0', nickname: 'Golden Gate' }, architecture: arm64 }, device: { type: desktop, manufacturer: Apple, model: Macintosh } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36', Sec-Ch-Ua: '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"', Sec-Ch-Ua-Mobile: '?1', Sec-Ch-Ua-Full-Version: '"139.0.7258.123"', Sec-Ch-Ua-Arch: '""', Sec-Ch-Ua-Platform: '"Android"', Sec-Ch-Ua-Platform-Version: '"14.0.0"', Sec-Ch-Ua-Model: '"Pixel 8"', Sec-Ch-Ua-Bitness: '""', Sec-Ch-Ua-Full-Version-List: '"Not;A=Brand";v="99.0.0.0", "Google Chrome";v="139.0.7258.123", "Chromium";v="139.0.7258.123"' }
-    readable: 'Chrome 139 on a Pixel 8 running Android 14'
-    result: { browser: { name: Chrome, version: '139', type: browser }, engine: { name: Blink }, os: { name: Android, version: '14' }, device: { type: mobile, subtype: smart, model: 'Pixel 8' } }
+    readable: 'Chrome 139 on a Google Pixel 8 running Android 14'
+    result: { browser: { name: Chrome, version: '139', type: browser }, engine: { name: Blink }, os: { name: Android, version: '14' }, device: { type: mobile, subtype: smart, manufacturer: Google, model: 'Pixel 8' } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 16; 2412DPC0AG Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36 TwitterAndroid/12.41.0-prod.01 (312410001-r-01) 2412DPC0AG/16 (Xiaomi;2412DPC0AG;POCO;rodin_global;0;;1;2015)', Sec-CH-UA: '"Not:A-Brand";v="8", "Chromium";v="156", "Android WebView";v="156"', Sec-CH-UA-Mobile: '?1', Sec-CH-UA-Platform: '"Android"', Sec-CH-UA-Platform-Version: '"16.0.0"', Sec-CH-UA-Model: '"2412DPC0AG"', Sec-CH-UA-Full-Version-List: '"Not:A-Brand";v="8.0.0.0", "Chromium";v="156.0.8078.47", "Android WebView";v="156.0.8078.47"', Sec-CH-UA-Full-Version: '"156.0.8078.47"' }
-    readable: 'Twitter on a 2412DPC0AG running Android 16'
-    result: { browser: { name: Twitter, using: { name: 'Chromium WebView', version: '156' }, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '16' }, device: { type: mobile, subtype: smart, model: 2412DPC0AG } }
+    readable: 'Twitter on a Xiaomi Poco X7 Pro running Android 16'
+    result: { browser: { name: Twitter, using: { name: 'Chromium WebView', version: '156' }, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '16' }, device: { type: mobile, subtype: smart, manufacturer: Xiaomi, model: 'Poco X7 Pro' } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 15; M-KOPA X2 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/147.0.7727.111 Mobile Safari/537.36[FBAN/EMA;FBLC/en_GB;FBAV/509.0.0.4.214;FBCX/modulariab;]', sec-ch-ua: '"Android WebView";v="147", "Not.A/Brand";v="8", "Chromium";v="147"', sec-ch-ua-full-version: '"147.0.7727.111"', sec-ch-ua-full-version-list: '"Android WebView";v="147.0.7727.111", "Not.A/Brand";v="8.0.0.0", "Chromium";v="147.0.7727.111"', sec-ch-ua-mobile: '?1', sec-ch-ua-model: '"M-KOPA X2"', sec-ch-ua-platform: '"Android"', sec-ch-ua-platform-version: '"15.0.0"' }
     readable: 'Chromium WebView 147 on a M-KOPA X2 running Android 15'
@@ -80,8 +80,8 @@
     result: { browser: { name: Chrome, version: '137', type: browser }, engine: { name: Blink }, os: { name: Android, version: '12' }, device: { type: mobile, subtype: smart, manufacturer: Samsung, model: 'Galaxy A12' } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36', Sec-Ch-Ua: '"Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"', Sec-Ch-Ua-Mobile: '?1', Sec-Ch-Ua-Platform: '"Android"', Sec-Ch-Ua-Platform-Version: '"16.0.0"', Sec-Ch-Ua-Model: '"SM-S931U"', Sec-Ch-Ua-Full-Version-List: '"Chromium";v="148.0.7778.178", "Google Chrome";v="148.0.7778.178", "Not/A)Brand";v="99.0.0.0"' }
-    readable: 'Chrome 148 on a SM-S931U running Android 16'
-    result: { browser: { name: Chrome, version: '148', type: browser }, engine: { name: Blink }, os: { name: Android, version: '16' }, device: { type: mobile, subtype: smart, model: SM-S931U } }
+    readable: 'Chrome 148 on a Samsung Galaxy S25 running Android 16'
+    result: { browser: { name: Chrome, version: '148', type: browser }, engine: { name: Blink }, os: { name: Android, version: '16' }, device: { type: mobile, subtype: smart, manufacturer: Samsung, model: 'Galaxy S25' } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/29.0 Chrome/136.0.0.0 Safari/537.36', Sec-CH-UA-Form-Factors: '"Desktop", "XR"' }
     readable: 'Samsung Internet 29.0 on Android'
