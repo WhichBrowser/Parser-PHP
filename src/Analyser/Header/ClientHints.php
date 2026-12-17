@@ -71,15 +71,32 @@ class ClientHints
      */
 
     /**
-     * Sec-CH-UA-Platform values and the operating system name the User-Agent analysis uses
+     * Sec-CH-UA-Platform values and the operating system name the User-Agent analysis uses.
+     * These are all the values MDN documents except "Unknown", which matches no operating
+     * system. Chrome on iOS runs on WebKit, so its hints never reach this analyser.
      */
 
     const PLATFORMS = [
-        'Windows'   => 'Windows',
-        'macOS'     => 'OS X',
-        'Linux'     => 'Linux',
-        'Chrome OS' => 'Chrome OS',
-        'Android'   => 'Android',
+        'Android'       => 'Android',
+        'Chrome OS'     => 'Chrome OS',
+        'Chromium OS'   => 'Chrome OS',
+        'iOS'           => 'iOS',
+        'Linux'         => 'Linux',
+        'macOS'         => 'OS X',
+        'Windows'       => 'Windows',
+    ];
+
+    /**
+     * Android ABIs, which Sec-CH-UA-Arch can list instead of an architecture, most preferred
+     * first, such as "[arm64-v8a, armeabi-v7a, armeabi]"
+     */
+
+    const ABIS = [
+        'arm64-v8a'     => 'arm64',
+        'armeabi-v7a'   => 'arm',
+        'armeabi'       => 'arm',
+        'x86_64'        => 'x86_64',
+        'x86'           => 'x86',
     ];
 
     const FORM_FACTORS = [
@@ -348,9 +365,21 @@ class ClientHints
             return;
         }
 
-        $arch = StructuredField::parseString($this->getHint('sec-ch-ua-arch'));
+        $arch = strtolower(trim((string) StructuredField::parseString($this->getHint('sec-ch-ua-arch'))));
         $bitness = StructuredField::parseString($this->getHint('sec-ch-ua-bitness'));
         $wow64 = StructuredField::parseBoolean($this->getHint('sec-ch-ua-wow64'));
+
+        /* A list of Android ABIs names the architecture with its first, preferred, entry */
+
+        if (preg_match('/^\[([^,\]]*)/', $arch, $match)) {
+            $abi = trim($match[1]);
+
+            if (isset(self::ABIS[$abi])) {
+                $this->data->os->architecture = self::ABIS[$abi];
+            }
+
+            return;
+        }
 
         if ($arch != 'x86' && $arch != 'arm') {
             return;

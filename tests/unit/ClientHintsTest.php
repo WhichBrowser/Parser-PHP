@@ -185,6 +185,58 @@ class ClientHintsTest extends TestCase
         $this->assertEquals('arm', $this->architecture([ 'Sec-CH-UA-Arch' => '"arm"', 'Sec-CH-UA-Bitness' => '"32"' ]));
     }
 
+    public function testArchitectureInAnyCase()
+    {
+        /* MDN gives "ARM" as an example value */
+
+        $this->assertEquals('arm64', $this->architecture([ 'Sec-CH-UA-Arch' => '"ARM"', 'Sec-CH-UA-Bitness' => '"64"' ]));
+        $this->assertEquals('x86_64', $this->architecture([ 'Sec-CH-UA-Arch' => '"X86"', 'Sec-CH-UA-Bitness' => '"64"' ]));
+    }
+
+    public function testArchitectureFromAndroidAbis()
+    {
+        $headers = [
+            'User-Agent'            => 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36',
+            'Sec-CH-UA-Platform'    => '"Android"',
+        ];
+
+        /* The example from MDN */
+
+        $result = new Parser($headers + [ 'Sec-CH-UA-Arch' => '"[arm64-v8a, armeabi-v7a, armeabi]"' ]);
+        $this->assertEquals('arm64', $result->os->architecture);
+
+        $result = new Parser($headers + [ 'Sec-CH-UA-Arch' => '"[armeabi-v7a, armeabi]"', 'Sec-CH-UA-Bitness' => '"64"' ]);
+        $this->assertEquals('arm', $result->os->architecture);
+
+        $result = new Parser($headers + [ 'Sec-CH-UA-Arch' => '"[x86_64, x86]"' ]);
+        $this->assertEquals('x86_64', $result->os->architecture);
+
+        $result = new Parser($headers + [ 'Sec-CH-UA-Arch' => '"[mips]"' ]);
+        $this->assertNull($result->os->architecture);
+    }
+
+    public function testArchitectureOnEveryDocumentedPlatform()
+    {
+        $platforms = [
+            [ '"Chrome OS"', 'Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', 'x86_64' ],
+            [ '"Chromium OS"', 'Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', 'x86_64' ],
+            [ '"Linux"', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', 'x86_64' ],
+            [ '"macOS"', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', 'x86_64' ],
+            [ '"Unknown"', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', null ],
+        ];
+
+        foreach ($platforms as list($platform, $useragent, $expected)) {
+            $result = new Parser([
+                'User-Agent'            => $useragent,
+                'Sec-CH-UA-Platform'    => $platform,
+                'Sec-CH-UA-Arch'        => '"x86"',
+                'Sec-CH-UA-Bitness'     => '"64"',
+            ]);
+
+            $this->assertEquals($expected, $result->os->architecture, $platform);
+        }
+    }
+
     public function testArchitectureOfA32BitBrowserOn64BitWindows()
     {
         $this->assertEquals('x86_64', $this->architecture([ 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-Bitness' => '"32"', 'Sec-CH-UA-WoW64' => '?1' ]));
