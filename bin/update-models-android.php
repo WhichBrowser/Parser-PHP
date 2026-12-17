@@ -50,6 +50,30 @@ const NAME_BRANDS = [
     'realme'            => 'Realme',
 ];
 
+/*
+ * Tablet product lines: names with "tab" or "pad" inside a word, such as ACTAB1022,
+ * CreaPad, LIFETAB or WALPAD, are tablets, once the parts listed in NOT_TABLET_WORDS
+ * are removed. TABLET_LINES holds the tablet lines whose names contain neither.
+ */
+const NOT_TABLET_WORDS = [
+    'coolpad',          /* A phone brand */
+    'phonepad',         /* Tecno PhonePad, a phablet */
+    'portable',         /* Apolosign PortableTV */
+    'soundtab',         /* Hisense SoundTab, a portable speaker with a screen */
+    'table',            /* Any other word with "table" but not "tablet" */
+    'thinkpad',         /* Lenovo ThinkPad Stack projector */
+];
+
+const TABLET_LINES = [
+    'CITI Kids',        /* Digma */
+    'Fieldbook',        /* Archos and Logic Instrument, rugged tablets */
+    'GTKIDS',           /* Ghia */
+    'Logikids',         /* Logicom */
+    'Optima Kids',      /* Digma */
+    'SmartKids',        /* Prestigio */
+    'Touchbook',        /* BLU */
+];
+
 $options = getopt('', [ 'csv:', 'report:' ]);
 
 $source = isset($options['csv']) ? $options['csv'] : SOURCE_URL;
@@ -191,8 +215,9 @@ function readSupportedDevices($source)
             continue;
         }
 
+        /* Some names escape their quotes with a backslash */
         $rows[] = array_map(function ($value) {
-            return trim(preg_replace('/\s+/u', ' ', $value));
+            return trim(preg_replace('/\s+/u', ' ', str_replace([ "\\'", '\\"' ], [ "'", '"' ], $value)));
         }, $row);
     }
 
@@ -455,11 +480,36 @@ function pickEntry($list, &$conflicts)
     return $entry;
 }
 
+function isTabletName($name)
+{
+    foreach (TABLET_LINES as $line) {
+        if (preg_match('/\b' . preg_quote($line, '/') . '/i', $name)) {
+            return true;
+        }
+    }
+
+    preg_match_all('/[\p{L}\p{N}]+/u', $name, $matches);
+
+    foreach ($matches[0] as $word) {
+        $word = strtolower($word);
+
+        foreach (NOT_TABLET_WORDS as $part) {
+            $word = $part == 'table' ? preg_replace('/table(?!t)/', '', $word) : str_replace($part, '', $word);
+        }
+
+        if (strpos($word, 'tab') !== false || strpos($word, 'pad') !== false) {
+            return true;
+        }
+    }
+
+    return false;
+}
+
 function getDeviceType($name, &$doubtful, $entry)
 {
     $types = [];
 
-    if (preg_match('/\b(Tab|Tablet|Pad|MatePad|MediaPad|ZenPad)\s?\d*\b/i', $name)) {
+    if (isTabletName($name) || stripos($entry['key'], 'tablet') !== false) {
         $types[] = 'TABLET';
     }
 

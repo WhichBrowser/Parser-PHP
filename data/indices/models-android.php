@@ -1688,7 +1688,7 @@ DeviceModels::$ANDROID_INDEX = array (
   ),
   '@9.' => 
   array (
-    0 => '9.4\\\'\\\' FFF',
+    0 => '9.4\'\' FFF',
   ),
   '@90' => 
   array (
@@ -20488,7 +20488,7 @@ DeviceModels::$ANDROID_INDEX = array (
     3 => 'S Punk Pro',
     4 => 'S plus',
     5 => 'S TAB',
-    6 => 'S TAB 10\\\'\\\' II',
+    6 => 'S TAB 10\'\' II',
   ),
   '@S-' => 
   array (
@@ -21484,7 +21484,7 @@ DeviceModels::$ANDROID_INDEX = array (
     53 => 'Smart P11',
     54 => 'Smartphone Android by SFR STARXTREM II',
     55 => 'SMART PLUS',
-    56 => 'Smart\\\'TAB 8003',
+    56 => 'Smart\'TAB 8003',
     57 => 'Smart Landline AC7 Tablet',
     58 => 'SM 02 2019',
     59 => 'SmartPad A10 EU',
@@ -25335,8 +25335,8 @@ DeviceModels::$ANDROID_INDEX = array (
     11 => 'V Pad',
     12 => 'V Pro 2',
     13 => 'V TAB 7 LITE II',
-    14 => 'V TAB 7.85\\\'\\\' LITE',
-    15 => 'V TAB 10\\\'\\\' LITE',
+    14 => 'V TAB 7.85\'\' LITE',
+    15 => 'V TAB 10\'\' LITE',
     16 => 'V TAB 1040',
     17 => 'V TAB 1049',
     18 => 'V TAB 1050',
