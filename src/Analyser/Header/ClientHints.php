@@ -377,14 +377,12 @@ class ClientHints
      * and Sec-CH-UA-WoW64. Chromium freezes the User-Agent at Win64; x64 on every Windows
      * computer, so the architecture is only set from the hints, and only when the platform
      * hint names the same operating system as the User-Agent. A 32-bit browser on 64-bit
-     * Windows reports WoW64, and the operating system is then x86_64.
+     * Windows reports WoW64, and the operating system is then x86_64, whatever the bitness.
      */
 
     private function detectArchitecture()
     {
-        $platform = StructuredField::parseString($this->getHint('sec-ch-ua-platform'));
-
-        if (is_null($platform) || !isset(self::PLATFORMS[$platform]) || $this->data->os->name != self::PLATFORMS[$platform]) {
+        if (!$this->platformMatches()) {
             return;
         }
 
@@ -394,8 +392,8 @@ class ClientHints
 
         /* A list of Android ABIs names the architecture with its first, preferred, entry */
 
-        if (preg_match('/^\[([^,\]]*)/', $arch, $match)) {
-            $abi = trim($match[1]);
+        if (preg_match('/^\[([^,\]]*)/', $arch, $abiList)) {
+            $abi = trim($abiList[1]);
 
             if (isset(self::ABIS[$abi])) {
                 $this->data->os->architecture = self::ABIS[$abi];

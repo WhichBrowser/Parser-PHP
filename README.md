@@ -357,7 +357,7 @@ An object of the `WhichBrowser\Model\Os` class is used for the `os` property of 
 * `family`  
   an object that contains information about to which family this operating system belongs
 * `architecture`  
-  a string containing the processor architecture of the operating system: `x86`, `x86_64`, `arm` or `arm64`. It is only set from the `Sec-CH-UA-Arch` and `Sec-CH-UA-Bitness` headers, because Chromium based browsers report `Win64; x64` on every Windows computer. A 32-bit browser on 64-bit Windows sends `Sec-CH-UA-WoW64: ?1`, and the architecture is then `x86_64`.
+  a string containing the processor architecture of the operating system: `x86`, `x86_64`, `arm` or `arm64`. It is only set from the `Sec-CH-UA-Arch` header together with `Sec-CH-UA-Bitness` or `Sec-CH-UA-WoW64`, because Chromium based browsers report `Win64; x64` on every Windows computer. A 32-bit browser on 64-bit Windows sends `Sec-CH-UA-WoW64: ?1`, and the architecture is then `x86_64`, with or without the bitness.
 
 **Functions:**
 

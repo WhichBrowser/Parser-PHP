@@ -88,5 +88,5 @@
     result: { browser: { name: 'Samsung Internet', version: '29.0', type: browser }, engine: { name: Blink }, os: { name: Android }, device: { type: headset } }
 -
     headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36', Sec-Ch-Ua: '"Chromium";v="138", "Supermium";v="138", "Not_A Brand";v="99"', Sec-Ch-Ua-Arch: '"x86"', Sec-Ch-Ua-Bitness: '"32"', Sec-Ch-Ua-Form-Factors: '"Desktop"', Sec-Ch-Ua-Full-Version: '"138.0.7204.295"', Sec-Ch-Ua-Full-Version-List: '"Chromium";v="138.0.7204.295", "Supermium";v="138.0.7204.295", "Not_A Brand";v="99.0.0.0"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Model: '""', Sec-Ch-Ua-Platform: '"Windows"', Sec-Ch-Ua-Platform-Version: '"0"', Sec-Ch-Ua-Wow64: '?0' }
-    readable: 'Chrome 138 on Windows 10/11'
-    result: { browser: { name: Chrome, version: '138', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 }, architecture: x86 }, device: { type: desktop } }
+    readable: 'Chrome 138 on Windows 10'
+    result: { browser: { name: Chrome, version: '138', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: '10' }, architecture: x86 }, device: { type: desktop } }

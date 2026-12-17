@@ -293,6 +293,7 @@ class ClientHintsTest extends TestCase
     public function testArchitectureOfA32BitBrowserOn64BitWindows()
     {
         $this->assertEquals('x86_64', $this->architecture([ 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-Bitness' => '"32"', 'Sec-CH-UA-WoW64' => '?1' ]));
+        $this->assertEquals('x86_64', $this->architecture([ 'Sec-CH-UA-Arch' => '"x86"', 'Sec-CH-UA-WoW64' => '?1' ]));
     }
 
     public function testArchitectureNeedsTheHints()
