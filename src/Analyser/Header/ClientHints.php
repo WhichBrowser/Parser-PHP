@@ -264,8 +264,13 @@ class ClientHints
             }
         }
 
+        /* The browser keeps the Chrome family the User-Agent gives, like the Chromium browsers the User-Agent names */
+
+        $family = isset($this->data->browser->family) ? $this->data->browser->family : null;
+
         $this->data->browser->reset([
             'name'      => $definition['name'],
+            'family'    => $family,
             'type'      => Constants\BrowserType::BROWSER,
             'stock'     => false,
             'channel'   => '',
