@@ -19768,7 +19768,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Light A103'                                => [ '4good', 'A103' ],
 
-    '4iG DIW252V'                               => [ '4iG TV', 'Mini Box' ],
+    '4iG DIW252V'                               => [ '4iG TV', 'Mini Box', DeviceType::TELEVISION ],
 
     'BD17 PRO MAX'                              => [ '5STAR', 'XPERIO BD17 PRO MAX' ],
 
@@ -19781,8 +19781,6 @@ DeviceModels::$ANDROID_MODELS = [
     'T60PRO ROW'                                => [ 'AAUW', 'T60PRO' ],
 
     'Aaztec-IFP-Series'                         => [ 'Aaztec', 'THAZ-65/75/86/98/110 PD' ],
-
-    'Abans'                                     => [ 'Abans', '65E-L3576C-E7' ],
 
     'MPMedium5'                                 => [ 'ABILIA', 'MPM5' ],
 
@@ -19808,7 +19806,7 @@ DeviceModels::$ANDROID_MODELS = [
     'CLEVER 1'                                  => [ 'ACE France', 'AS0618' ],
     'URBAN 1 Pro'                               => [ 'ACE France', 'AS0518' ],
 
-    'Acepad HIGH'                               => [ 'Acepad', 'HIGH E202' ],
+    'Acepad HIGH'                               => [ 'Acepad', 'HIGH E202', DeviceType::TABLET ],
 
     'A3-A50'                                    => [ 'Acer', 'Iconia Tab 10', DeviceType::TABLET ],
     'A5 PLUS'                                   => [ 'Acer', 'A5PLUS' ],
@@ -19867,12 +19865,9 @@ DeviceModels::$ANDROID_MODELS = [
     'ACTAB1025'                                 => [ 'Acer', 'ACTAB1025', DeviceType::TABLET ],
     'ACTAB1123'                                 => [ 'Acer', 'ACTAB1123', DeviceType::TABLET ],
     'ACTAB1422'                                 => [ 'Acer', 'ACTAB1422', DeviceType::TABLET ],
-    'ACTABKID'                                  => [ 'Acer', 'ACTABKID', DeviceType::TABLET ],
     'ACTABKID2'                                 => [ 'Acer', 'ACTABKID2', DeviceType::TABLET ],
     'ALTOS EZB'                                 => [ 'Acer', 'ALTOS EZB' ],
     'ALTOS EZBA'                                => [ 'Acer', 'ALTOS EZBA' ],
-    'AQ6'                                       => [ 'Acer', 'AQ6' ],
-    'AQ9'                                       => [ 'Acer', 'AQ9' ],
     'AQ9PRO'                                    => [ 'Acer', 'AQ9PRO' ],
     'ARSP25MTA14A1'                             => [ 'Acer', 'ARSP25MTA14A1' ],
     'AS8W'                                      => [ 'Acer', 'AS8W' ],
@@ -19900,7 +19895,6 @@ DeviceModels::$ANDROID_MODELS = [
     'B1-870'                                    => [ 'Acer', 'Iconia One 8' ],
     'B3-A42'                                    => [ 'Acer', 'Iconia Tab 10 (AsgardLTE)', DeviceType::TABLET ],
     'B3-A50'                                    => [ 'Acer', 'Iconia One 10' ],
-    'C3'                                        => [ 'Acer', 'C3 EUR' ],
     'CW01'                                      => [ 'Acer', 'CW01' ],
     'DA251Q'                                    => [ 'Acer', 'DA251Q' ],
     'DAC41F'                                    => [ 'Acer', 'Acerpure' ],
@@ -19945,10 +19939,6 @@ DeviceModels::$ANDROID_MODELS = [
     'P11-11 PAPAP CUS1'                         => [ 'Acer', 'P11' ],
     'R10G'                                      => [ 'Acer', 'R10G' ],
     'S58A'                                      => [ 'Acer', 'Liquid Jade 2' ],
-    'T06'                                       => [ 'Acer', 'Liquid Zest' ],
-    'T07'                                       => [ 'Acer', 'Liquid Zest 4G' ],
-    'T08'                                       => [ 'Acer', 'Liquid Zest Plus' ],
-    'T09'                                       => [ 'Acer', 'Liquid Z6' ],
     'T10-21M'                                   => [ 'Acer', 'Iconia T10-21M' ],
     'TAB V9-22'                                 => [ 'Acer', 'TAB V9-22', DeviceType::TABLET ],
     'V10-21'                                    => [ 'Acer', 'V10M2' ],
@@ -20025,38 +20015,19 @@ DeviceModels::$ANDROID_MODELS = [
     '8001'                                      => [ 'Advan', 'G-Tab', DeviceType::TABLET ],
     '8002'                                      => [ 'Advan', 'TAB 8', DeviceType::TABLET ],
     '8003'                                      => [ 'Advan', 'TAB Gallilea', DeviceType::TABLET ],
-    'A8'                                        => [ 'Advan', 'A8' ],
     'ADVAN 1011'                                => [ 'Advan', 'SKETSA 2' ],
     'ADVAN M4'                                  => [ 'Advan', 'M4' ],
-    'ADVANNASAPro'                              => [ 'Advan', 'ADVANNASAPro' ],
     'ADVAN S40'                                 => [ 'Advan', 'S40' ],
     'ADVAN V11'                                 => [ 'Advan', 'V11' ],
     'E1C 3G'                                    => [ 'Advan', 'E1C' ],
-    'i4U'                                       => [ 'Advan', 'S40 LTE' ],
-    'i5C'                                       => [ 'Advan', 'i5C' ],
-    'i5D'                                       => [ 'Advan', 'i5D' ],
-    'I5E'                                       => [ 'Advan', 'I5E' ],
-    'i5G'                                       => [ 'Advan', 'S50 4G' ],
-    'i5K'                                       => [ 'Advan', 'G1 PRO' ],
-    'i7'                                        => [ 'Advan', 'i7' ],
     'i7 Plus'                                   => [ 'Advan', 'I Tab', DeviceType::TABLET ],
-    'i7A'                                       => [ 'Advan', 'i7A' ],
-    'I7D'                                       => [ 'Advan', 'I7D' ],
-    'i7U'                                       => [ 'Advan', 'i7U' ],
     'I55A'                                      => [ 'Advan', 'I55A' ],
     'i55C'                                      => [ 'Advan', 'G2' ],
     'i55D'                                      => [ 'Advan', 'i55D' ],
     'i55K'                                      => [ 'Advan', 'i55K' ],
     'NASA ONE'                                  => [ 'Advan', 'NASA ONE' ],
-    'S4T'                                       => [ 'Advan', 'S4T' ],
-    'S4Z'                                       => [ 'Advan', 'S4Z' ],
     'S5E NXT'                                   => [ 'Advan', 'S5E NXT' ],
-    'S7A'                                       => [ 'Advan', 'S7A' ],
-    'S7C'                                       => [ 'Advan', 'S7C' ],
-    'S7D'                                       => [ 'Advan', 'E1C NXT' ],
     'S45E'                                      => [ 'Advan', 'S45E' ],
-    'T2J'                                       => [ 'Advan', 'T2J' ],
-    'T2K'                                       => [ 'Advan', 'T2K' ],
     'VX Nova'                                   => [ 'Advan', 'VX Nova' ],
     'X1 NEO'                                    => [ 'Advan', 'X1 NEO' ],
     'X7 Pro'                                    => [ 'Advan', 'X7 Pro' ],
@@ -20082,17 +20053,12 @@ DeviceModels::$ANDROID_MODELS = [
     'AGM G3'                                    => [ 'AG Mobile', 'AGM G3' ],
     'AGM H1'                                    => [ 'AG Mobile', 'AGM H1' ],
     'E4010'                                     => [ 'AG Mobile', 'AG BOOST 2' ],
-    'Flair'                                     => [ 'AG Mobile', 'AG Flair' ],
     'Freedom Access'                            => [ 'AG Mobile', 'Freedom Access' ],
     'Freedom E'                                 => [ 'AG Mobile', 'Freedom E' ],
     'Freedom Plus LTE'                          => [ 'AG Mobile', 'Freedom Plus LTE' ],
-    'Glow'                                      => [ 'AG Mobile', 'Glow' ],
-    'Hashtag'                                   => [ 'AG Mobile', 'HASHTAG' ],
-    'Hype'                                      => [ 'AG Mobile', 'Hype' ],
     'Style 2'                                   => [ 'AG Mobile', 'Style 2' ],
     'STYLE PLUS'                                => [ 'AG Mobile', 'STYLE PLUS' ],
     'Ultra 2'                                   => [ 'AG Mobile', 'AG Ultra2' ],
-    'Zone'                                      => [ 'AG Mobile', 'Zone' ],
 
     'AGM P3 COMPACT'                            => [ 'AGM Mobile', 'AGM PAD mini', DeviceType::TABLET ],
     'AGM PAD T1'                                => [ 'AGM Mobile', 'AGM PAD T1 WIFI', DeviceType::TABLET ],
@@ -20104,10 +20070,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'T807J'                                     => [ 'ahlo', '2' ],
 
-    'A16'                                       => [ 'aigo', 'A16' ],
     'A16pro'                                    => [ 'aigo', 'A16pro' ],
-    'A18'                                       => [ 'aigo', 'A18' ],
-    'A19'                                       => [ 'aigo', 'A19' ],
     'AIGO Pad 13Pro'                            => [ 'aigo', 'Pad 13Pro', DeviceType::TABLET ],
     'AIGO Pad HY800'                            => [ 'aigo', 'Pad HY800', DeviceType::TABLET ],
     'AIGO Pad Y800'                             => [ 'aigo', 'Pad Y800', DeviceType::TABLET ],
@@ -20125,8 +20088,6 @@ DeviceModels::$ANDROID_MODELS = [
     '7C08X'                                     => [ 'Ainol', '7C08X' ],
     'Q88A'                                      => [ 'Ainol', 'Q88A' ],
 
-    'Kiosk'                                     => [ 'AIOAPPInc', 'k22' ],
-
     'AIXT2601'                                  => [ 'AIPLUS', 'Ai+PulseTab', DeviceType::TABLET ],
     'AIXT2602'                                  => [ 'AIPLUS', 'Ai+NovaTab', DeviceType::TABLET ],
     'AIXT2604'                                  => [ 'AIPLUS', 'PulseTabLite', DeviceType::TABLET ],
@@ -20137,10 +20098,10 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Air8X-EEA'                                 => [ 'Airstandard', 'Air8X' ],
 
-    'hsw4026atl'                                => [ 'Airtel', 'XStream Smart Box' ],
+    'hsw4026atl'                                => [ 'Airtel', 'XStream Smart Box', DeviceType::TELEVISION ],
     'XstreamIPTV1-VT'                           => [ 'Airtel', 'XstreamIPTV1', DeviceType::TELEVISION ],
     'XstreamIPTV4-VT'                           => [ 'Airtel', 'XstreamIPTV4', DeviceType::TELEVISION ],
-    'XStream Smart Box 001'                     => [ 'Airtel', 'XStream Smart Box' ],
+    'XStream Smart Box 001'                     => [ 'Airtel', 'XStream Smart Box', DeviceType::TELEVISION ],
 
     'AWPP101AK'                                 => [ 'Aiwa', 'AWPP101AW' ],
     'AWTH801'                                   => [ 'Aiwa', 'TABLETAWTH801', DeviceType::TABLET ],
@@ -20158,7 +20119,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'AkinoTV'                                   => [ 'Akino', 'IN-32SE9', DeviceType::TELEVISION ],
 
-    '562'                                       => [ 'Alcatel', 'TCL 562' ],
     '4014E'                                     => [ 'Alcatel', 'PIXI3(4)' ],
     '4017S'                                     => [ 'Alcatel', 'PIXI4 (3.5)' ],
     '4034L'                                     => [ 'Alcatel', 'U3' ],
@@ -20483,7 +20443,6 @@ DeviceModels::$ANDROID_MODELS = [
     'AM-H100'                                   => [ 'Alcatel', 'AM-H100' ],
     'Boost View 5.0'                            => [ 'Alcatel', 'Boost View 5.0' ],
     'BS472'                                     => [ 'Alcatel', 'Idol S' ],
-    'D45'                                       => [ 'Alcatel', 'Soul 4.5' ],
     'D819'                                      => [ 'Alcatel', 'D819' ],
     'D820'                                      => [ 'Alcatel', 'D820' ],
     'DIGICELDL1'                                => [ 'Alcatel', 'PIXI 4 (5)' ],
@@ -20540,14 +20499,13 @@ DeviceModels::$ANDROID_MODELS = [
     'S4035 3G'                                  => [ 'Alcatel', 'ONETOUCH POP 3 (5.5)' ],
     'S4035 4G'                                  => [ 'Alcatel', 'S4035 4G' ],
     'San Remo 4G'                               => [ 'Alcatel', 'Idol S' ],
-    'Siru'                                      => [ 'Alcatel', 'POP S3' ],
     'SMART 4G 5.5 Enterprise'                   => [ 'Alcatel', 'SMART 4G 5.5 Enterprise' ],
     'Smart P11'                                 => [ 'Alcatel', 'Smart P11' ],
     'Smartphone Android by SFR STARXTREM II'    => [ 'Alcatel', 'POP S9' ],
     'SMART PLUS'                                => [ 'Alcatel', 'SMART PLUS' ],
     'SOLO Aspire M'                             => [ 'Alcatel', 'SOLO Aspire M' ],
     'SoshPhone mini'                            => [ 'Alcatel', 'ONETOUCH PIXI 3 (3.5)' ],
-    'starTIM tab 7'                             => [ 'Alcatel', 'EVO7' ],
+    'starTIM tab 7'                             => [ 'Alcatel', 'EVO7', DeviceType::TABLET ],
     'T-1000'                                    => [ 'Alcatel', 'SOL PRIME' ],
     'T452A'                                     => [ 'Alcatel', 'A11' ],
     'T452B'                                     => [ 'Alcatel', 'A11' ],
@@ -20579,9 +20537,7 @@ DeviceModels::$ANDROID_MODELS = [
     'TCL Xess miniC15BA'                        => [ 'Alcatel', 'Xess mini' ],
     'TCL Xess P17AA'                            => [ 'Alcatel', 'TCL Xess P17AA' ],
     'TCL Y660'                                  => [ 'Alcatel', 'CTCC: TCL Y660/CMCC: TCL V760' ],
-    'TECTOY'                                    => [ 'Alcatel', '3L' ],
     'TOM007'                                    => [ 'Alcatel', 'P688L' ],
-    'VALENCIA'                                  => [ 'Alcatel', 'ONE TOUCH 983' ],
     'VFD700'                                    => [ 'Alcatel', 'NeXT by Maxis (M1)' ],
     'X35E'                                      => [ 'Alcatel', 'X35E' ],
     'X50D'                                      => [ 'Alcatel', 'X50D' ],
@@ -20671,7 +20627,6 @@ DeviceModels::$ANDROID_MODELS = [
     'P10 Style'                                 => [ 'Allview', 'P10 Style' ],
     'P41 eMagic'                                => [ 'Allview', 'P41 eMagic' ],
     'P41 eMagic TM'                             => [ 'Allview', 'P41 eMagic' ],
-    'P42'                                       => [ 'Allview', 'P42' ],
     'P43 Easy'                                  => [ 'Allview', 'P43 Easy' ],
     'Prime H201'                                => [ 'Allview', 'Prime H201 LTE' ],
     'V2 Viper E'                                => [ 'Allview', 'V2 Viper E' ],
@@ -20723,25 +20678,17 @@ DeviceModels::$ANDROID_MODELS = [
     'X20 Soul'                                  => [ 'Allview', 'X20 Soul' ],
 
     'AT-M120'                                   => [ 'ALT.mive', 'Style Folder' ],
-    'AT-M130'                                   => [ 'ALT.mive', 'Kids Phone' ],
     'AT-M140'                                   => [ 'ALT.mive', 'Style Folder 2' ],
-    'AT-M150'                                   => [ 'ALT.mive', 'Kids Phone 2' ],
 
     'A SENSE'                                   => [ 'ALTOP', 'E board' ],
 
-    'GH1'                                       => [ 'Altron', 'GHIA' ],
     'OB 421'                                    => [ 'Altron', 'OB 421 Plus' ],
-
-    'ATROWI'                                    => [ 'Amazon', 'Alexa Tablet 8, Amazon Kids Tablet 8', DeviceType::TABLET ],
-    'ATSPUWI'                                   => [ 'Amazon', 'Alexa Tablet 12 Pro', DeviceType::TABLET ],
-    'ATTQUWI'                                   => [ 'Amazon', 'Alexa Tablet 11, Amazon Kids Tablet 11', DeviceType::TABLET ],
 
     'ASPWR24'                                   => [ 'AMG-Smartphone', 'AMG WR24' ],
 
     'Amigo TV 4 Mini'                           => [ 'Amigo', 'TV Box 4 Mini', DeviceType::TELEVISION ],
 
     'Amigo7'                                    => [ 'Aminocom', 'Amigo' ],
-    'Amino SBCTV'                               => [ 'Aminocom', 'Amigo7x3SBC' ],
     'GO Android TV Box'                         => [ 'Aminocom', 'Amigo7xGM', DeviceType::TELEVISION ],
     'IPA-1104HDH-01'                            => [ 'Aminocom', 'eSTREAM4K' ],
 
@@ -20765,7 +20712,6 @@ DeviceModels::$ANDROID_MODELS = [
     'HS 7DTB14'                                 => [ 'AnyDATA', 'HS 7DTB14' ],
     'I10A-LE'                                   => [ 'AnyDATA', 'Leader I10A-LE' ],
     'JT1241'                                    => [ 'AnyDATA', 'Jiateng JT1241' ],
-    'M97'                                       => [ 'AnyDATA', 'Matsunichi M97' ],
     'Marquis MP977'                             => [ 'AnyDATA', 'Marquis Tablet', DeviceType::TABLET ],
     'MD7305'                                    => [ 'AnyDATA', 'Lazer MD7305 Tablet / AMTC', DeviceType::TABLET ],
     'MID7317CP'                                 => [ 'AnyDATA', 'Auchan MID7317CP Tablet', DeviceType::TABLET ],
@@ -20797,7 +20743,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A941'                                      => [ 'AOC', 'A941' ],
     'AOC Android TV'                            => [ 'AOC', 'Android TV', DeviceType::TELEVISION ],
     'AOC Google TV TA7'                         => [ 'AOC', 'Google TV TA7', DeviceType::TELEVISION ],
-    'AOC Smart Gaming Monitor'                  => [ 'AOC', 'Smart Gaming Monitor' ],
     'Q8108L-ME'                                 => [ 'AOC', 'Q8108L-ME' ],
     'Q10107L-ME'                                => [ 'AOC', 'Q10107L-ME' ],
     'Q10107LW-ME'                               => [ 'AOC', 'Q10107LW-ME' ],
@@ -20823,7 +20768,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'K8 Active'                                 => [ 'AOZORA', 'K8' ],
 
-    'NEOTab A10'                                => [ 'Apex', 'A10' ],
+    'NEOTab A10'                                => [ 'Apex', 'A10', DeviceType::TABLET ],
 
     'EM101B EEA'                                => [ 'Apolosign', 'EM101B' ],
     'EM101C EEA'                                => [ 'Apolosign', 'EM101C' ],
@@ -20833,7 +20778,6 @@ DeviceModels::$ANDROID_MODELS = [
     'FA158AT'                                   => [ 'Apolosign', 'DigitalCalendar' ],
     'FA1569T'                                   => [ 'Apolosign', 'DigitalSignage' ],
     'NW1495T EEA'                               => [ 'Apolosign', 'elcnw tablet', DeviceType::TABLET ],
-    'rk3576 u'                                  => [ 'Apolosign', 'AndroidSmartDisplay' ],
     'StandMe'                                   => [ 'Apolosign', 'PortableTVSW3299TFHD', DeviceType::TELEVISION ],
     'SW3299T'                                   => [ 'Apolosign', 'PortableTV', DeviceType::TELEVISION ],
     'SW3299T-4K'                                => [ 'Apolosign', 'PortableTV', DeviceType::TELEVISION ],
@@ -20957,8 +20901,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ARRQW FHD Android TV'                      => [ 'ARRQW', 'Saudi Arabia', DeviceType::TELEVISION ],
     'ARRQW UHD Android TV'                      => [ 'ARRQW', 'Saudi Arabia', DeviceType::TELEVISION ],
 
-    'GAP'                                       => [ 'Artel', 'GAPYOQ' ],
-
     'P1-EEA'                                    => [ 'ARZOPA', 'P1' ],
 
     'Ascom Myco 3 Cellular Wi-Fi'               => [ 'Ascom', 'Myco 3' ],
@@ -21040,7 +20982,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ZB633KL'                                   => [ 'Asus', 'ZenFone Max M2 (ZB633KL) (WW) / Max M2 (ZB632KL) (IN)' ],
     'ZC600KL'                                   => [ 'Asus', 'ZenFone 5 Lite (ZC600KL)' ],
     'ZE620KL'                                   => [ 'Asus', 'ZenFone 5 (ZE620KL)' ],
-    'Zenbo'                                     => [ 'Asus', 'Zenbo' ],
     'ZenWatch 3'                                => [ 'Asus', 'ZenWatch 3', DeviceType::WATCH ],
     'ZS590KS'                                   => [ 'Asus', 'Zenfone 8' ],
     'ZS600KL'                                   => [ 'Asus', 'ROG Phone' ],
@@ -21076,7 +21017,6 @@ DeviceModels::$ANDROID_MODELS = [
     'At Home'                                   => [ 'At_Home_Series', 'CTIHOMEUH50' ],
 
     'A8GC'                                      => [ 'ATEC', 'GRANDE' ],
-    'ABGC'                                      => [ 'ATEC', 'GRANDE' ],
 
     'ZT-701'                                    => [ 'AtGames-zooti', 'ZOOTI PAD ZT-701', DeviceType::TABLET ],
 
@@ -21090,11 +21030,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'AT70K EEA'                                 => [ 'Atozee', 'AT70K' ],
     'CP10K Pro'                                 => [ 'Atozee', 'CP10 Pro' ],
-    'FunPad'                                    => [ 'Atozee', 'CP31' ],
-    'Q2S'                                       => [ 'Atozee', 'Q2SK' ],
-    'Q8'                                        => [ 'Atozee', 'AT71K' ],
+    'FunPad'                                    => [ 'Atozee', 'CP31', DeviceType::TABLET ],
     'redbeat M3'                                => [ 'Atozee', 'T30MAX' ],
-    'SXPro'                                     => [ 'Atozee', 'CP31' ],
 
     'LI902T9IN'                                 => [ 'Auchan', 'LI902T9IN' ],
     'LI12210IN'                                 => [ 'Auchan', 'LI12210IN' ],
@@ -21167,19 +21104,13 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Mete8 EEA'                                 => [ 'AUZMAI', 'Mete8' ],
 
-    'RX1'                                       => [ 'AVA(USA)', 'AVA-RM-RX1' ],
-    'RX2'                                       => [ 'AVA(USA)', 'AVA-RM-RX2' ],
-
     'Tablet HQ T616S'                           => [ 'AVACOM', 'AVT016', DeviceType::TABLET ],
 
     'K165'                                      => [ 'Avaya', 'Vantage' ],
     'K175'                                      => [ 'Avaya', 'Vantage' ],
 
-    'S28 ultra'                                 => [ 'AvidPad', 'A60' ],
+    'S28 ultra'                                 => [ 'AvidPad', 'A60', DeviceType::TABLET ],
 
-    'S Series'                                  => [ 'AVOCOR', 'Commercial Display' ],
-
-    'aiworks'                                   => [ 'Avvio', 'A680' ],
     'Avvio 4GO'                                 => [ 'Avvio', '4GO' ],
     'Avvio A50'                                 => [ 'Avvio', 'Platinum A50' ],
     'Avvio A400'                                => [ 'Avvio', 'A400' ],
@@ -21213,11 +21144,8 @@ DeviceModels::$ANDROID_MODELS = [
     'MID 1089IPS EEA'                           => [ 'AWOW', 'MID 1089IPS' ],
     'P12 EEA'                                   => [ 'AWOW', 'P12' ],
     'P12 US'                                    => [ 'AWOW', 'P12' ],
-    'UTBook 15 EEA'                             => [ 'AWOW', 'UTBook 15' ],
-    'UTBook EEA'                                => [ 'AWOW', 'UTBook' ],
 
     'Axioo AX4'                                 => [ 'Axioo', 'AX4' ],
-    'MH'                                        => [ 'Axioo', 'MH' ],
     'PICOpad-7H'                                => [ 'Axioo', 'PICOpad-7H', DeviceType::TABLET ],
     'PICOpad 7H JE'                             => [ 'Axioo', 'PICOpad 7H JE', DeviceType::TABLET ],
     'PICOpad 7H JL'                             => [ 'Axioo', 'PICOpad 7H JL', DeviceType::TABLET ],
@@ -21228,21 +21156,17 @@ DeviceModels::$ANDROID_MODELS = [
     'KATV10'                                    => [ 'Ayonz EKO', 'SV11' ],
 
     'AT1002J'                                   => [ 'Azeyou', 'AT1002' ],
-    'Tab6'                                      => [ 'Azeyou', 'AT1016U' ],
+    'Tab6'                                      => [ 'Azeyou', 'AT1016U', DeviceType::TABLET ],
 
     'AZOM River 1'                              => [ 'AZOM TECH', 'River1' ],
 
     'A780G'                                     => [ 'AZPEN', 'A780G1' ],
 
-    'A4+'                                       => [ 'Azumi', 'A4 +' ],
-    'A5B'                                       => [ 'Azumi', 'A5B' ],
-    'A5C'                                       => [ 'Azumi', 'A5C' ],
     'A40 Style Plus'                            => [ 'Azumi', 'A40 Style Plus' ],
     'A40C'                                      => [ 'Azumi', 'A40C' ],
     'A50 Style Plus'                            => [ 'Azumi', 'A50 Style Plus' ],
     'A50LT'                                     => [ 'Azumi', 'A50LT' ],
     'A57B'                                      => [ 'Azumi', 'A57B' ],
-    'AT7'                                       => [ 'Azumi', 'AT7' ],
     'Azumi A4'                                  => [ 'Azumi', 'A4' ],
     'Azumi A4+'                                 => [ 'Azumi', 'A4PLUS AC11' ],
     'Azumi A4v'                                 => [ 'Azumi', 'A4V' ],
@@ -21291,21 +21215,13 @@ DeviceModels::$ANDROID_MODELS = [
     'K55QL'                                     => [ 'Azumi', 'K55QL' ],
     'KINZO ichi A5 QL'                          => [ 'Azumi', 'KINZO ICHI A5 QL' ],
     'KIREI A5Q PLUS'                            => [ 'Azumi', 'KIREI A5Q PLUS' ],
-    'M5+'                                       => [ 'Azumi', 'M5PLUS' ],
-    'M5s'                                       => [ 'Azumi', 'M5s' ],
     'Speed 55'                                  => [ 'Azumi', 'Speed 55' ],
-    'V5C'                                       => [ 'Azumi', 'V5c' ],
-    'V52'                                       => [ 'Azumi', 'V52B' ],
-    'V54'                                       => [ 'Azumi', 'V54' ],
-    'V56'                                       => [ 'Azumi', 'V56B' ],
-    'V60'                                       => [ 'Azumi', 'V60' ],
 
     'QM153E'                                    => [ 'Bang & Olufsen', 'BeoVision' ],
 
     'Cavion Base 7.2 Quad'                      => [ 'Barel', 'Base 7 2 Quad' ],
     'WP1-N'                                     => [ 'Barel', 'WP-N1' ],
 
-    'SC9EX1'                                    => [ 'BARTEC', 'SC9EX1 Smartscanner' ],
     'SP9EX1'                                    => [ 'BARTEC', 'SP9EX1 Smartphone' ],
 
     'AIBTAB7-1125'                              => [ 'Bauhn', 'ATAB7-0125', DeviceType::TABLET ],
@@ -21325,7 +21241,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Beeline Fast +'                            => [ 'Beeline', 'Fast-Plus' ],
     'Beeline Fast HD'                           => [ 'Beeline', 'Fast HD' ],
     'Beeline Pro 6'                             => [ 'Beeline', 'Pro 6' ],
-    'SWG2001A-A'                                => [ 'Beeline', 'Beebox' ],
+    'SWG2001A-A'                                => [ 'Beeline', 'Beebox', DeviceType::TELEVISION ],
     'Tab 2'                                     => [ 'Beeline', 'Tab 2', DeviceType::TABLET ],
 
     'M80 EEA'                                   => [ 'BEISTA', 'M80' ],
@@ -21368,7 +21284,6 @@ DeviceModels::$ANDROID_MODELS = [
     'B505'                                      => [ 'BenQ', 'B505' ],
     'B506 TW'                                   => [ 'BenQ', 'B506' ],
     'BenQ A3c'                                  => [ 'BenQ', 'A3c' ],
-    'BENQANDROIDTV'                             => [ 'BenQ', 'laoshan BenQ', DeviceType::TELEVISION ],
     'BenQ Digital Signage 04'                   => [ 'BenQ', 'Digital Signage 04' ],
     'BenQ F55'                                  => [ 'BenQ', 'F55' ],
     'BenQ F55J'                                 => [ 'BenQ', 'F55J' ],
@@ -21389,7 +21304,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Harrier Tab from EE'                       => [ 'BenQ', 'Harrier Tab', DeviceType::TABLET ],
     'JD-150'                                    => [ 'BenQ', 'JD-150' ],
     'JM-250'                                    => [ 'BenQ', 'JM-250' ],
-    'Joybee'                                    => [ 'BenQ', 'Joybee' ],
     'Kogan Agora 4G Lite'                       => [ 'BenQ', 'Kogan Agora 4G Lite' ],
     'NE001 series'                              => [ 'BenQ', 'NE001 series' ],
     'NE001A series'                             => [ 'BenQ', 'NE001A series' ],
@@ -21414,7 +21328,6 @@ DeviceModels::$ANDROID_MODELS = [
     'RP8604'                                    => [ 'BenQ', 'RP8604' ],
     'T47 05'                                    => [ 'BenQ', 'T47' ],
     'T47 09'                                    => [ 'BenQ', 'T47 09' ],
-    'T55'                                       => [ 'BenQ', 'T55' ],
     'TEY1A'                                     => [ 'BenQ', 'TEY1A' ],
     'TEY2A'                                     => [ 'BenQ', 'TEY2A' ],
 
@@ -21439,8 +21352,6 @@ DeviceModels::$ANDROID_MODELS = [
     'HiBreak'                                   => [ 'Bigme', 'HiBreak RU' ],
 
     'E5018'                                     => [ 'Bird', 'E5018' ],
-    'Energy'                                    => [ 'Bird', 'Energy' ],
-    'F07'                                       => [ 'Bird', 'F07' ],
 
     'P11 Pro'                                   => [ 'BIRDCLAW', 'T4-B' ],
 
@@ -21485,9 +21396,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A60Pro'                                    => [ 'Blackview', 'A60 Pro' ],
     'A70 Pro'                                   => [ 'Blackview', 'A70 Pro' ],
     'A80S'                                      => [ 'Blackview', 'A80S' ],
-    'A85'                                       => [ 'Blackview', 'A85' ],
-    'A90'                                       => [ 'Blackview', 'A90' ],
-    'A96'                                       => [ 'Blackview', 'A96' ],
     'A200 Pro'                                  => [ 'Blackview', 'A200 Pro' ],
     'Active 5'                                  => [ 'Blackview', 'Active 5' ],
     'Active 6'                                  => [ 'Blackview', 'Active 6' ],
@@ -21564,7 +21472,6 @@ DeviceModels::$ANDROID_MODELS = [
     'BV9900'                                    => [ 'Blackview', 'BV9900' ],
     'COLOR 6'                                   => [ 'Blackview', 'COLOR 6' ],
     'COLOR 8'                                   => [ 'Blackview', 'COLOR 8' ],
-    'E7s'                                       => [ 'Blackview', 'E7S' ],
     'FORT 1'                                    => [ 'Blackview', 'FORT 1' ],
     'FORT 2'                                    => [ 'Blackview', 'FORT 2' ],
     'FORT 5'                                    => [ 'Blackview', 'FORT 5' ],
@@ -21572,12 +21479,10 @@ DeviceModels::$ANDROID_MODELS = [
     'FORT 200'                                  => [ 'Blackview', 'FORT 200' ],
     'FORT 500'                                  => [ 'Blackview', 'FORT 500' ],
     'HERO 10'                                   => [ 'Blackview', 'HERO 10' ],
-    'LINK 1 Kids'                               => [ 'Blackview', 'LINK 1 Kids' ],
     'LINK 2'                                    => [ 'Blackview', 'LINK 2' ],
     'LINK 3'                                    => [ 'Blackview', 'LINK 3' ],
     'LINK 5'                                    => [ 'Blackview', 'LINK 5' ],
     'LINK 8'                                    => [ 'Blackview', 'LINK 8' ],
-    'LINK Mini Kids'                            => [ 'Blackview', 'LINK Mini Kids' ],
     'MEGA 1'                                    => [ 'Blackview', 'MEGA 1' ],
     'MEGA 2'                                    => [ 'Blackview', 'MEGA 2' ],
     'MEGA 2 WIFI'                               => [ 'Blackview', 'MEGA 2 WIFI' ],
@@ -21662,7 +21567,6 @@ DeviceModels::$ANDROID_MODELS = [
     'XPLORE 1 Pro'                              => [ 'Blackview', 'XPLORE 1 Pro' ],
     'XPLORE 1 Walkie Talkie'                    => [ 'Blackview', 'XPLORE 1 Walkie Talkie' ],
     'XPLORE 2'                                  => [ 'Blackview', 'XPLORE 2' ],
-    'XPLORE 2 Projector'                        => [ 'Blackview', 'XPLORE 2 Projector' ],
     'XPLORE 2 Satellite'                        => [ 'Blackview', 'XPLORE 2 Satellite' ],
     'XPLORE 6'                                  => [ 'Blackview', 'XPLORE 6' ],
     'XPLORE 6 Pro'                              => [ 'Blackview', 'XPLORE 6 Pro' ],
@@ -21718,7 +21622,6 @@ DeviceModels::$ANDROID_MODELS = [
     'BP T6108X'                                 => [ 'Blaupunkt', 'BP T6108X' ],
     'BP T6110X'                                 => [ 'Blaupunkt', 'BP T6110X' ],
     'Discovery A10 302'                         => [ 'Blaupunkt', 'Discovery A10 302' ],
-    'Guardian'                                  => [ 'Blaupunkt', 'Guardian' ],
     'Kansas City 150'                           => [ 'Blaupunkt', 'Kansas City 150' ],
     'MP3-A 2K TV'                               => [ 'Blaupunkt', 'MP3TV', DeviceType::TELEVISION ],
     'MP3-A 4K TV'                               => [ 'Blaupunkt', 'MP3-A 4K TV', DeviceType::TELEVISION ],
@@ -21739,7 +21642,6 @@ DeviceModels::$ANDROID_MODELS = [
     'KidsTAB7 V2 EEA'                           => [ 'BLOW', 'KidsTAB7 V2', DeviceType::TABLET ],
     'KidsTAB10 4G EEA'                          => [ 'BLOW', 'KidsTAB10 4G', DeviceType::TABLET ],
 
-    'A5L'                                       => [ 'BLU', 'A5L' ],
     'Advance 4.0 L3'                            => [ 'BLU', 'ADVANCE 4.0 L3' ],
     'Advance 4.0M'                              => [ 'BLU', 'Advance 4.0M' ],
     'Advance 5.0 HD'                            => [ 'BLU', 'ADVANCE 5.0 HD' ],
@@ -21752,7 +21654,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Advance A7'                                => [ 'BLU', 'Advance A7' ],
     'Advance L4'                                => [ 'BLU', 'Advance L4' ],
     'Advance L5'                                => [ 'BLU', 'Advance L5' ],
-    'B3'                                        => [ 'BLU', 'B3' ],
     'B110DL'                                    => [ 'BLU', 'B110DL' ],
     'B130DL'                                    => [ 'BLU', 'B130DL' ],
     'B131DL'                                    => [ 'BLU', 'B131DL' ],
@@ -21800,31 +21701,24 @@ DeviceModels::$ANDROID_MODELS = [
     'BOLD N2'                                   => [ 'BLU', 'BOLD N2' ],
     'BOLD N3'                                   => [ 'BLU', 'BOLD N3' ],
     'BOLD N4'                                   => [ 'BLU', 'BOLD N4' ],
-    'C4'                                        => [ 'BLU', 'C4' ],
     'C4 2019'                                   => [ 'BLU', 'C4 2019' ],
     'C5 2019'                                   => [ 'BLU', 'C5 2019' ],
     'C5 LTE'                                    => [ 'BLU', 'C5 LTE' ],
     'C5 MAX'                                    => [ 'BLU', 'C5 MAX' ],
-    'C5L'                                       => [ 'BLU', 'C5L' ],
     'C5L+ 2021'                                 => [ 'BLU', 'C5L+ 2021' ],
     'C5L 2020'                                  => [ 'BLU', 'C5L 2020' ],
     'C5L 2021'                                  => [ 'BLU', 'C5L 2021' ],
     'C5L MAX'                                   => [ 'BLU', 'C5L Max' ],
     'C5L Mini'                                  => [ 'BLU', 'C5L Mini' ],
     'C5L Plus'                                  => [ 'BLU', 'C5L Plus' ],
-    'C5X'                                       => [ 'BLU', 'C5X' ],
     'C6 2019'                                   => [ 'BLU', 'C6 2019' ],
     'C6 2020'                                   => [ 'BLU', 'C6 2020' ],
-    'C6L'                                       => [ 'BLU', 'C6L' ],
     'C6L 2020'                                  => [ 'BLU', 'C6L 2020' ],
     'C6L 2021'                                  => [ 'BLU', 'C6L 2021' ],
     'C6L Max'                                   => [ 'BLU', 'C6L MAX' ],
     'C6L Mini'                                  => [ 'BLU', 'C6L Mini' ],
-    'C6x'                                       => [ 'BLU', 'C6x' ],
     'C7 MAX'                                    => [ 'BLU', 'C7 MAX' ],
-    'C7x'                                       => [ 'BLU', 'C7x' ],
     'C9 MAX'                                    => [ 'BLU', 'C9 MAX' ],
-    'D10'                                       => [ 'BLU', 'D10' ],
     'D500'                                      => [ 'BLU', 'D500' ],
     'D510'                                      => [ 'BLU', 'D510' ],
     'D600'                                      => [ 'BLU', 'D600' ],
@@ -21840,63 +21734,32 @@ DeviceModels::$ANDROID_MODELS = [
     'Dash X2'                                   => [ 'BLU', 'Dash X2' ],
     'Dash XL'                                   => [ 'BLU', 'Dash XL' ],
     'DIAMOND M'                                 => [ 'BLU', 'DIAMOND M' ],
-    'E15'                                       => [ 'BLU', 'E15' ],
-    'E20'                                       => [ 'BLU', 'E20' ],
     'E100'                                      => [ 'BLU', 'E100' ],
     'ENERGY DIAMOND MINI'                       => [ 'BLU', 'ENERGY DIAMOND MINI' ],
     'Energy X 2'                                => [ 'BLU', 'Energy X 2' ],
     'ENERGY XL'                                 => [ 'BLU', 'ENERGY XL' ],
     'Energy X LTE'                              => [ 'BLU', 'Energy X LTE' ],
     'F91 5G'                                    => [ 'BLU', 'F91 5G' ],
-    'G5'                                        => [ 'BLU', 'G5' ],
     'G5 Plus'                                   => [ 'BLU', 'G5 Plus' ],
-    'G8'                                        => [ 'BLU', 'G8' ],
     'G9 PRO'                                    => [ 'BLU', 'G9 PRO' ],
-    'G33'                                       => [ 'BLU', 'G33' ],
-    'G34'                                       => [ 'BLU', 'G34' ],
-    'G35'                                       => [ 'BLU', 'G35' ],
-    'G36'                                       => [ 'BLU', 'G36' ],
-    'G42'                                       => [ 'BLU', 'G42' ],
-    'G43'                                       => [ 'BLU', 'G43' ],
-    'G44'                                       => [ 'BLU', 'G44' ],
     'G44+'                                      => [ 'BLU', 'G44+' ],
-    'G45'                                       => [ 'BLU', 'G45' ],
     'G50 Mega'                                  => [ 'BLU', 'G50 MEGA' ],
     'G50 Mega 2022'                             => [ 'BLU', 'G50 MEGA 2022' ],
     'G50 Plus'                                  => [ 'BLU', 'G50 Plus' ],
-    'G51'                                       => [ 'BLU', 'G51' ],
     'G51 Plus'                                  => [ 'BLU', 'G51 Plus' ],
     'G51S'                                      => [ 'BLU', 'G51S' ],
     'G52L'                                      => [ 'BLU', 'G52L' ],
-    'G53'                                       => [ 'BLU', 'G53' ],
-    'G54'                                       => [ 'BLU', 'G54' ],
-    'G60'                                       => [ 'BLU', 'G60' ],
-    'G61'                                       => [ 'BLU', 'G61' ],
     'G61S'                                      => [ 'BLU', 'G61S' ],
-    'G63'                                       => [ 'BLU', 'G63' ],
-    'G64'                                       => [ 'BLU', 'G64' ],
     'G64L'                                      => [ 'BLU', 'G64L' ],
     'G65L'                                      => [ 'BLU', 'G65L' ],
-    'G70'                                       => [ 'BLU', 'G70' ],
-    'G71'                                       => [ 'BLU', 'G71' ],
     'G71 PLUS'                                  => [ 'BLU', 'G71' ],
     'G71L'                                      => [ 'BLU', 'G71L' ],
     'G72 MAX'                                   => [ 'BLU', 'G72 MAX' ],
-    'G73'                                       => [ 'BLU', 'G73' ],
     'G73L'                                      => [ 'BLU', 'G73L' ],
-    'G74'                                       => [ 'BLU', 'G74' ],
-    'G75'                                       => [ 'BLU', 'G75' ],
-    'G80'                                       => [ 'BLU', 'G0290WW' ],
-    'G84'                                       => [ 'BLU', 'G84' ],
-    'G90'                                       => [ 'BLU', 'G90' ],
     'G90 PRO'                                   => [ 'BLU', 'G90 PRO' ],
-    'G91'                                       => [ 'BLU', 'G91' ],
     'G91 Max'                                   => [ 'BLU', 'G91 Max' ],
     'G91 Pro'                                   => [ 'BLU', 'G91 Pro' ],
     'G91S'                                      => [ 'BLU', 'G91S' ],
-    'G93'                                       => [ 'BLU', 'G93' ],
-    'G95'                                       => [ 'BLU', 'G95' ],
-    'G96'                                       => [ 'BLU', 'G96' ],
     'Grand 5.5 HD II'                           => [ 'BLU', 'Grand 5.5 HD II' ],
     'Grand Energy'                              => [ 'BLU', 'Grand Energy' ],
     'Grand M'                                   => [ 'BLU', 'Grand M' ],
@@ -21909,23 +21772,13 @@ DeviceModels::$ANDROID_MODELS = [
     'Grand XL'                                  => [ 'BLU', 'Grand XL' ],
     'Grand XL LTE'                              => [ 'BLU', 'Grand XL LTE' ],
     'Grand X LTE'                               => [ 'BLU', 'Grand X LTE' ],
-    'J6L'                                       => [ 'BLU', 'J6L' ],
-    'J6S'                                       => [ 'BLU', 'J6S' ],
-    'J8L'                                       => [ 'BLU', 'J8L' ],
-    'J9L'                                       => [ 'BLU', 'J9L' ],
     'J10L'                                      => [ 'BLU', 'J10L' ],
-    'J12'                                       => [ 'BLU', 'J12' ],
-    'J13'                                       => [ 'BLU', 'J13' ],
-    'J14'                                       => [ 'BLU', 'J14' ],
     'Life Max'                                  => [ 'BLU', 'Life Max' ],
     'Life One X'                                => [ 'BLU', 'LIFE ONE X' ],
     'Life One X2'                               => [ 'BLU', 'LIFE ONE X2' ],
     'Life One X2 Mini'                          => [ 'BLU', 'LIFE ONE X2 MINI' ],
     'Life One X3'                               => [ 'BLU', 'Life One X3' ],
     'M6 2021'                                   => [ 'BLU', 'M6 2021' ],
-    'M7i'                                       => [ 'BLU', 'M7i' ],
-    'M7L'                                       => [ 'BLU', 'M7L' ],
-    'M8L'                                       => [ 'BLU', 'M8L' ],
     'M8L 2022'                                  => [ 'BLU', 'M8L 2022' ],
     'M8L Plus'                                  => [ 'BLU', 'M8L Plus' ],
     'M10L'                                      => [ 'BLU', 'M10L' ],
@@ -21937,7 +21790,6 @@ DeviceModels::$ANDROID_MODELS = [
     'R1 PLUS'                                   => [ 'BLU', 'R1 Plus' ],
     'R2 3G'                                     => [ 'BLU', 'R2 3G' ],
     'R2 LTE'                                    => [ 'BLU', 'R2 LTE' ],
-    'S91'                                       => [ 'BLU', 'S91' ],
     'S91 Pro'                                   => [ 'BLU', 'S91 Pro' ],
     'STUDIO 5.5 HD'                             => [ 'BLU', 'Studio 5.5 HD' ],
     'Studio G3'                                 => [ 'BLU', 'Studio G3' ],
@@ -21974,7 +21826,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Studio X10L 2022'                          => [ 'BLU', 'Studio X10L 2022' ],
     'Studio X12'                                => [ 'BLU', 'Studio X12' ],
     'T5 Plus'                                   => [ 'BLU', 'T5 Plus' ],
-    'T6L'                                       => [ 'BLU', 'T6L' ],
     'T500B'                                     => [ 'BLU', 'Tab One 5G', DeviceType::TABLET ],
     'Tank Xtreme'                               => [ 'BLU', 'Tank Xtreme' ],
     'Tank Xtreme 4.0'                           => [ 'BLU', 'Tank Xtreme 4.0' ],
@@ -21996,20 +21847,15 @@ DeviceModels::$ANDROID_MODELS = [
     'Vivo XL3 Plus'                             => [ 'BLU', 'Vivo XL3 Plus' ],
     'Vivo XL4'                                  => [ 'BLU', 'Vivo XL4' ],
     'X5 PLUS'                                   => [ 'BLU', 'X5 PLUS' ],
-    'X22'                                       => [ 'BLU', 'X22' ],
 
-    'D1'                                        => [ 'Bluboo', 'D1' ],
     'D1 Pro'                                    => [ 'Bluboo', 'D1 Pro' ],
     'D2 Pro'                                    => [ 'Bluboo', 'D2 Pro' ],
-    'D5'                                        => [ 'Bluboo', 'D5' ],
     'D5 Pro'                                    => [ 'Bluboo', 'D5 Pro' ],
-    'D6'                                        => [ 'Bluboo', 'D6' ],
     'D6 Lite'                                   => [ 'Bluboo', 'D6 Lite' ],
     'D6 Pro'                                    => [ 'Bluboo', 'D6 Pro' ],
     'D6 SE'                                     => [ 'Bluboo', 'D6 SE' ],
     'R2 Pro'                                    => [ 'Bluboo', 'R2 Pro' ],
     'S8 plus a'                                 => [ 'Bluboo', 'S8 Plus a' ],
-    'S8a'                                       => [ 'Bluboo', 'S8a' ],
     'X Pro'                                     => [ 'Bluboo', 'X Pro' ],
 
     'EF401 RU'                                  => [ 'Bluebird', 'EF401' ],
@@ -22023,7 +21869,6 @@ DeviceModels::$ANDROID_MODELS = [
     'BNT-1012'                                  => [ 'Bluedot', 'BNT 1012W' ],
 
     'BF00A'                                     => [ 'BLUEFOX', 'Aura A1' ],
-    'NX1'                                       => [ 'BLUEFOX', 'BF001' ],
 
     'L1108 EU FW19'                             => [ 'Bluewater', 'L1108 NEU FW19' ],
 
@@ -22104,13 +21949,11 @@ DeviceModels::$ANDROID_MODELS = [
     'AX1092'                                    => [ 'Bmobile', 'AX1092' ],
     'AX1093'                                    => [ 'Bmobile', 'AX1093' ],
     'AX1100'                                    => [ 'Bmobile', 'AX1100' ],
-    'B55'                                       => [ 'Bmobile', 'B55' ],
     'B60Pro'                                    => [ 'Bmobile', 'B60Pro' ],
     'B60Pro DG'                                 => [ 'Bmobile', 'B60Pro DG' ],
     'B60Pro MV03'                               => [ 'Bmobile', 'B60Pro MV03' ],
     'B63Pro'                                    => [ 'Bmobile', 'B63Pro' ],
     'B70Pro'                                    => [ 'Bmobile', 'B70Pro' ],
-    'Bella'                                     => [ 'Bmobile', 'Bella' ],
     'BL40 MV12'                                 => [ 'Bmobile', 'BL40' ],
     'BL50'                                      => [ 'Bmobile', 'BL50' ],
     'BL50 CL'                                   => [ 'Bmobile', 'BL50' ],
@@ -22190,9 +22033,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'CONNECT 22'                                => [ 'BODYCRAFT', 'M1 IC0 N702 BC' ],
 
-    'Jive'                                      => [ 'Boost', 'Pulse Jive' ],
-
-    'Bouygtel4K'                                => [ 'Bouygues Telecom', 'Bbox Brooklyn 4K' ],
+    'Bouygtel4K'                                => [ 'Bouygues Telecom', 'Bbox Brooklyn 4K', DeviceType::TELEVISION ],
     'BouygtelTV'                                => [ 'Bouygues Telecom', 'Bbox Miami', DeviceType::TELEVISION ],
 
     'PC MODULE'                                 => [ 'BOXLIGHT', 'ProColor PcMod i5 14 1' ],
@@ -22310,7 +22151,6 @@ DeviceModels::$ANDROID_MODELS = [
     'IMTM4000RA'                                => [ 'Brisanet', 'brisaboxTV', DeviceType::TELEVISION ],
 
     'BT Home SmartPhone S II'                   => [ 'British Telecom', 'HomeSmartphone d800' ],
-    'E81'                                       => [ 'British Telecom', 'BT Home SmartPhone III' ],
 
     '850 4G'                                    => [ 'Brondi', '850 4G' ],
     'AMICO SMARTPHONE POCKET'                   => [ 'Brondi', 'AMICO SMARTPHONE POCKET' ],
@@ -22372,7 +22212,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'AiPlus4KMY'                                => [ 'CAIXUN', 'Malaysia' ],
     'Aipro4K'                                   => [ 'CAIXUN', 'South of America' ],
-    'AOW4KMCTV'                                 => [ 'CAIXUN', 'Columbia' ],
     'Apollo Pro4K TV'                           => [ 'CAIXUN', 'South of America', DeviceType::TELEVISION ],
     'DWsummus 4K SMART TV'                      => [ 'CAIXUN', 'Korea', DeviceType::TELEVISION ],
 
@@ -22384,8 +22223,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Captiva Pad 10 3G Plus'                    => [ 'Captiva', 'Pad 10 3G Plus', DeviceType::TABLET ],
     'Pad 10 2 in 1'                             => [ 'Captiva', 'Pad 10 2-in-1', DeviceType::TABLET ],
-
-    'RSE'                                       => [ 'Caravan', 'RSE Caravan' ],
 
     'CIAP-01EU'                                 => [ 'Carpe_Iter', 'Adventure Pad', DeviceType::TABLET ],
 
@@ -22419,7 +22256,6 @@ DeviceModels::$ANDROID_MODELS = [
     'CTP100'                                    => [ 'Casper', 'PAD D10', DeviceType::TABLET ],
     'CTP300'                                    => [ 'Casper', 'CTP300' ],
     'CTP900'                                    => [ 'Casper', 'CTP900' ],
-    'L20'                                       => [ 'Casper', 'L20' ],
     'Pad H10 PEN'                               => [ 'Casper', 'Pad H10 PEN', DeviceType::TABLET ],
     'Pad H10 PRO'                               => [ 'Casper', 'Pad H10 PRO', DeviceType::TABLET ],
     'TA80CA2'                                   => [ 'Casper', 'TA80CA2' ],
@@ -22469,43 +22305,29 @@ DeviceModels::$ANDROID_MODELS = [
     'VIA X40'                                   => [ 'Casper', 'VIA X40' ],
     'VIA X45'                                   => [ 'Casper', 'VIA X45' ],
 
-    'CT-V200'                                   => [ 'CAST', 'CAST2 CAST-BLACKBOX' ],
+    'CT-V200'                                   => [ 'CAST', 'CAST2 CAST-BLACKBOX', DeviceType::TELEVISION ],
 
     'Cat S75'                                   => [ 'CAT', 'S75' ],
     'S22 FLIP'                                  => [ 'CAT', 'S22 FLIP' ],
     'S48c'                                      => [ 'CAT', 'S48c' ],
     'S61B'                                      => [ 'CAT', 'S61B' ],
-    'S62'                                       => [ 'CAT', 'S62' ],
-    'S75'                                       => [ 'CAT', 'S75' ],
-
-    'TStick'                                    => [ 'CCC', 'TSUTAYA Stick' ],
 
     'CT8XEU'                                    => [ 'Cedar', 'CT8X2' ],
 
     'A81F'                                      => [ 'Ceibal', 'Ibirapita' ],
 
-    'Pamir'                                     => [ 'celexon', 'INTERACTIVE DISPLAY' ],
-
     'Celkon C10STAR'                            => [ 'Celkon', 'C10STAR' ],
     'Smart 4G'                                  => [ 'Celkon', 'Smart 4G' ],
     'Swift 4G'                                  => [ 'Celkon', 'Swift 4G' ],
-    'UniQ'                                      => [ 'Celkon', 'uniQ' ],
 
     'A5801'                                     => [ 'Cellon', 'A5801' ],
     'C3668'                                     => [ 'Cellon', 'C3668' ],
     'C8690'                                     => [ 'Cellon', 'CJ-1984' ],
-    'CI'                                        => [ 'Cellon', 'CI' ],
     'CJ-1984'                                   => [ 'Cellon', 'CJ-1984' ],
-    'EI'                                        => [ 'Cellon', 'EI' ],
-    'EIII'                                      => [ 'Cellon', 'EIII' ],
     'EK-8680'                                   => [ 'Cellon', 'EK-8680' ],
     'ELITE 4.7 HD'                              => [ 'Cellon', 'CJ-1984' ],
-    'Houston'                                   => [ 'Cellon', 'Houston' ],
     'HW-W900'                                   => [ 'Cellon', 'HW-W900' ],
-    'ICON'                                      => [ 'Cellon', 'ICON' ],
     'Linx PS474S'                               => [ 'Cellon', 'Linx PS474S' ],
-    'Mach'                                      => [ 'Cellon', 'Mach' ],
-    'SI'                                        => [ 'Cellon', 'SI' ],
     'SM55'                                      => [ 'Cellon', 'SM55' ],
     'starTIM1'                                  => [ 'Cellon', 'starTIM1' ],
     'VEON C8680'                                => [ 'Cellon', 'VEON C8680' ],
@@ -22516,10 +22338,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Centric CM3331'                            => [ 'Centric', 'L3' ],
     'CM4331'                                    => [ 'Centric', 'G1' ],
 
-    'CTLPlayer'                                 => [ 'CenturyLink', 'PureTV', DeviceType::TELEVISION ],
     'S60CLI'                                    => [ 'CenturyLink', 'PureTV', DeviceType::TELEVISION ],
-
-    'CTITANULTRAX'                              => [ 'CEPTER', 'CGWT16207P' ],
 
     'CG EON Blaze Pro'                          => [ 'CG Mobile', 'EON Blaze Pro' ],
     'CG OMEGA6'                                 => [ 'CG Mobile', 'Omega6' ],
@@ -22612,7 +22431,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Flare P3 Plus'                             => [ 'Cherry Mobile', 'Flare P3 Plus' ],
     'Flare S5'                                  => [ 'Cherry Mobile', 'Flare S5' ],
     'Flare S5 Plus'                             => [ 'Cherry Mobile', 'Flare S5 Plus' ],
-    'FlareS5LiteDTV'                            => [ 'Cherry Mobile', 'Flare S5 Lite DTV' ],
     'Flare S6'                                  => [ 'Cherry Mobile', 'Flare S6' ],
     'Flare S6 Lite'                             => [ 'Cherry Mobile', 'FLARE S6 Lite' ],
     'Flare S6 Plus'                             => [ 'Cherry Mobile', 'Flare S6 Plus' ],
@@ -22637,7 +22455,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Flare S8e'                                 => [ 'Cherry Mobile', 'Flare S8e' ],
     'Flare Tab'                                 => [ 'Cherry Mobile', 'Flare Tab', DeviceType::TABLET ],
     'Flare Tab Pro'                             => [ 'Cherry Mobile', 'Flare Tab Pro', DeviceType::TABLET ],
-    'Flare Tab Ultra'                           => [ 'Cherry Mobile', 'A840' ],
+    'Flare Tab Ultra'                           => [ 'Cherry Mobile', 'A840', DeviceType::TABLET ],
     'Flare X3'                                  => [ 'Cherry Mobile', 'Flare X3' ],
     'Flare X V2'                                => [ 'Cherry Mobile', 'Flare X' ],
     'Flare Y3'                                  => [ 'Cherry Mobile', 'Flare Y3' ],
@@ -22651,7 +22469,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Flare Y20'                                 => [ 'Cherry Mobile', 'Flare Y20' ],
     'Fusion Aura 3s'                            => [ 'Cherry Mobile', 'Fusion Aura 3s' ],
     'H220'                                      => [ 'Cherry Mobile', 'H220' ],
-    'iris'                                      => [ 'Cherry Mobile', 'Iris' ],
     'Omega HD 3'                                => [ 'Cherry Mobile', 'Omega HD3' ],
     'OMEGA HD 3S'                               => [ 'Cherry Mobile', 'Omega HD 3S' ],
     'Omega HD 4'                                => [ 'Cherry Mobile', 'Omega HD 4' ],
@@ -22670,8 +22487,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Spin Max'                                  => [ 'Cherry Mobile', 'Spin Max' ],
     'Spin Max 2'                                => [ 'Cherry Mobile', 'Spin Max 2' ],
     'Superion Radar Deluxe'                     => [ 'Cherry Mobile', 'Superion Radar Duluxe' ],
-    'Superion S1 DTV'                           => [ 'Cherry Mobile', 'Superion S1 DTV' ],
-    'Superion S1 Plus DTV'                      => [ 'Cherry Mobile', 'A810' ],
     'Superion S2'                               => [ 'Cherry Mobile', 'Superion S2' ],
     'Superion S2 Plus'                          => [ 'Cherry Mobile', 'Superion S2+' ],
     'Superion Tab Pro'                          => [ 'Cherry Mobile', 'Superion Tab Pro', DeviceType::TABLET ],
@@ -22687,9 +22502,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'STI6130C'                                  => [ 'CHUBU TELECOMMUNICATIONS CO.,INC', 'STI6130d353' ],
 
-    'AuPad'                                     => [ 'Chuwi', 'AuPad', DeviceType::TABLET ],
     'AupadMini'                                 => [ 'Chuwi', 'AupadMini', DeviceType::TABLET ],
-    'Hi9'                                       => [ 'Chuwi', 'Hi9' ],
     'Hi9Air'                                    => [ 'Chuwi', 'Hi9Air' ],
     'Hi9Pro'                                    => [ 'Chuwi', 'Hi9Pro' ],
     'Hi10 XPro'                                 => [ 'Chuwi', 'Hi10 XPro' ],
@@ -22701,7 +22514,6 @@ DeviceModels::$ANDROID_MODELS = [
     'HiPad Pro'                                 => [ 'Chuwi', 'HiPad Pro', DeviceType::TABLET ],
     'HiPadX'                                    => [ 'Chuwi', 'HiPadX', DeviceType::TABLET ],
     'HiPad XPro'                                => [ 'Chuwi', 'HiPad XPro', DeviceType::TABLET ],
-    'Surpad'                                    => [ 'Chuwi', 'Surpad', DeviceType::TABLET ],
 
     'CM91 EEA'                                  => [ 'Cidea', 'CM91' ],
 
@@ -22709,8 +22521,8 @@ DeviceModels::$ANDROID_MODELS = [
     'RS36'                                      => [ 'Cipherlab', 'RS36 U' ],
     'RS50'                                      => [ 'Cipherlab', 'Saturn' ],
 
-    'SL-TAB07116'                               => [ 'CIRKUIT PLANET (ESPANA)', 'SMARTLIFE' ],
-    'SL-TAB10232'                               => [ 'CIRKUIT PLANET (ESPANA)', 'SMARTLIFE' ],
+    'SL-TAB07116'                               => [ 'CIRKUIT PLANET (ESPANA)', 'SMARTLIFE', DeviceType::TABLET ],
+    'SL-TAB10232'                               => [ 'CIRKUIT PLANET (ESPANA)', 'SMARTLIFE', DeviceType::TABLET ],
 
     'CP-860'                                    => [ 'Cisco', 'CP-860' ],
     'CP-860S'                                   => [ 'Cisco', 'CP-860S' ],
@@ -22749,12 +22561,7 @@ DeviceModels::$ANDROID_MODELS = [
     'MFC HR'                                    => [ 'Clementoni', 'My First Clempad HR', DeviceType::TABLET ],
     'MFC HR Plus'                               => [ 'Clementoni', 'My First Clempad HR Plus', DeviceType::TABLET ],
 
-    'Impact Lux Display'                        => [ 'Clevertouch', 'IMPACT Lux' ],
     'LUX Mini Module'                           => [ 'Clevertouch', 'LUX Mini' ],
-    'Pro C Display'                             => [ 'Clevertouch', 'Pro-C' ],
-    'Pro Series 3 Display'                      => [ 'Clevertouch', 'Pro Series 3' ],
-    'UX Pro Edge Display'                       => [ 'Clevertouch', 'UX Pro Edge' ],
-    'X5 Display'                                => [ 'Clevertouch', 'X5' ],
 
     'I7043G'                                    => [ 'Click', 'Tab 7"', DeviceType::TABLET ],
 
@@ -22788,14 +22595,11 @@ DeviceModels::$ANDROID_MODELS = [
     'Thrill Snap'                               => [ 'Cloudfone', 'Thrill Snap' ],
     'Thrill View'                               => [ 'Cloudfone', 'Thrill View' ],
 
-    'G17'                                       => [ 'Clover', 'G17 3 32' ],
-
     'A015'                                      => [ 'CMF by Nothing', 'Phone 1' ],
 
     'Cobia 2K Android TV'                       => [ 'Cobia', 'Brazil', DeviceType::TELEVISION ],
 
     'CTB761'                                    => [ 'Coby', 'CTB761' ],
-    'Dorado'                                    => [ 'Coby', 'Dorado' ],
     'MID-CBY1108'                               => [ 'Coby', 'MID-CBY1108' ],
     'MID8072'                                   => [ 'Coby', 'MID8072' ],
 
@@ -22831,16 +22635,13 @@ DeviceModels::$ANDROID_MODELS = [
     'COMPAQ SMART 2K TV'                        => [ 'Compaq', 'Venezuela', DeviceType::TELEVISION ],
     'COMPAQ SMART 4K TV'                        => [ 'Compaq', 'Venezuela', DeviceType::TELEVISION ],
     'COMPAQ TV'                                 => [ 'Compaq', 'Colombia', DeviceType::TELEVISION ],
-    'Q PAD'                                     => [ 'Compaq', 'QT11AVHE464M' ],
-    'Q Pad Plus'                                => [ 'Compaq', 'QT12AVHE6128M' ],
-    'Q Tab'                                     => [ 'Compaq', 'QT9AVHE464Q' ],
+    'Q PAD'                                     => [ 'Compaq', 'QT11AVHE464M', DeviceType::TABLET ],
+    'Q Pad Plus'                                => [ 'Compaq', 'QT12AVHE6128M', DeviceType::TABLET ],
+    'Q Tab'                                     => [ 'Compaq', 'QT9AVHE464Q', DeviceType::TABLET ],
     'QTab10'                                    => [ 'Compaq', 'QTab10.1 LTE', DeviceType::TABLET ],
 
     'A3-1510P'                                  => [ 'COMPAX', 'ACE 1s Pro' ],
 
-    'Concord M20'                               => [ 'Concord', 'M20 TERMINAL' ],
-
-    'C-6'                                       => [ 'Condor', 'C 5' ],
     'Griffe T2'                                 => [ 'Condor', 'SP530' ],
     'Griffe T7'                                 => [ 'Condor', 'Griffe T7 TE' ],
     'GT60'                                      => [ 'Condor', 'SP661' ],
@@ -22926,51 +22727,6 @@ DeviceModels::$ANDROID_MODELS = [
     'CK3-01'                                    => [ 'Coolpad', 'CK3-01' ],
     'CK3-M1'                                    => [ 'Coolpad', 'CK3-01' ],
     'COL-A0'                                    => [ 'Coolpad', 'COL-A0' ],
-    'Coolmini'                                  => [ 'Coolpad', 'Coolmini' ],
-    'Coolpad 2041'                              => [ 'Coolpad', 'Cool 10A' ],
-    'Coolpad 2041 S0'                           => [ 'Coolpad', 'Cool 10A' ],
-    'Coolpad 2041 T3'                           => [ 'Coolpad', 'Cool 10A' ],
-    'Coolpad 2041 U0'                           => [ 'Coolpad', 'Cool 10A' ],
-    'Coolpad 3310A'                             => [ 'Coolpad', '3310A' ],
-    'Coolpad 3623A'                             => [ 'Coolpad', '3623A' ],
-    'Coolpad 3632A'                             => [ 'Coolpad', '3632A' ],
-    'Coolpad 5219 C00'                          => [ 'Coolpad', '5219 C00' ],
-    'Coolpad 5270'                              => [ 'Coolpad', '5270' ],
-    'Coolpad 5315'                              => [ 'Coolpad', 'Coolpad5315' ],
-    'Coolpad 5367'                              => [ 'Coolpad', '5367' ],
-    'Coolpad 5367C'                             => [ 'Coolpad', '5367C' ],
-    'Coolpad 5370'                              => [ 'Coolpad', '5370' ],
-    'Coolpad 5380CA'                            => [ 'Coolpad', '5380CA' ],
-    'Coolpad 7920'                              => [ 'Coolpad', 'Coolpad7920' ],
-    'Coolpad 8089Q'                             => [ 'Coolpad', 'CP8089Q' ],
-    'Coolpad 8198W'                             => [ 'Coolpad', '8198W' ],
-    'Coolpad 8718'                              => [ 'Coolpad', '8718' ],
-    'Coolpad 8722'                              => [ 'Coolpad', '8722' ],
-    'Coolpad 8737A'                             => [ 'Coolpad', '8737A' ],
-    'Coolpad 9250L'                             => [ 'Coolpad', 'CP9250L' ],
-    'Coolpad 9970L'                             => [ 'Coolpad', '9970L' ],
-    'Coolpad A8'                                => [ 'Coolpad', 'A8' ],
-    'Coolpad A8-831'                            => [ 'Coolpad', 'A8-831' ],
-    'Coolpad A8-931N'                           => [ 'Coolpad', 'A8-931' ],
-    'Coolpad A520'                              => [ 'Coolpad', 'CPA520' ],
-    'Coolpad B770S'                             => [ 'Coolpad', 'B770S' ],
-    'Coolpad C202'                              => [ 'Coolpad', 'C202' ],
-    'Coolpad C203'                              => [ 'Coolpad', 'C203' ],
-    'Coolpad CM001'                             => [ 'Coolpad', 'CM001' ],
-    'Coolpad Cool 12A'                          => [ 'Coolpad', 'Cool 12A' ],
-    'Coolpad COR-I0'                            => [ 'Coolpad', 'COR-I0' ],
-    'Coolpad CP3503I'                           => [ 'Coolpad', '3503I' ],
-    'Coolpad E2'                                => [ 'Coolpad', '5370 I00' ],
-    'Coolpad E561'                              => [ 'Coolpad', 'E561' ],
-    'Coolpad E561 EU'                           => [ 'Coolpad', 'SK3-U00' ],
-    'Coolpad E571'                              => [ 'Coolpad', 'Y72-921' ],
-    'Coolpad E580'                              => [ 'Coolpad', 'K2L S00' ],
-    'Coolpad R108'                              => [ 'Coolpad', 'R108' ],
-    'Coolpad R116'                              => [ 'Coolpad', 'C1-S02' ],
-    'Coolpad Y72-921'                           => [ 'Coolpad', 'Y72-921' ],
-    'Coolpad Y91-921'                           => [ 'Coolpad', 'Y91-921' ],
-    'Coolpad Y92-9'                             => [ 'Coolpad', 'Y92-9' ],
-    'Coolpad Y891'                              => [ 'Coolpad', 'Y91-921' ],
     'CP03'                                      => [ 'Coolpad', 'Cool 20' ],
     'CP05'                                      => [ 'Coolpad', 'Cool 20 pro' ],
     'CP07'                                      => [ 'Coolpad', 'Cool 20s 5G' ],
@@ -23004,8 +22760,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ivvi SS1-03'                               => [ 'Coolpad', 'SS1-03' ],
     'ivvi SS2-01'                               => [ 'Coolpad', 'SS2-01' ],
     'ivvi V1M-S'                                => [ 'Coolpad', 'ivvi V1M-S' ],
-    'K23'                                       => [ 'Coolpad', 'K23' ],
-    'K29'                                       => [ 'Coolpad', 'X200' ],
     'MOBOK1'                                    => [ 'Coolpad', 'MOBODO MOBO K1' ],
     'Mtag 353'                                  => [ 'Coolpad', 'Mtag 353' ],
     'POL-A0'                                    => [ 'Coolpad', 'POL-A0' ],
@@ -23015,8 +22769,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'CP20 EEA'                                  => [ 'COOPERS', 'CP20' ],
     'CP70K EEA'                                 => [ 'COOPERS', 'CP70K' ],
-
-    'access'                                    => [ 'Coppernic', 'TN502A1' ],
 
     'IS IFPSeries'                              => [ 'CORNEA', 'IS IFPSeries 65' ],
 
@@ -23036,7 +22788,6 @@ DeviceModels::$ANDROID_MODELS = [
     'crelander android16'                       => [ 'Crelander', 'W30' ],
     'T88-EEA'                                   => [ 'Crelander', 'T88' ],
     'T88-ROW'                                   => [ 'Crelander', 'T88' ],
-    'W30'                                       => [ 'Crelander', 'W30B' ],
     'W30-EEA'                                   => [ 'Crelander', 'W30' ],
     'W87-EEA'                                   => [ 'Crelander', 'W87' ],
 
@@ -23072,7 +22823,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Core-X4 Neo'                               => [ 'Crosscall', 'Core-X4 Neo' ],
     'Core-X5'                                   => [ 'Crosscall', 'Core-X5' ],
     'Core-Z5P'                                  => [ 'Crosscall', 'Core-Z5P' ],
-    'ODYSSEY'                                   => [ 'Crosscall', 'ODYSSEY' ],
     'Stellar-M6'                                => [ 'Crosscall', 'Stellar-M6' ],
     'Stellar-M6E'                               => [ 'Crosscall', 'Stellar-M6E' ],
     'Stellar-X5'                                => [ 'Crosscall', 'Stellar-X5' ],
@@ -23090,7 +22840,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'UGE013AM'                                  => [ 'CTOUCH', 'Droid OPS Module' ],
 
-    'A40'                                       => [ 'Cubot', 'A40' ],
     'CUBOT A5'                                  => [ 'Cubot', 'A5' ],
     'CUBOT DINOSAUR'                            => [ 'Cubot', 'DINOSAUR' ],
     'CUBOT ECHO'                                => [ 'Cubot', 'ECHO' ],
@@ -23107,9 +22856,6 @@ DeviceModels::$ANDROID_MODELS = [
     'CUBOT R9'                                  => [ 'Cubot', 'MAGIC' ],
     'CUBOT R11'                                 => [ 'Cubot', 'R11' ],
     'CUBOT X18'                                 => [ 'Cubot', 'X18' ],
-    'J8'                                        => [ 'Cubot', 'J8' ],
-    'J10'                                       => [ 'Cubot', 'J10' ],
-    'J20'                                       => [ 'Cubot', 'J20' ],
     'KING KONG 3'                               => [ 'Cubot', 'KING KONG 3' ],
     'KINGKONG 5'                                => [ 'Cubot', 'KINGKONG 5' ],
     'KINGKONG 6'                                => [ 'Cubot', 'KINGKONG 6' ],
@@ -23149,12 +22895,9 @@ DeviceModels::$ANDROID_MODELS = [
     'NOTE 40'                                   => [ 'Cubot', 'NOTE 40' ],
     'NOTE 50'                                   => [ 'Cubot', 'NOTE 50' ],
     'NOTE 60'                                   => [ 'Cubot', 'NOTE 60' ],
-    'P40'                                       => [ 'Cubot', 'P40' ],
     'POCKET 3'                                  => [ 'Cubot', 'POCKET 3' ],
     'QUEST LITE'                                => [ 'Cubot', 'QUEST LITE' ],
-    'R15'                                       => [ 'Cubot', 'R15' ],
     'R15 PRO'                                   => [ 'Cubot', 'R15 PRO' ],
-    'R19'                                       => [ 'Cubot', 'R19' ],
     'RAINBOW 2'                                 => [ 'Cubot', 'RAINBOW 2' ],
     'TAB 20'                                    => [ 'Cubot', 'TAB 20', DeviceType::TABLET ],
     'TAB 40'                                    => [ 'Cubot', 'TAB 40', DeviceType::TABLET ],
@@ -23176,7 +22919,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'edu v2'                                    => [ 'CVTE', 'Guangzhou Shirui Electronics Co., Ltd' ],
     'general edu v2'                            => [ 'CVTE', 'general camera broad' ],
-    'mensa'                                     => [ 'CVTE', 'mensa an64' ],
     'SA12 series'                               => [ 'CVTE', 'SA12' ],
 
     'C10W EEA'                                  => [ 'CWOWDEFU', 'C10W' ],
@@ -23236,13 +22978,10 @@ DeviceModels::$ANDROID_MODELS = [
     'Daiwa 4K Google TV-Z'                      => [ 'Daiwa', '4K DATV-Z', DeviceType::TELEVISION ],
 
     'SERIE M 300'                               => [ 'DAMASCO', 'MOBILE SERIE M-300 VISION' ],
-    'TAB-TK101-4'                               => [ 'DAMASCO', 'tk101 4' ],
+    'TAB-TK101-4'                               => [ 'DAMASCO', 'tk101 4', DeviceType::TABLET ],
 
     'D809ProPlus'                               => [ 'Danew', 'D809ProPlus' ],
-    'Dbook 110'                                 => [ 'Danew', 'Dbook 110' ],
-    'Dbook 111'                                 => [ 'Danew', 'Dbook 111' ],
     'Dbook112 EEA'                              => [ 'Danew', 'Dbook112' ],
-    'Dbook 121'                                 => [ 'Danew', 'Dbook 121' ],
     'Dslide 113'                                => [ 'Danew', 'Dslide 113' ],
     'Dslide113 V2'                              => [ 'Danew', 'Dslide113 V2' ],
     'Dslide113 V3'                              => [ 'Danew', 'Dslide113 V3' ],
@@ -23328,7 +23067,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'MC480-U'                                   => [ 'DeepHub', 'Ultimate' ],
     'SA12'                                      => [ 'DeepHub', 'OPS PC MODULE' ],
-    'ST430'                                     => [ 'DeepHub', 'Interactive display' ],
     'ST470'                                     => [ 'DeepHub', 'Pro' ],
 
     'E6 EEA'                                    => [ 'DEERTiME', 'E6' ],
@@ -23345,8 +23083,6 @@ DeviceModels::$ANDROID_MODELS = [
     'E15 V US'                                  => [ 'DEERTiME', 'E15 V' ],
 
     'Delephas 4K Android TV'                    => [ 'Delephas', 'Chang Co., Ltd', DeviceType::TELEVISION ],
-
-    'XPS Googlebook'                            => [ 'Dell', 'XPS Googlebook' ],
 
     'DT0705W08'                                 => [ 'Denali', 'Etab2', DeviceType::TABLET ],
 
@@ -23378,14 +23114,6 @@ DeviceModels::$ANDROID_MODELS = [
     'AS160'                                     => [ 'DEXP', 'AS160' ],
     'AS260'                                     => [ 'DEXP', 'AS260' ],
     'AS360'                                     => [ 'DEXP', 'AS360' ],
-    'B11'                                       => [ 'DEXP', 'B11' ],
-    'B17'                                       => [ 'DEXP', 'B17' ],
-    'B18'                                       => [ 'DEXP', 'B18' ],
-    'B21'                                       => [ 'DEXP', 'B21' ],
-    'B27'                                       => [ 'DEXP', 'B27' ],
-    'B28'                                       => [ 'DEXP', 'B28' ],
-    'B31'                                       => [ 'DEXP', 'B31' ],
-    'B38'                                       => [ 'DEXP', 'B38' ],
     'B140'                                      => [ 'DEXP', 'B140' ],
     'B145'                                      => [ 'DEXP', 'B145' ],
     'B155'                                      => [ 'DEXP', 'B155' ],
@@ -23408,9 +23136,6 @@ DeviceModels::$ANDROID_MODELS = [
     'BS250'                                     => [ 'DEXP', 'BS250' ],
     'BS550'                                     => [ 'DEXP', 'BS550' ],
     'BS650'                                     => [ 'DEXP', 'BS650' ],
-    'C18'                                       => [ 'DEXP', 'C18' ],
-    'D11'                                       => [ 'DEXP', 'D11' ],
-    'D21'                                       => [ 'DEXP', 'D21' ],
     'DEXP ES1050'                               => [ 'DEXP', 'Ixion ES1050' ],
     'E170'                                      => [ 'DEXP', 'E170' ],
     'E180'                                      => [ 'DEXP', 'E180' ],
@@ -23431,7 +23156,6 @@ DeviceModels::$ANDROID_MODELS = [
     'GS150'                                     => [ 'DEXP', 'GS150' ],
     'GS153'                                     => [ 'DEXP', 'GS153' ],
     'GS155'                                     => [ 'DEXP', 'GS155' ],
-    'H28'                                       => [ 'DEXP', 'H28' ],
     'H110'                                      => [ 'DEXP', 'H110' ],
     'H170'                                      => [ 'DEXP', 'H170' ],
     'H210'                                      => [ 'DEXP', 'H210' ],
@@ -23454,13 +23178,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Ixion P350'                                => [ 'DEXP', 'Ixion P350' ],
     'Ixion X150'                                => [ 'DEXP', 'Ixion X150' ],
     'Ixion XL155'                               => [ 'DEXP', 'XL155' ],
-    'K28'                                       => [ 'DEXP', 'K28' ],
-    'K31'                                       => [ 'DEXP', 'K31' ],
-    'K38'                                       => [ 'DEXP', 'K38' ],
-    'K41'                                       => [ 'DEXP', 'K41' ],
-    'K48'                                       => [ 'DEXP', 'K48' ],
-    'K51'                                       => [ 'DEXP', 'K51' ],
-    'K61'                                       => [ 'DEXP', 'K61' ],
     'L110'                                      => [ 'DEXP', 'L110' ],
     'L170'                                      => [ 'DEXP', 'L170' ],
     'L180'                                      => [ 'DEXP', 'L180' ],
@@ -23515,8 +23232,6 @@ DeviceModels::$ANDROID_MODELS = [
     'S670'                                      => [ 'DEXP', 'S670' ],
     'S770'                                      => [ 'DEXP', 'S770' ],
     'S770i'                                     => [ 'DEXP', 'S770i' ],
-    'SENIOR'                                    => [ 'DEXP', 'Senior' ],
-    'T21'                                       => [ 'DEXP', 'T21' ],
     'T155'                                      => [ 'DEXP', 'T155' ],
     'VA110'                                     => [ 'DEXP', 'VA110' ],
     'VA170'                                     => [ 'DEXP', 'VA170' ],
@@ -23559,10 +23274,8 @@ DeviceModels::$ANDROID_MODELS = [
     'DIGIT INFINITY MAX'                        => [ 'Digi', 'INFINITY MAX' ],
 
     'Digi K1'                                   => [ 'Digicel', 'Digi K1' ],
-    'DL3'                                       => [ 'Digicel', 'DL3' ],
     'DL3 3G'                                    => [ 'Digicel', 'DL3 3G' ],
     'DL3Plus'                                   => [ 'Digicel', 'DL3Plus' ],
-    'DL4'                                       => [ 'Digicel', 'DL4' ],
     'DL4 Plus'                                  => [ 'Digicel', 'DL4 Plus' ],
     'DL4s-TC'                                   => [ 'Digicel', 'DL4s TC' ],
     'DL5 Pro'                                   => [ 'Digicel', 'DL5 Pro' ],
@@ -23600,7 +23313,6 @@ DeviceModels::$ANDROID_MODELS = [
     'DL9003'                                    => [ 'DigiLand', 'DL1003' ],
     'DL9003MK'                                  => [ 'DigiLand', 'DL9003mk' ],
     'H10XS'                                     => [ 'DigiLand', 'H10XS' ],
-    'H11'                                       => [ 'DigiLand', 'H11' ],
     'K08Plus'                                   => [ 'DigiLand', 'K08Plus' ],
     'KTAB17'                                    => [ 'DigiLand', 'KTAB17', DeviceType::TABLET ],
     'M10AA'                                     => [ 'DigiLand', 'M10AA' ],
@@ -23609,15 +23321,12 @@ DeviceModels::$ANDROID_MODELS = [
     'MID1109-SC'                                => [ 'DigiLand', 'Tab-T11', DeviceType::TABLET ],
     'mid8006 mk 32'                             => [ 'DigiLand', 'MID8006 Digiland' ],
     'NBDVDTAB9'                                 => [ 'DigiLand', 'NBDVDTAB9', DeviceType::TABLET ],
-    'PCB-T731'                                  => [ 'DigiLand', 'PCBOX' ],
     'R10Pro'                                    => [ 'DigiLand', 'M10AA' ],
-    'R11'                                       => [ 'DigiLand', 'R11' ],
     'R11pro'                                    => [ 'DigiLand', 'R11pro' ],
     'SC-725'                                    => [ 'DigiLand', 'EVERPAD', DeviceType::TABLET ],
     'SLTDVD1023'                                => [ 'DigiLand', 'SLTDVD1023' ],
     'Tab-T10'                                   => [ 'DigiLand', 'Tab-T10', DeviceType::TABLET ],
     'TP1 N'                                     => [ 'DigiLand', 'TP1 N' ],
-    'TPC-705Kids'                               => [ 'DigiLand', 'TPC-705Kids' ],
 
     'Digiquest 2K Android TV'                   => [ 'Digiquest', 'Italy', DeviceType::TELEVISION ],
     'Digiquest 4K Android TV'                   => [ 'Digiquest', 'Italy', DeviceType::TELEVISION ],
@@ -23806,8 +23515,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'SVPro1'                                    => [ 'DishTV-NZ', 'SmartVU Freeview Projector | Google TV', DeviceType::TELEVISION ],
 
-    'Frozen'                                    => [ 'Disney Frozen', 'BMF00001' ],
-
     'T7K PLUS SE3 EEA'                          => [ 'Diva', 'T7K PLUS SE3' ],
 
     'DL Horizon Selfie'                         => [ 'DL', 'Smartphone DL Horizon Selfie' ],
@@ -23853,7 +23560,6 @@ DeviceModels::$ANDROID_MODELS = [
     'D11 EEA'                                   => [ 'DMOAO', 'D11' ],
     'DMOAO D2 EEA'                              => [ 'DMOAO', 'D2' ],
     'DMOAO D2 US'                               => [ 'DMOAO', 'D2' ],
-    'Z19'                                       => [ 'DMOAO', 'D5-T' ],
 
     'DNA Android TV'                            => [ 'DNA', 'TV-hubi', DeviceType::TELEVISION ],
 
@@ -23868,7 +23574,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'D103 US'                                   => [ 'DOMATON', 'D103' ],
 
-    'B10'                                       => [ 'Doogee', 'B10' ],
     'B10 Pro'                                   => [ 'Doogee', 'B10 Pro' ],
     'BL5500 Lite'                               => [ 'Doogee', 'BL5500 Lite' ],
     'BL12000'                                   => [ 'Doogee', 'BL12000' ],
@@ -23898,7 +23603,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Blade GT Pro'                              => [ 'Doogee', 'Blade GT Pro' ],
     'Blade GT Ultra'                            => [ 'Doogee', 'Blade GT Ultra' ],
     'DOOGEE X10'                                => [ 'Doogee', 'X10' ],
-    'F10'                                       => [ 'Doogee', 'F10' ],
     'F10S'                                      => [ 'Doogee', 'F10S' ],
     'Fire 3'                                    => [ 'Doogee', 'Fire 3' ],
     'Fire 3 Max'                                => [ 'Doogee', 'Fire 3 Max' ],
@@ -23913,19 +23617,14 @@ DeviceModels::$ANDROID_MODELS = [
     'Fire 7 Pro'                                => [ 'Doogee', 'Fire 7 Pro' ],
     'M30 Pro'                                   => [ 'Doogee', 'M30 Max' ],
     'MIX Lite'                                  => [ 'Doogee', 'MIX Lite' ],
-    'N10'                                       => [ 'Doogee', 'N10' ],
     'N10 EEA'                                   => [ 'Doogee', 'N10' ],
     'N20Pro'                                    => [ 'Doogee', 'N20Pro' ],
-    'N30'                                       => [ 'Doogee', 'N30' ],
     'N30E'                                      => [ 'Doogee', 'N30E' ],
     'N50 Plus'                                  => [ 'Doogee', 'N50 Plus' ],
     'N50Pro'                                    => [ 'Doogee', 'N50Pro' ],
     'N50S'                                      => [ 'Doogee', 'N50S' ],
-    'N53'                                       => [ 'Doogee', 'N53' ],
-    'N55'                                       => [ 'Doogee', 'N55' ],
     'N55 Plus'                                  => [ 'Doogee', 'N55 Plus' ],
     'N55S'                                      => [ 'Doogee', 'N55S' ],
-    'N56'                                       => [ 'Doogee', 'N56' ],
     'N56 Max'                                   => [ 'Doogee', 'N56 Max' ],
     'N56 Plus'                                  => [ 'Doogee', 'N56 Plus' ],
     'N56 Pro'                                   => [ 'Doogee', 'N56 Pro' ],
@@ -23951,7 +23650,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Note59 Pro'                                => [ 'Doogee', 'Note 59 Pro' ],
     'Note59 Pro+'                               => [ 'Doogee', 'Note59 Pro+' ],
     'Note60'                                    => [ 'Doogee', 'Note60' ],
-    'R08'                                       => [ 'Doogee', 'R08' ],
     'R10 Pro'                                   => [ 'Doogee', 'R10' ],
     'S35Pro'                                    => [ 'Doogee', 'S35Pro' ],
     'S35T'                                      => [ 'Doogee', 'S35T' ],
@@ -23964,20 +23662,15 @@ DeviceModels::$ANDROID_MODELS = [
     'S60 Lite'                                  => [ 'Doogee', 'S60 Lite' ],
     'S60Lite'                                   => [ 'Doogee', 'S60Lite' ],
     'S61Pro'                                    => [ 'Doogee', 'S61Pro' ],
-    'S70'                                       => [ 'Doogee', 'S70' ],
     'S80Lite'                                   => [ 'Doogee', 'S80Lite' ],
-    'S86'                                       => [ 'Doogee', 'S86' ],
     'S86Pro'                                    => [ 'Doogee', 'S86Pro' ],
     'S88Plus'                                   => [ 'Doogee', 'S88Plus' ],
-    'S89'                                       => [ 'Doogee', 'S89' ],
     'S89Pro'                                    => [ 'Doogee', 'S89Pro' ],
     'S90C'                                      => [ 'Doogee', 'S90C' ],
     'S90Pro'                                    => [ 'Doogee', 'S90Pro' ],
-    'S95'                                       => [ 'Doogee', 'S95' ],
     'S95Pro'                                    => [ 'Doogee', 'S95Pro' ],
     'S96GT'                                     => [ 'Doogee', 'S96GT' ],
     'S97Pro'                                    => [ 'Doogee', 'S97Pro' ],
-    'S98'                                       => [ 'Doogee', 'S98' ],
     'S98Pro'                                    => [ 'Doogee', 'S98Pro' ],
     'S100Pro'                                   => [ 'Doogee', 'S100Pro' ],
     'S108'                                      => [ 'Doogee', 'S108' ],
@@ -23997,9 +23690,7 @@ DeviceModels::$ANDROID_MODELS = [
     'S cyber Pro'                               => [ 'Doogee', 'S cyber Pro' ],
     'Shoot 1'                                   => [ 'Doogee', 'Shoot 1' ],
     'Shoot 2'                                   => [ 'Doogee', 'shoot 2' ],
-    'Smini'                                     => [ 'Doogee', 'Smini' ],
     'S Punk Pro'                                => [ 'Doogee', 'S punk Pro' ],
-    'T5S'                                       => [ 'Doogee', 'T5S' ],
     'T10PLUS'                                   => [ 'Doogee', 'T10Plus' ],
     'T10Pro'                                    => [ 'Doogee', 'T10 Pro' ],
     'T10S'                                      => [ 'Doogee', 'T10S' ],
@@ -24019,8 +23710,6 @@ DeviceModels::$ANDROID_MODELS = [
     'T30Pro'                                    => [ 'Doogee', 'T30Pro' ],
     'T30S'                                      => [ 'Doogee', 'T30S' ],
     'T30Ultra'                                  => [ 'Doogee', 'T30Ultra' ],
-    'T35'                                       => [ 'Doogee', 'T30Pro' ],
-    'T36'                                       => [ 'Doogee', 'T36' ],
     'Tab A9'                                    => [ 'Doogee', 'Tab A9', DeviceType::TABLET ],
     'Tab A9 Pro Kid'                            => [ 'Doogee', 'Tab A9 Pro Kid', DeviceType::TABLET ],
     'Tab E3'                                    => [ 'Doogee', 'Tab E3', DeviceType::TABLET ],
@@ -24031,29 +23720,22 @@ DeviceModels::$ANDROID_MODELS = [
     'Tab G6'                                    => [ 'Doogee', 'Tab G6', DeviceType::TABLET ],
     'Tab G6 Pro'                                => [ 'Doogee', 'Tab G6 Pro', DeviceType::TABLET ],
     'Tab G6+'                                   => [ 'Doogee', 'Tab G6+', DeviceType::TABLET ],
-    'U8'                                        => [ 'Doogee', 'U8' ],
     'U8 Kid'                                    => [ 'Doogee', 'U8 Kid' ],
-    'U9'                                        => [ 'Doogee', 'U9' ],
     'U9 Kid'                                    => [ 'Doogee', 'U9 Kid' ],
     'U9 Pro'                                    => [ 'Doogee', 'U9Pro' ],
     'U10 Kid'                                   => [ 'Doogee', 'U10KID' ],
     'U10 Pro'                                   => [ 'Doogee', 'U10 Pro' ],
     'U10Kid'                                    => [ 'Doogee', 'U10KID' ],
     'U11 Kid Pro'                               => [ 'Doogee', 'U11 Pro Kid' ],
-    'U12'                                       => [ 'Doogee', 'U12' ],
     'U13 Pro'                                   => [ 'Doogee', 'VPad Pro', DeviceType::TABLET ],
-    'U14'                                       => [ 'Doogee', 'U14' ],
-    'V10'                                       => [ 'Doogee', 'V10' ],
     'V20Pro'                                    => [ 'Doogee', 'V20Pro' ],
     'V20S'                                      => [ 'Doogee', 'V20S' ],
     'V30Pro'                                    => [ 'Doogee', 'V30Pro' ],
     'V30T'                                      => [ 'Doogee', 'V30T' ],
     'V31GT'                                     => [ 'Doogee', 'V31GT' ],
-    'V40'                                       => [ 'Doogee', 'V40' ],
     'V40 Max'                                   => [ 'Doogee', 'V40 Max' ],
     'V40 Pro'                                   => [ 'Doogee', 'V40 Pro' ],
     'V40 X'                                     => [ 'Doogee', 'V40 X' ],
-    'V50'                                       => [ 'Doogee', 'V50' ],
     'V50 Pro'                                   => [ 'Doogee', 'V50 Ultra' ],
     'V Max'                                     => [ 'Doogee', 'V Max' ],
     'V Max 2'                                   => [ 'Doogee', 'V Max 2' ],
@@ -24072,32 +23754,18 @@ DeviceModels::$ANDROID_MODELS = [
     'X7pro'                                     => [ 'Doogee', 'X7Pro' ],
     'X9 Mini'                                   => [ 'Doogee', 'X9 Mini' ],
     'X9pro'                                     => [ 'Doogee', 'X9 Pro' ],
-    'X9S'                                       => [ 'Doogee', 'X9S' ],
     'X20L'                                      => [ 'Doogee', 'X20L' ],
     'X50L'                                      => [ 'Doogee', 'X50L' ],
-    'X53'                                       => [ 'Doogee', 'X53' ],
-    'X60'                                       => [ 'Doogee', 'X60' ],
     'X60L'                                      => [ 'Doogee', 'X60L' ],
-    'X80'                                       => [ 'Doogee', 'X80' ],
     'X90L'                                      => [ 'Doogee', 'X90L' ],
-    'X93'                                       => [ 'Doogee', 'X93' ],
     'X93Pro'                                    => [ 'Doogee', 'X93Pro' ],
-    'X95'                                       => [ 'Doogee', 'X95' ],
     'X95i'                                      => [ 'Doogee', 'X95i' ],
     'X95Pro'                                    => [ 'Doogee', 'X95Pro' ],
-    'X96'                                       => [ 'Doogee', 'X96' ],
     'X96Pro'                                    => [ 'Doogee', 'X96Pro' ],
-    'X97'                                       => [ 'Doogee', 'X97' ],
     'X97Pro'                                    => [ 'Doogee', 'X97Pro' ],
-    'X98'                                       => [ 'Doogee', 'X98' ],
     'X98Pro'                                    => [ 'Doogee', 'X98Pro' ],
-    'Y6'                                        => [ 'Doogee', 'Y6' ],
-    'Y6C'                                       => [ 'Doogee', 'Y6 C' ],
-    'Y7'                                        => [ 'Doogee', 'Y7' ],
     'Y7Plus'                                    => [ 'Doogee', 'Y7Plus' ],
-    'Y8'                                        => [ 'Doogee', 'Y8' ],
     'Y8 Plus'                                   => [ 'Doogee', 'Y8plus' ],
-    'Y8C'                                       => [ 'Doogee', 'Y8C' ],
     'Y9Plus'                                    => [ 'Doogee', 'Y9Plus' ],
 
     'Doppio DP355'                              => [ 'Doppio', 'Allure M2' ],
@@ -24111,8 +23779,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Doro Aurora A20'                           => [ 'Doro', 'Aurora A20' ],
     'Doro Aurora A30'                           => [ 'Doro', 'Aurora A30' ],
     'Doro Tablet'                               => [ 'Doro', 'Tablet', DeviceType::TABLET ],
-
-    'DH10Kids'                                  => [ 'DOUNDY', 'DH10XS' ],
 
     'W051'                                      => [ 'DPIN', 'ONE' ],
 
@@ -24129,11 +23795,8 @@ DeviceModels::$ANDROID_MODELS = [
     'DREAME SMART 4KTV EU'                      => [ 'Dreame', 'SMART 4KTV', DeviceType::TELEVISION ],
     'W5110'                                     => [ 'Dreame', 'Smartphone E1' ],
 
-    'DreamPos'                                  => [ 'DreamPos', 'LeoPos7' ],
-
     'XL100'                                     => [ 'Drkumo', 'KumoPal' ],
 
-    'DS6'                                       => [ 'DSIC', 'Mobilebase DS6' ],
     'DS50'                                      => [ 'DSIC', 'Mobilebase DS50' ],
     'DS60S'                                     => [ 'DSIC', 'Mobilebase DS60S' ],
     'DS65'                                      => [ 'DSIC', 'Mobilebase DS65' ],
@@ -24178,8 +23841,6 @@ DeviceModels::$ANDROID_MODELS = [
     'E-tel M1'                                  => [ 'E-tel', 'M1' ],
     'E-tel Q5'                                  => [ 'E-tel', 'Q5' ],
     'E-tel Q7'                                  => [ 'E-tel', 'Q7' ],
-    'Q25'                                       => [ 'E-tel', 'Q25' ],
-    'Q30'                                       => [ 'E-tel', 'Q30' ],
     'Zen One'                                   => [ 'E-tel', 'Zen One' ],
 
     'E-764-EEA'                                 => [ 'Eaglesoar', 'E-764' ],
@@ -24189,8 +23850,6 @@ DeviceModels::$ANDROID_MODELS = [
     'EE 35 EEA'                                 => [ 'Eaglesoar', 'EE 35' ],
     'EE1010 EEA'                                => [ 'Eaglesoar', 'EE1010' ],
     'Z 766 EEA'                                 => [ 'Eaglesoar', 'Z 766' ],
-
-    'VC5'                                       => [ 'EARTHTREK', 'ET tablet', DeviceType::TABLET ],
 
     'P12 Power'                                 => [ 'Easerush', 'P9T-E' ],
 
@@ -24204,10 +23863,10 @@ DeviceModels::$ANDROID_MODELS = [
     'Smart-Ex 02 RUS'                           => [ 'ecom', 'Smart-Ex02' ],
     'Smart-Ex02 RUS'                            => [ 'ecom', 'Smart-Ex02' ],
 
-    'A30L2'                                     => [ 'ECOPAD', 'A30L1' ],
-    'A30Pro A US'                               => [ 'ECOPAD', 'A30Pro A' ],
-    'C5L2'                                      => [ 'ECOPAD', 'C5L1' ],
-    'E30-A'                                     => [ 'ECOPAD', 'A30L1' ],
+    'A30L2'                                     => [ 'ECOPAD', 'A30L1', DeviceType::TABLET ],
+    'A30Pro A US'                               => [ 'ECOPAD', 'A30Pro A', DeviceType::TABLET ],
+    'C5L2'                                      => [ 'ECOPAD', 'C5L1', DeviceType::TABLET ],
+    'E30-A'                                     => [ 'ECOPAD', 'A30L1', DeviceType::TABLET ],
 
     'RealPad MA7BX2'                            => [ 'ECS', 'RealPad MA7BX2', DeviceType::TABLET ],
     'TC69CA2'                                   => [ 'ECS', 'TC69CA2' ],
@@ -24251,16 +23910,10 @@ DeviceModels::$ANDROID_MODELS = [
     'A4 Pro'                                    => [ 'Elephone', 'A4 Pro' ],
     'A6 Max'                                    => [ 'Elephone', 'A6 Max' ],
     'A6 mini'                                   => [ 'Elephone', 'A6 mini' ],
-    'A7H'                                       => [ 'Elephone', 'A7H' ],
     'E10 Pro'                                   => [ 'Elephone', 'E10 Pro' ],
     'P8 3D'                                     => [ 'Elephone', 'P8 3D' ],
-    'PX'                                        => [ 'Elephone', 'PX' ],
     'PX Pro'                                    => [ 'Elephone', 'PX Pro' ],
-    'Soldier'                                   => [ 'Elephone', 'Soldier' ],
-    'U3H'                                       => [ 'Elephone', 'U3H' ],
-    'U5'                                        => [ 'Elephone', 'U5' ],
     'U Pro'                                     => [ 'Elephone', 'U Pro' ],
-    'W3'                                        => [ 'Elephone', 'W3' ],
 
     'EL-E110'                                   => [ 'ELEVIA', 'E1' ],
 
@@ -24284,9 +23937,8 @@ DeviceModels::$ANDROID_MODELS = [
     'SproutChannelCubby'                        => [ 'Ematic', 'Cubby' ],
 
     'E7LT'                                      => [ 'Emporia', 'emporiaSMART.7lite' ],
-    'SE'                                        => [ 'Emporia', 'SEi' ],
 
-    'Gem Box F500'                              => [ 'Emtec', 'Gaming Android Gem Box' ],
+    'Gem Box F500'                              => [ 'Emtec', 'Gaming Android Gem Box', DeviceType::TELEVISION ],
 
     'EnergyE500S EU'                            => [ 'Energizer', 'EnergyE500S' ],
     'EnergyE500S US'                            => [ 'Energizer', 'EnergyE500S' ],
@@ -24305,8 +23957,6 @@ DeviceModels::$ANDROID_MODELS = [
     'T1081'                                     => [ 'eNOVA', 'TAE10N12' ],
     'TAE10C13'                                  => [ 'eNOVA', 'TAEI0C13' ],
 
-    'Cinema'                                    => [ 'Enspert', 'DARKSIDE' ],
-    'CINKPLUS'                                  => [ 'Enspert', 'WIKO CINK+' ],
     'freebit PandA'                             => [ 'Enspert', 'CINK KING' ],
     'IMD501'                                    => [ 'Enspert', 'CINK KING' ],
     'X40E'                                      => [ 'Enspert', 'Lazer X40E' ],
@@ -24332,13 +23982,10 @@ DeviceModels::$ANDROID_MODELS = [
     'EI-XXXXP'                                  => [ 'EPSON-PowerBoard_Pro', 'Epson India Private Limited' ],
 
     'ERGO B500 First'                           => [ 'Ergo', 'B500' ],
-    'ERGOGS'                                    => [ 'Ergo', 'GHS55' ],
 
     'ELT0702'                                   => [ 'ESI Enterprises', 'EPIK Learning Tab Jr.', DeviceType::TABLET ],
     'ELT0703'                                   => [ 'ESI Enterprises', 'EPIK ELT0703' ],
     'ELT0801'                                   => [ 'ESI Enterprises', 'EPIK Learning Tab 8\'\'', DeviceType::TABLET ],
-
-    'HCB'                                       => [ 'ESOL', 'Board' ],
 
     'Essentielb-Pixis'                          => [ 'EssentielB', 'Pyxis' ],
 
@@ -24362,8 +24009,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'EST 001 BLK'                               => [ 'Estelle', 'EST-001-BLA' ],
 
-    'E28'                                       => [ 'ETEL_premium', 'ETEL-E28' ],
-
     'ETEL P27'                                  => [ 'ETELPREMIUM', 'E27' ],
     'ETEL P68'                                  => [ 'ETELPREMIUM', 'P68' ],
     'N2500'                                     => [ 'ETELPREMIUM', 'NOTE 25 ULTRA' ],
@@ -24379,56 +24024,36 @@ DeviceModels::$ANDROID_MODELS = [
     'A75 MAX'                                   => [ 'EVERCOSS', 'A75 MAX' ],
     'A75B'                                      => [ 'EVERCOSS', 'A75B' ],
     'AT8B'                                      => [ 'EVERCOSS', 'AT8B' ],
-    'M6A'                                       => [ 'EVERCOSS', 'M6A' ],
     'M40A'                                      => [ 'EVERCOSS', 'M40A' ],
     'M50 MAX'                                   => [ 'EVERCOSS', 'M50 MAX' ],
     'M50 STAR'                                  => [ 'EVERCOSS', 'M50 STAR' ],
     'M50A'                                      => [ 'EVERCOSS', 'M50A' ],
     'M50A MAX'                                  => [ 'EVERCOSS', 'M50A MAX' ],
-    'M53'                                       => [ 'EVERCOSS', 'M53' ],
-    'M55'                                       => [ 'EVERCOSS', 'M55' ],
     'M55A'                                      => [ 'EVERCOSS', 'M55A' ],
     'M55B'                                      => [ 'EVERCOSS', 'M55B' ],
     'M55C'                                      => [ 'EVERCOSS', 'M55C' ],
-    'M60'                                       => [ 'EVERCOSS', 'M60' ],
-    'M80'                                       => [ 'EVERCOSS', 'M80' ],
-    'R5C'                                       => [ 'EVERCOSS', 'R5C' ],
-    'R6'                                        => [ 'EVERCOSS', 'R6' ],
     'R40K'                                      => [ 'EVERCOSS', 'R40K' ],
-    'R45'                                       => [ 'EVERCOSS', 'R45' ],
-    'R70'                                       => [ 'EVERCOSS', 'R70' ],
     'R70A'                                      => [ 'EVERCOSS', 'R70A' ],
     'S45B'                                      => [ 'EVERCOSS', 'S45B' ],
     'S55A'                                      => [ 'EVERCOSS', 'S55A' ],
     'S55B'                                      => [ 'EVERCOSS', 'S55B' ],
-    'U6'                                        => [ 'EVERCOSS', 'U6' ],
     'U6 PRIME'                                  => [ 'EVERCOSS', 'U6 PRIME' ],
-    'U6A'                                       => [ 'EVERCOSS', 'U6A' ],
-    'U6B'                                       => [ 'EVERCOSS', 'U6B' ],
-    'U6C'                                       => [ 'EVERCOSS', 'U6C' ],
-    'U50'                                       => [ 'EVERCOSS', 'U50' ],
     'U50A'                                      => [ 'EVERCOSS', 'U50A' ],
     'U50A MAX'                                  => [ 'EVERCOSS', 'U50A MAX' ],
     'U50A PLUS'                                 => [ 'EVERCOSS', 'U50A PLUS' ],
     'U50B'                                      => [ 'EVERCOSS', 'U50B' ],
     'U50C'                                      => [ 'EVERCOSS', 'U50C' ],
-    'U55'                                       => [ 'EVERCOSS', 'U55' ],
-    'U60'                                       => [ 'EVERCOSS', 'U60' ],
     'U60A'                                      => [ 'EVERCOSS', 'U60A' ],
-    'U70'                                       => [ 'EVERCOSS', 'U70' ],
     'U70A'                                      => [ 'EVERCOSS', 'U70A' ],
     'U70B'                                      => [ 'EVERCOSS', 'U70B' ],
     'U70C'                                      => [ 'EVERCOSS', 'U70C' ],
-    'X7A'                                       => [ 'EVERCOSS', 'X7A' ],
 
     'AURA PRO'                                  => [ 'Evertek', 'AURA PRO' ],
     'E7224HG'                                   => [ 'Evertek', 'E7224HG' ],
     'E8224HG'                                   => [ 'Evertek', 'E8224HG' ],
     'EVERTEK V4'                                => [ 'Evertek', 'V4' ],
-    'HALO'                                      => [ 'Evertek', 'HALO' ],
     'M10 Nano'                                  => [ 'Evertek', 'M10 Nano' ],
     'M10+Max'                                   => [ 'Evertek', 'M10 Max' ],
-    'M20'                                       => [ 'Evertek', 'M20' ],
     'M20 Mini'                                  => [ 'Evertek', 'M20 Mini' ],
     'M20 NANO'                                  => [ 'Evertek', 'M20 NANO' ],
     'M20 Pro'                                   => [ 'Evertek', 'M20 Pro' ],
@@ -24436,21 +24061,15 @@ DeviceModels::$ANDROID_MODELS = [
     'M20 Ultra'                                 => [ 'Evertek', 'M20 Ultra' ],
     'M20+Pro'                                   => [ 'Evertek', 'M20+Pro' ],
     'M20S Mini'                                 => [ 'Evertek', 'M20S Mini' ],
-    'P17'                                       => [ 'Evertek', 'P17' ],
     'P17 Pro'                                   => [ 'Evertek', 'P17 Pro' ],
     'P18 Pro'                                   => [ 'Evertek', 'P18 Pro' ],
     'V4 Nano'                                   => [ 'Evertek', 'V4 Nano' ],
-    'V4+'                                       => [ 'Evertek', 'V4+' ],
     'V5 Nano'                                   => [ 'Evertek', 'V5 Nano' ],
-    'V6'                                        => [ 'Evertek', 'V6' ],
-    'V9+'                                       => [ 'Evertek', 'V9+' ],
 
     'EVIANT EVT10Q'                             => [ 'Eviant', 'EVC10Q' ],
 
     'FUSE4K-Armstrong'                          => [ 'EVO FUSE 4K', 'EVOFUSE4K-AS' ],
     'FUSE4K-Bluestream'                         => [ 'EVO FUSE 4K', 'EVOFUSE4K-BS' ],
-
-    'Pilot'                                     => [ 'Evoca', 'EvocaTV', DeviceType::TELEVISION ],
 
     'FRC1-BlueRidge'                            => [ 'EVOFORCE1', 'FRC1-MDCOM' ],
     'FRC1-ESTL'                                 => [ 'EVOFORCE1', 'FRC1-Eastlink' ],
@@ -24468,34 +24087,16 @@ DeviceModels::$ANDROID_MODELS = [
     'TabletEXO Wave i101T2'                     => [ 'EXO S.A.', 'i101T2', DeviceType::TABLET ],
 
     '4Game'                                     => [ 'Explay', '4Game' ],
-    'Air'                                       => [ 'Explay', 'Air' ],
-    'Bit'                                       => [ 'Explay', 'Bit' ],
-    'Brilliant'                                 => [ 'Explay', 'Brilliant' ],
-    'Cosmic'                                    => [ 'Explay', 'Cosmic' ],
-    'Craft'                                     => [ 'Explay', 'Craft' ],
-    'Easy'                                      => [ 'Explay', 'Easy' ],
-    'Favorite'                                  => [ 'Explay', 'Favorite' ],
-    'Fog'                                       => [ 'Explay', 'Fog' ],
-    'Fresh'                                     => [ 'Explay', 'Fresh' ],
     'Fresh NF'                                  => [ 'Explay', 'Fresh' ],
-    'Hit'                                       => [ 'Explay', 'Hit' ],
     'Imperium7'                                 => [ 'Explay', 'Imperium 7' ],
     'Imperium8'                                 => [ 'Explay', 'Imperium 8' ],
-    'Indigo'                                    => [ 'Explay', 'Indigo' ],
     'Joy TV'                                    => [ 'Explay', 'Joy TV', DeviceType::TELEVISION ],
-    'Leader'                                    => [ 'Explay', 'Leader' ],
     'M1 Plus'                                   => [ 'Explay', 'M1 Plus' ],
     'Onliner4'                                  => [ 'Explay', 'Onliner 4' ],
-    'Onyx'                                      => [ 'Explay', 'Onyx' ],
-    'Party'                                     => [ 'Explay', 'Party' ],
-    'Phantom'                                   => [ 'Explay', 'Phantom' ],
-    'Pulsar'                                    => [ 'Explay', 'Pulsar' ],
     'RioPlay'                                   => [ 'Explay', 'Rio Play' ],
     'Surfer7773G'                               => [ 'Explay', 'Surfer777 3G' ],
     'TabMini'                                   => [ 'Explay', 'Tab Mini', DeviceType::TABLET ],
-    'Tornado'                                   => [ 'Explay', 'Tornado' ],
     'Tornado3G'                                 => [ 'Explay', 'Tornado 3G' ],
-    'Winner'                                    => [ 'Explay', 'Winner' ],
     'Winner7'                                   => [ 'Explay', 'Winner 7' ],
     'Winner8'                                   => [ 'Explay', 'Winner 8' ],
 
@@ -24525,7 +24126,6 @@ DeviceModels::$ANDROID_MODELS = [
     'FV-FG6'                                    => [ 'FaceVsion', 'OC1020A' ],
 
     'Fairphone 6'                               => [ 'Fairphone', 'The Fairphone (Gen. 6)' ],
-    'FP5'                                       => [ 'Fairphone', '5 5G' ],
 
     'AT16RT4F'                                  => [ 'FALCON', 'AT16RT4F FALCON' ],
 
@@ -24560,10 +24160,6 @@ DeviceModels::$ANDROID_MODELS = [
     'F-52G'                                     => [ 'FCNT', 'arrows We3' ],
     'FCG01'                                     => [ 'FCNT', 'arrows We FCG01' ],
     'FCG02'                                     => [ 'FCNT', 'arrows We2 FCG02' ],
-    'M06'                                       => [ 'FCNT', 'arrows We2 Plus M06' ],
-    'M07'                                       => [ 'FCNT', 'arrows We2 M07' ],
-    'M08'                                       => [ 'FCNT', 'arrows Alpha M08' ],
-    'M09'                                       => [ 'FCNT', 'arrows We3' ],
 
     'D108 EEA'                                  => [ 'FEONAL', 'D108' ],
     'D109 EEA'                                  => [ 'FEONAL', 'D109' ],
@@ -24589,8 +24185,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'L5510'                                     => [ 'Figo', 'Fierce L5510' ],
 
-    'FILY'                                      => [ 'FILY', 'F8' ],
-
     'PPX13X'                                    => [ 'FIRICH_ENTERPRISE_CO', 'PPX13X Series' ],
 
     'FIT G8613TCVR'                             => [ 'firstIT', 'Interactive whiteboard' ],
@@ -24608,9 +24202,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'T100020 EEA'                               => [ 'Fluo', 'T100020' ],
 
-    '5S'                                        => [ 'Fly', '5 S' ],
     'Cirrus 6'                                  => [ 'Fly', 'Cirrus 6' ],
-    'Compact'                                   => [ 'Fly', 'Life Compact' ],
     'Evo Energy4'                               => [ 'Fly', 'Evo Energy4' ],
     'F22 star'                                  => [ 'Fly', 'F22 Star' ],
     'Fly IQ4602'                                => [ 'Fly', 'IQ4602' ],
@@ -24664,67 +24256,51 @@ DeviceModels::$ANDROID_MODELS = [
     'Phoenix 2'                                 => [ 'Fly', 'Phoenix 2' ],
     'Photo Pro'                                 => [ 'Fly', 'Photo Pro' ],
     'Power Plus 3'                              => [ 'Fly', 'Power Plus 3' ],
-    'Slimline'                                  => [ 'Fly', 'Slimline' ],
-    'Vista'                                     => [ 'Fly', 'Life Vista' ],
 
     'M602-EEA'                                  => [ 'FLYCOAY', 'M602' ],
 
     'Infotainment-system'                       => [ 'FMC', 'Digital Experience' ],
-    'SYNC'                                      => [ 'FMC', 'Digital Experience' ],
 
     'FOLG GT 12'                                => [ 'FOLG', 'GT 1202' ],
     'FOLG GT 12 PRO'                            => [ 'FOLG', 'GT 1201' ],
     'Folg Sky 1'                                => [ 'FOLG', 'FT01' ],
-    'FOLG TAB 10'                               => [ 'FOLG', 'S20' ],
-    'KidS Prime 1'                              => [ 'FOLG', 'KS20' ],
+    'FOLG TAB 10'                               => [ 'FOLG', 'S20', DeviceType::TABLET ],
 
     '27PM01'                                    => [ 'FollowMe', 'PM01' ],
 
     'CQS1084LKA01'                              => [ 'FORCO', 'K1028G' ],
 
     'Formovie Google TV'                        => [ 'Formovie', 'Cinema Edge Laser Projector', DeviceType::TELEVISION ],
-    'Formovie Laser 4K projector'               => [ 'Formovie', 'Theater Laser Projector' ],
     'L206FGN-X2'                                => [ 'Formovie', 'Theater Premium Laser TV', DeviceType::TELEVISION ],
 
     'C17 X'                                     => [ 'FOSSiBOT', 'C17 X EEA GO' ],
     'F125'                                      => [ 'FOSSiBOT', 'F105' ],
 
-    'Alberto'                                   => [ 'Fossil', 'Wear' ],
-    'AX Connected'                              => [ 'Fossil', 'Wear' ],
-    'Bradshaw'                                  => [ 'Fossil', 'Q Wander / Q Marshal / Q Founder 2.0 / Bradshaw / Dylan' ],
-    'EA Connected'                              => [ 'Fossil', 'Wear' ],
-    'Fadelite'                                  => [ 'Fossil', 'Sport' ],
-    'Fossil 5e'                                 => [ 'Fossil', 'Gen 5e' ],
-    'Fossil G5L'                                => [ 'Fossil', 'Gen 5 LTE' ],
-    'Fossil Gen 6 Venture Edition'              => [ 'Fossil', 'Gen 6' ],
-    'Fossil SS'                                 => [ 'Fossil', 'Gen 5e' ],
-    'Gen 6 Wellness'                            => [ 'Fossil', 'Gen 6' ],
-    'Gen 6 Wellness Edition'                    => [ 'Fossil', 'Gen 6' ],
-    'Grayson'                                   => [ 'Fossil', 'Wear' ],
-    'Hugo'                                      => [ 'Fossil', 'Sport' ],
+    'AX Connected'                              => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'EA Connected'                              => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'Fossil 5e'                                 => [ 'Fossil', 'Gen 5e', DeviceType::WATCH ],
+    'Fossil G5L'                                => [ 'Fossil', 'Gen 5 LTE', DeviceType::WATCH ],
+    'Fossil Gen 6 Venture Edition'              => [ 'Fossil', 'Gen 6', DeviceType::WATCH ],
+    'Fossil SS'                                 => [ 'Fossil', 'Gen 5e', DeviceType::WATCH ],
+    'Gen 6 Wellness'                            => [ 'Fossil', 'Gen 6', DeviceType::WATCH ],
+    'Gen 6 Wellness Edition'                    => [ 'Fossil', 'Gen 6', DeviceType::WATCH ],
     'Julianna HR'                               => [ 'Fossil', 'Wear OS by Google Smartwatch', DeviceType::WATCH ],
     'Lexington 2'                               => [ 'Fossil', 'Wear OS by Google Smartwatch', DeviceType::WATCH ],
-    'MK Go'                                     => [ 'Fossil', 'Sport' ],
-    'MKGO'                                      => [ 'Fossil', 'Sport' ],
-    'PumaSmartwatch'                            => [ 'Fossil', 'Sport' ],
-    'Q Explorist HR'                            => [ 'Fossil', 'Wear' ],
-    'Q Marshal'                                 => [ 'Fossil', 'Q Wander / Q Marshal / Q Founder 2.0 / Bradshaw / Dylan' ],
-    'Q Sport 41'                                => [ 'Fossil', 'Sport' ],
-    'Q Sport 43'                                => [ 'Fossil', 'Sport' ],
-    'Q Venture HR'                              => [ 'Fossil', 'Wear' ],
-    'Q Wander'                                  => [ 'Fossil', 'Q Wander / Q Marshal / Q Founder 2.0 / Bradshaw / Dylan' ],
-    'Riley Touch'                               => [ 'Fossil', 'Wear' ],
-    'Riley Touchscreen'                         => [ 'Fossil', 'Wear' ],
-    'Runway'                                    => [ 'Fossil', 'Wear' ],
-    'scallop'                                   => [ 'Fossil', 'Wear' ],
-    'Sofie'                                     => [ 'Fossil', 'Wear' ],
-    'Vapor'                                     => [ 'Fossil', 'Wear' ],
-    'Vapor 2'                                   => [ 'Fossil', 'Wear' ],
-    'Vapor X'                                   => [ 'Fossil', 'Sport' ],
+    'MK Go'                                     => [ 'Fossil', 'Sport', DeviceType::WATCH ],
+    'PumaSmartwatch'                            => [ 'Fossil', 'Sport', DeviceType::WATCH ],
+    'Q Explorist HR'                            => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'Q Marshal'                                 => [ 'Fossil', 'Q Wander / Q Marshal / Q Founder 2.0 / Bradshaw / Dylan', DeviceType::WATCH ],
+    'Q Sport 41'                                => [ 'Fossil', 'Sport', DeviceType::WATCH ],
+    'Q Sport 43'                                => [ 'Fossil', 'Sport', DeviceType::WATCH ],
+    'Q Venture HR'                              => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'Q Wander'                                  => [ 'Fossil', 'Q Wander / Q Marshal / Q Founder 2.0 / Bradshaw / Dylan', DeviceType::WATCH ],
+    'Riley Touch'                               => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'Riley Touchscreen'                         => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'Vapor 2'                                   => [ 'Fossil', 'Wear', DeviceType::WATCH ],
+    'Vapor X'                                   => [ 'Fossil', 'Sport', DeviceType::WATCH ],
 
     'Kidstablet 231'                            => [ 'Fox_and_Sheep', 'Kidstablet1', DeviceType::TABLET ],
 
-    'COUPLE'                                    => [ 'Foxconn', 'MUSN COUPLE' ],
     'Spice MI700'                               => [ 'Foxconn', 'CSL Spice MI700' ],
     'VP700'                                     => [ 'Foxconn', 'vizio VP700' ],
     'VP800'                                     => [ 'Foxconn', 'vizio VP800' ],
@@ -24738,8 +24314,8 @@ DeviceModels::$ANDROID_MODELS = [
     'CP08-J2'                                   => [ 'FPD', 'CP08-C2' ],
     'CP12-J1'                                   => [ 'FPD', 'CP12-C1' ],
 
-    'FPT Play Box +'                            => [ 'FPT Telecom', 'SEI500FPT' ],
-    'FPT Play Box S'                            => [ 'FPT Telecom', 'SEI610FPT' ],
+    'FPT Play Box +'                            => [ 'FPT Telecom', 'SEI500FPT', DeviceType::TELEVISION ],
+    'FPT Play Box S'                            => [ 'FPT Telecom', 'SEI610FPT', DeviceType::TELEVISION ],
 
     'FPT X50'                                   => [ 'FPT Trading', 'X50' ],
 
@@ -24747,8 +24323,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'TONE m15'                                  => [ 'Freebit', 'A55J' ],
 
-    'Freebox Player Mini'                       => [ 'Freebox', 'Mini 4K' ],
-    'Freebox Player Mini v2'                    => [ 'Freebox', 'Mini 4K' ],
+    'Freebox Player Mini'                       => [ 'Freebox', 'Mini 4K', DeviceType::TELEVISION ],
+    'Freebox Player Mini v2'                    => [ 'Freebox', 'Mini 4K', DeviceType::TELEVISION ],
 
     'FT162D'                                    => [ 'Freetel', 'Priori4' ],
     'FTE161G'                                   => [ 'Freetel', 'ICE2plus' ],
@@ -24797,9 +24373,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'focX2 Row'                                 => [ 'Funkwerk', 'focX2' ],
 
-    'LP'                                        => [ 'FUNPAD', 'KISOK LP' ],
-    'LP4'                                       => [ 'FUNPAD', 'KISOK' ],
-
     'F104Bv2 EEA'                               => [ 'Fusion5', 'F104Bv2' ],
     'F104Ev2 EEA'                               => [ 'Fusion5', 'F104Ev2' ],
     'F104Ev2 PRO EEA'                           => [ 'Fusion5', 'F104Ev2 PRO' ],
@@ -24822,13 +24395,11 @@ DeviceModels::$ANDROID_MODELS = [
     'FMT-NM7108-01'                             => [ 'Future Mobile Technology', 'DRONE' ],
     'FMT-NM7116-01'                             => [ 'Future Mobile Technology', 'netsurferDUAL 7' ],
     'FMT-NT8A42-01'                             => [ 'Future Mobile Technology', 'Dual 8' ],
-    'FunPad-8Max'                               => [ 'Future Mobile Technology', 'CP80K' ],
+    'FunPad-8Max'                               => [ 'Future Mobile Technology', 'CP80K', DeviceType::TABLET ],
 
     'connect 2 US'                              => [ 'g-mee', 'connect 2' ],
 
     'PAD10 PRO'                                 => [ 'G-Tab', 'PAD10 PRO NEO', DeviceType::TABLET ],
-    'T8S'                                       => [ 'G-Tab', 'T8S 1' ],
-    'T9'                                        => [ 'G-Tab', 'T9 1' ],
 
     'G-TiDE H1 4G'                              => [ 'G-TiDE', 'PL1080' ],
     'G-TiDE H1 EEA'                             => [ 'G-TiDE', 'H1' ],
@@ -24884,14 +24455,11 @@ DeviceModels::$ANDROID_MODELS = [
     'G904'                                      => [ 'General Mobile', 'G904' ],
     'G905'                                      => [ 'General Mobile', 'GM 26 5G' ],
     'G907'                                      => [ 'General Mobile', 'GM 26 SE 5G' ],
-    'GM6'                                       => [ 'General Mobile', 'GM 6 s' ],
     'GM 8'                                      => [ 'General Mobile', 'GM 8' ],
     'GM 9 Plus'                                 => [ 'General Mobile', 'GM 9 Plus' ],
     'GM 9 Pro'                                  => [ 'General Mobile', 'GM 9 Pro' ],
     'GM 9 Pro d'                                => [ 'General Mobile', 'GM 9 Pro' ],
 
-    'aegean'                                    => [ 'General Motors', 'VCU' ],
-    'burmese'                                   => [ 'General Motors', 'VCU' ],
     'gminfo37'                                  => [ 'General Motors', 'Infotainment 3.7' ],
     'gminfo38'                                  => [ 'General Motors', 'Infotainment 3.8' ],
     'GM Infotainment System'                    => [ 'General Motors', 'VCU' ],
@@ -24902,7 +24470,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'GT-7550'                                   => [ 'Genesis', 'GT-7550' ],
 
-    'ATV598MAX'                                 => [ 'Geniatech', 'Enjoytv hybrid' ],
     'Enjoy TV Quad-Core Box'                    => [ 'Geniatech', 'Enjoy TV Quad-Core Box', DeviceType::TELEVISION ],
 
     'GEO10X'                                    => [ 'Geo (GeoTechVision)', 'GEO10' ],
@@ -24927,10 +24494,7 @@ DeviceModels::$ANDROID_MODELS = [
     'PRESIDENT GOLD 10'                         => [ 'GFive', 'PRESIDENT GOLD 10' ],
     'President smart 5'                         => [ 'GFive', 'President smart 5' ],
     'PRO 16'                                    => [ 'GFive', 'PRO 16' ],
-    'Speedo'                                    => [ 'GFive', 'Speedo' ],
     'Speedo 1'                                  => [ 'GFive', 'Speedo 1' ],
-    'Stark'                                     => [ 'GFive', 'Stark' ],
-    'Thunder'                                   => [ 'GFive', 'Thunder' ],
     'Vision 1'                                  => [ 'GFive', 'Vision 1' ],
     'Xhero 7'                                   => [ 'GFive', 'Xhero 7' ],
 
@@ -24978,8 +24542,6 @@ DeviceModels::$ANDROID_MODELS = [
     'GTA7PLUS'                                  => [ 'Ghia', 'GTA7PLUS' ],
     'GTA7WF'                                    => [ 'Ghia', 'GTA7WF' ],
     'GTAB718'                                   => [ 'Ghia', 'GTAB718', DeviceType::TABLET ],
-    'GTABKIDS'                                  => [ 'Ghia', 'GTABKIDS', DeviceType::TABLET ],
-    'GTABPND'                                   => [ 'Ghia', 'GTABPND', DeviceType::TABLET ],
     'GTKIDS7-100'                               => [ 'Ghia', 'GTKIDS7-100', DeviceType::TABLET ],
     'GTKIDS7A'                                  => [ 'Ghia', 'GTKIDS7A', DeviceType::TABLET ],
     'GTKIDS7B'                                  => [ 'Ghia', 'GTKIDS7B', DeviceType::TABLET ],
@@ -24990,11 +24552,9 @@ DeviceModels::$ANDROID_MODELS = [
     'GTPND7'                                    => [ 'Ghia', 'GTPND7' ],
     'GTTODD7'                                   => [ 'Ghia', 'GTTODD7' ],
     'GTVR10S'                                   => [ 'Ghia', 'GTVR10S' ],
-    'GVLTE'                                     => [ 'Ghia', 'GVLTE13' ],
     'GVLTE2'                                    => [ 'Ghia', 'GVLTE2' ],
     'GVP133'                                    => [ 'Ghia', 'GVP133' ],
     'GVPN2'                                     => [ 'Ghia', 'GVPN2' ],
-    'GVPNT'                                     => [ 'Ghia', 'GVPNT' ],
     'TREO TAB8G'                                => [ 'Ghia', 'TREO TAB8G', DeviceType::TABLET ],
     'Vector 3G'                                 => [ 'Ghia', 'Vector 3G' ],
     'VECTOR10.1'                                => [ 'Ghia', 'VECTOR10.1' ],
@@ -25008,10 +24568,8 @@ DeviceModels::$ANDROID_MODELS = [
     'E9771'                                     => [ 'Gigabyte', 'E9771' ],
     'EL-20-3050'                                => [ 'Gigabyte', 'EL-20-3710' ],
     'EL-20-3710'                                => [ 'Gigabyte', 'EL-20-3710' ],
-    'Glacier'                                   => [ 'Gigabyte', 'TM105A' ],
     'GS-1008'                                   => [ 'Gigabyte', 'PROSCAN PLT1066 / MAG MAGPAD / TEAC TEACTAB / DOPO GS-1008', DeviceType::TABLET ],
-    'GSmart7Tab'                                => [ 'Gigabyte', 'TM75A' ],
-    'MAGPAD'                                    => [ 'Gigabyte', 'PROSCAN PLT1066 / MAG MAGPAD / TEAC TEACTAB / DOPO GS-1008', DeviceType::TABLET ],
+    'GSmart7Tab'                                => [ 'Gigabyte', 'TM75A', DeviceType::TABLET ],
     'MY9308P'                                   => [ 'Gigabyte', 'Hipstreet 9DTB7 / Lazer MY9308P' ],
     'P102G'                                     => [ 'Gigabyte', 'P102g' ],
     'Qrypton7'                                  => [ 'Gigabyte', 'TM75A' ],
@@ -25019,10 +24577,8 @@ DeviceModels::$ANDROID_MODELS = [
     'SAF3011'                                   => [ 'Gigabyte', 'SAF3011' ],
     'SB506'                                     => [ 'Gigabyte', 'SB506' ],
     'SB510'                                     => [ 'Gigabyte', 'SB510 / IBT-102' ],
-    'TEACTAB'                                   => [ 'Gigabyte', 'PROSCAN PLT1066 / MAG MAGPAD / TEAC TEACTAB / DOPO GS-1008', DeviceType::TABLET ],
     'TM75A'                                     => [ 'Gigabyte', 'TM75A' ],
     'TM75A-V'                                   => [ 'Gigabyte', 'TM75A-V' ],
-    'Voyager'                                   => [ 'Gigabyte', 'TM75A' ],
 
     'E940-2766-00'                              => [ 'Gigaset', 'GS3' ],
     'E940-2796-05'                              => [ 'Gigaset', 'GS5 PRO' ],
@@ -25055,8 +24611,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'A1 lite'                                   => [ 'Gionee', 'A1 Lite' ],
     'A1 Plus'                                   => [ 'Gionee', 'A1 Plus' ],
-    'E8'                                        => [ 'Gionee', 'E8' ],
-    'F5L'                                       => [ 'Gionee', 'F5L' ],
     'F100A'                                     => [ 'Gionee', 'F100A' ],
     'F100B'                                     => [ 'Gionee', 'F100B' ],
     'F100L'                                     => [ 'Gionee', 'F100L' ],
@@ -25118,32 +24672,21 @@ DeviceModels::$ANDROID_MODELS = [
     'M3mini'                                    => [ 'Gionee', 'M3mini' ],
     'M5 mini'                                   => [ 'Gionee', 'M5 mini' ],
     'M5 Plus'                                   => [ 'Gionee', 'M5 Plus' ],
-    'M5L'                                       => [ 'Gionee', 'M5L' ],
     'M6 lite'                                   => [ 'Gionee', 'M6 Lite' ],
     'M6 mirror'                                 => [ 'Gionee', 'M6 mirror' ],
     'M6SLPlus'                                  => [ 'Gionee', 'M6SLPlus' ],
     'M6SPlus'                                   => [ 'Gionee', 'M6SPlus' ],
     'M7 Power'                                  => [ 'Gionee', 'M7 Power' ],
-    'M61'                                       => [ 'Gionee', 'M61' ],
     'M100'                                      => [ 'Gionee', 'M100' ],
     'M2017'                                     => [ 'Gionee', 'M2017' ],
-    'P2M'                                       => [ 'Gionee', 'P2M' ],
-    'P4S'                                       => [ 'Gionee', 'P4S' ],
     'P5 mini'                                   => [ 'Gionee', 'P5 mini' ],
-    'P5L'                                       => [ 'Gionee', 'P5L' ],
-    'P5W'                                       => [ 'Gionee', 'P5W' ],
     'P7 Max'                                    => [ 'Gionee', 'P7 Max' ],
-    'P8M'                                       => [ 'Gionee', 'P8M' ],
-    'P8W'                                       => [ 'Gionee', 'P8W' ],
     'P15 Pro'                                   => [ 'Gionee', 'P15 Pro' ],
-    'P61'                                       => [ 'Gionee', 'P61' ],
     'S5.1'                                      => [ 'Gionee', 'S5.1' ],
     'S5.5'                                      => [ 'Gionee', 'S5.5' ],
     'S6 Pro'                                    => [ 'Gionee', 'S6 Pro' ],
     'S12 Lite'                                  => [ 'Gionee', 'S12 Lite' ],
     'S plus'                                    => [ 'Gionee', 'S plus' ],
-    'V4S'                                       => [ 'Gionee', 'V4S' ],
-    'V6L'                                       => [ 'Gionee', 'ForwardZero' ],
     'W900S'                                     => [ 'Gionee', 'W900S' ],
     'W909'                                      => [ 'Gionee', 'W909' ],
 
@@ -25158,7 +24701,7 @@ DeviceModels::$ANDROID_MODELS = [
     'GO506'                                     => [ 'Go Mobile', 'GO SMART' ],
     'GO Onyx LTE'                               => [ 'Go Mobile', 'GO Onyx' ],
 
-    'Go3 BOX'                                   => [ 'Go3 Baltics', 'Skyworth' ],
+    'Go3 BOX'                                   => [ 'Go3 Baltics', 'Skyworth', DeviceType::TELEVISION ],
 
     'INSIGNIA 550i'                             => [ 'Goclever', 'INSIGNIA 550i' ],
     'QUANTUM 3 1010 MOBILE'                     => [ 'Goclever', 'QUANTUM 3 1010 MOBILE' ],
@@ -25203,9 +24746,7 @@ DeviceModels::$ANDROID_MODELS = [
     'G11 U EEA'                                 => [ 'GOODTEL', 'G11 U' ],
     'G11 U US'                                  => [ 'GOODTEL', 'G11 U' ],
 
-    'Chromecast'                                => [ 'Google', 'Chromecast Google TV', DeviceType::TELEVISION ],
     'Chromecast HD'                             => [ 'Google', 'Chromecast Google TV (HD)', DeviceType::TELEVISION ],
-    'gambit'                                    => [ 'Google', 'gambit' ],
     'Google Pixel Watch'                        => [ 'Google', 'Pixel Watch', DeviceType::WATCH ],
     'Google Pixel Watch 2'                      => [ 'Google', 'Pixel Watch 2', DeviceType::WATCH ],
     'Google TV Streamer'                        => [ 'Google', 'TV Streamer', DeviceType::TELEVISION ],
@@ -25241,21 +24782,18 @@ DeviceModels::$ANDROID_MODELS = [
     'GO710FR'                                   => [ 'GOtv', 'Y' ],
     'GO TV Box'                                 => [ 'GOTV', 'SEID04GM', DeviceType::TELEVISION ],
 
-    'QT8'                                       => [ 'Gowin', 'QT8-T310' ],
-
     'GMC-668M'                                  => [ 'Gplus', 'Q20' ],
 
     'UAI Series'                                => [ 'GPOA', 'UAI PRO' ],
 
     'E10 A133 EEA'                              => [ 'GREATASIA', 'E10 A133' ],
-    'E700 Kids EEA'                             => [ 'GREATASIA', 'E700 Kids' ],
     'E720 EEA'                                  => [ 'GREATASIA', 'E720' ],
     'Kidpa M7'                                  => [ 'GREATASIA', 'Kidpad M7', DeviceType::TABLET ],
     'TK E720 EEA'                               => [ 'GREATASIA', 'TK E720' ],
 
     'Great Wall T709'                           => [ 'Greatwall', 'T709GW' ],
 
-    'Max Tab22'                                 => [ 'GreenLion', 'G-30 ULTRA' ],
+    'Max Tab22'                                 => [ 'GreenLion', 'G-30 ULTRA', DeviceType::TABLET ],
 
     'A10 Pro'                                   => [ 'Greentel', 'A100 Pro' ],
 
@@ -25279,11 +24817,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Inspire 4'                                 => [ 'GTPL', 'Inspire 4.0' ],
 
-    'GUESS Connect'                             => [ 'Guess', 'Wear' ],
+    'GUESS Connect'                             => [ 'Guess', 'Wear', DeviceType::WATCH ],
 
     'M8781A'                                    => [ 'H3Cmagic', 'M8781A TK' ],
-
-    'HAEHNE'                                    => [ 'Haehne', 'A863K' ],
 
     '2K Haier TV'                               => [ 'Haier', '2K Haier TV', DeviceType::TELEVISION ],
     'A-TT00'                                    => [ 'Haier', 'A-TT00' ],
@@ -25319,17 +24855,10 @@ DeviceModels::$ANDROID_MODELS = [
     'CT1030'                                    => [ 'Haier', 'CT1030' ],
     'CYCLONE ODYSSEY'                           => [ 'Haier', 'CYCLONE ODYSSEY' ],
     'Dongle Matrix'                             => [ 'Haier', 'Dongle Matrix' ],
-    'E9'                                        => [ 'Haier', 'Elegance E9' ],
-    'E13'                                       => [ 'Haier', 'Elegance E13' ],
     'E30ID'                                     => [ 'Haier', 'IFPD' ],
     'EVVO 2K Android TV'                        => [ 'Haier', 'Ecuador', DeviceType::TELEVISION ],
     'EVVO 4K Android TV'                        => [ 'Haier', 'EVVO Android TV', DeviceType::TELEVISION ],
-    'FORZA'                                     => [ 'Haier', 'HW-I509-W' ],
-    'G7s'                                       => [ 'Haier', 'G7s' ],
-    'G21'                                       => [ 'Haier', 'G21' ],
-    'G30'                                       => [ 'Haier', 'G30' ],
     'G31s'                                      => [ 'Haier', 'G31s' ],
-    'G55'                                       => [ 'Haier', 'G55' ],
     'Galaxy TV AEL'                             => [ 'Haier', 'Galaxy TV AEL', DeviceType::TELEVISION ],
     'Galaxy TV FE'                              => [ 'Haier', 'Galaxy TV FE', DeviceType::TELEVISION ],
     'Galaxy TV FR'                              => [ 'Haier', 'Galaxy TV FR', DeviceType::TELEVISION ],
@@ -25394,7 +24923,6 @@ DeviceModels::$ANDROID_MODELS = [
     'HomeSurf742 AT7003'                        => [ 'Haier', 'HomeSurf742 AT7003' ],
     'HS 9DTB37'                                 => [ 'Haier', 'HS-9DTB37' ],
     'HyasongT1'                                 => [ 'Haier', 'Hyasong T1' ],
-    'I4'                                        => [ 'Haier', 'I4' ],
     'I6 Infinity'                               => [ 'Haier', 'I6 Infinity' ],
     'I7A-LE'                                    => [ 'Haier', 'GF88' ],
     'INGO-TAB'                                  => [ 'Haier', 'INGO-TAB', DeviceType::TABLET ],
@@ -25429,7 +24957,6 @@ DeviceModels::$ANDROID_MODELS = [
     'PNDPP47GP'                                 => [ 'Haier', 'PNDPP47GP' ],
     'Q5002'                                     => [ 'Haier', 'StarQ Q5002' ],
     'S5 Silk'                                   => [ 'Haier', 'S5 Silk' ],
-    'Skill'                                     => [ 'Haier', 'Skill' ],
     'SP-5100'                                   => [ 'Haier', 'SP-5100' ],
     'T785B'                                     => [ 'Haier', 'T785B' ],
     'TAB-700'                                   => [ 'Haier', 'TAB-700', DeviceType::TABLET ],
@@ -25440,13 +24967,10 @@ DeviceModels::$ANDROID_MODELS = [
     'Titan T3 Pro'                              => [ 'Haier', 'Titan T3 Pro' ],
     'Titan T5'                                  => [ 'Haier', 'Titan T5' ],
     'TMK27A2'                                   => [ 'Haier', 'TMK27A2' ],
-    'V3'                                        => [ 'Haier', 'V3' ],
     'W627'                                      => [ 'Haier', 'W627' ],
     'W717'                                      => [ 'Haier', 'W717' ],
     'W860'                                      => [ 'Haier', 'W860' ],
     'W861'                                      => [ 'Haier', 'W861' ],
-
-    'KITYPRO'                                   => [ 'Haitech', 'HPAD IA65', DeviceType::TABLET ],
 
     'Blade 6 Pro'                               => [ 'Hammer', 'Blade 6 PRO' ],
     'Construction 3 5G'                         => [ 'Hammer', 'Construction 3 5G' ],
@@ -25463,7 +24987,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Hammer Iron 6 5G'                          => [ 'Hammer', 'Iron 6 5G' ],
     'Iron 7 Thermal'                            => [ 'Hammer', 'Iron 7 Thermal' ],
     'Iron Va'                                   => [ 'Hammer', 'Iron Va' ],
-    'Workpad'                                   => [ 'Hammer', 'Workpad LTE', DeviceType::TABLET ],
 
     'C6 US'                                     => [ 'Handetec', 'C6' ],
 
@@ -25475,7 +24998,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'CREA 86135 Series'                         => [ 'HANKOOK_CREA', 'HANKOOK CREA IFPD' ],
 
-    'Hannspad'                                  => [ 'HANNspree', 'Hannspad', DeviceType::TABLET ],
     'HannspadPro'                               => [ 'HANNspree', 'HannspadPro', DeviceType::TABLET ],
     'HSD0008'                                   => [ 'HANNspree', 'SN10HR4B' ],
     'HSG1279'                                   => [ 'HANNspree', 'HSG1279' ],
@@ -25511,15 +25033,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'HDFocusC8'                                 => [ 'HDFocus', 'Interactive-Board' ],
 
-    'F1'                                        => [ 'HEADWOLF', 'Fpad1', DeviceType::TABLET ],
-    'H1A'                                       => [ 'HEADWOLF', 'HPAD1A', DeviceType::TABLET ],
-    'H2'                                        => [ 'HEADWOLF', 'Hpad2', DeviceType::TABLET ],
-    'H2A'                                       => [ 'HEADWOLF', 'Hpad2', DeviceType::TABLET ],
-    'H5A'                                       => [ 'HEADWOLF', 'Hpad5', DeviceType::TABLET ],
-    'H6'                                        => [ 'HEADWOLF', 'HPAD6', DeviceType::TABLET ],
-    'Lpad1'                                     => [ 'HEADWOLF', 'L1' ],
+    'Lpad1'                                     => [ 'HEADWOLF', 'L1', DeviceType::TABLET ],
     'Titan 1'                                   => [ 'HEADWOLF', 'F8' ],
-    'W1'                                        => [ 'HEADWOLF', 'Wpad1', DeviceType::TABLET ],
 
     'Z9910'                                     => [ 'HEATZ', 'Z9910A' ],
 
@@ -25535,8 +25050,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Easy-Power-Pro'                            => [ 'Highscreen', 'Easy Power Pro' ],
     'Easy XL'                                   => [ 'Highscreen', 'Easy XL' ],
     'Easy XL Pro'                               => [ 'Highscreen', 'Easy XL Pro' ],
-    'Expanse'                                   => [ 'Highscreen', 'Expanse' ],
-    'Fest'                                      => [ 'Highscreen', 'Fest' ],
     'Fest-Pro'                                  => [ 'Highscreen', 'K2050 C1 Fest Pro' ],
     'FestXL'                                    => [ 'Highscreen', 'Fest XL' ],
     'FestXL-Pro'                                => [ 'Highscreen', 'Fest XL PRO' ],
@@ -25546,7 +25059,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Power Ice Evo'                             => [ 'Highscreen', 'Power Ice EVO' ],
     'Power Ice Max'                             => [ 'Highscreen', 'PowerIceMax' ],
     'Power Rage Evo'                            => [ 'Highscreen', 'PowerRageEvo' ],
-    'Tasty'                                     => [ 'Highscreen', 'Tasty' ],
 
     'HIHI-41KH-TAB-1-EEA'                       => [ 'Hihi', '41KH-TAB-1', DeviceType::TABLET ],
     'HIHI-50KH-TAB-1'                           => [ 'Hihi', '50KH-TAB-01', DeviceType::TABLET ],
@@ -25580,14 +25092,12 @@ DeviceModels::$ANDROID_MODELS = [
     'Nanho T775'                                => [ 'Hipstreet', 'Nanho T775' ],
     'Phoenix2'                                  => [ 'Hipstreet', 'Phoenix2' ],
     'TitanX'                                    => [ 'Hipstreet', 'TITAN X' ],
-    'Yupiroid'                                  => [ 'Hipstreet', 'Yupiroid' ],
 
     'Hiroh H1'                                  => [ 'Hiroh', 'HRH H1' ],
 
     'AGM A7'                                    => [ 'Hisense', 'AGM A7' ],
     'AGM X1'                                    => [ 'Hisense', 'AGM X1' ],
     'BM001'                                     => [ 'Hisense', 'F10' ],
-    'C-4'                                       => [ 'Hisense', 'C-4' ],
     'CMB405'                                    => [ 'Hisense', 'CMB405' ],
     'CMB501'                                    => [ 'Hisense', 'CMB501' ],
     'CMB510'                                    => [ 'Hisense', 'CMB510' ],
@@ -25609,9 +25119,6 @@ DeviceModels::$ANDROID_MODELS = [
     'EG929'                                     => [ 'Hisense', 'EG929' ],
     'EG950'                                     => [ 'Hisense', 'EG950' ],
     'EG970'                                     => [ 'Hisense', 'EG970' ],
-    'F20'                                       => [ 'Hisense', 'F20' ],
-    'F22'                                       => [ 'Hisense', 'F22' ],
-    'F30'                                       => [ 'Hisense', 'F30' ],
     'F270BW'                                    => [ 'Hisense', 'F270BW' ],
     'F5070'                                     => [ 'Hisense', 'F5070' ],
     'F5180'                                     => [ 'Hisense', 'F5180' ],
@@ -25619,7 +25126,6 @@ DeviceModels::$ANDROID_MODELS = [
     'F5281CH'                                   => [ 'Hisense', 'F5281CH' ],
     'FollowMe'                                  => [ 'Hisense', '32S6S' ],
     'G2-3GP'                                    => [ 'Hisense', 'G2-3GP' ],
-    'H7'                                        => [ 'Hisense', 'Vidaa' ],
     'Hisense A2'                                => [ 'Hisense', 'A2' ],
     'Hisense A2M'                               => [ 'Hisense', 'A2M' ],
     'Hisense A2T'                               => [ 'Hisense', 'A2T' ],
@@ -25762,8 +25268,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Hisense P1'                                => [ 'Hisense', 'P1' ],
     'Hisense PX3000'                            => [ 'Hisense', 'PX3000' ],
     'Hisense Rocks 6'                           => [ 'Hisense', 'Mexico' ],
-    'Hisense SoundTab MA-317'                   => [ 'Hisense', 'SoundTab MA-317' ],
-    'Hisense SoundTab MA-327'                   => [ 'Hisense', 'SoundTab MA-327' ],
     'Hisense T1 Pro'                            => [ 'Hisense', 'HLTE243E' ],
     'Hisense T2'                                => [ 'Hisense', 'U964' ],
     'Hisense T2 Pro'                            => [ 'Hisense', 'HLTE243E' ],
@@ -25893,9 +25397,6 @@ DeviceModels::$ANDROID_MODELS = [
     'M821H'                                     => [ 'Hisense', 'M821H' ],
     'M3101BCD'                                  => [ 'Hisense', 'M3101BCD' ],
     'PHS-402'                                   => [ 'Hisense', 'U606AE' ],
-    'PX7'                                       => [ 'Hisense', 'PX1900ES' ],
-    'PX8'                                       => [ 'Hisense', 'PX530' ],
-    'PX9'                                       => [ 'Hisense', 'PX9' ],
     'PX10'                                      => [ 'Hisense', 'PX10' ],
     'PX510'                                     => [ 'Hisense', 'PX510' ],
     'PX1900'                                    => [ 'Hisense', 'PX1900' ],
@@ -25904,7 +25405,6 @@ DeviceModels::$ANDROID_MODELS = [
     'PX2800'                                    => [ 'Hisense', 'PX2800' ],
     'PX3000'                                    => [ 'Hisense', 'PX3000' ],
     'PX3100'                                    => [ 'Hisense', 'PX3100' ],
-    'Q5S'                                       => [ 'Hisense', 'Q5S' ],
     'RIVIERA F10'                               => [ 'Hisense', 'F10' ],
     'RIVIERA F23'                               => [ 'Hisense', 'F23' ],
     'RIVIERA U963'                              => [ 'Hisense', 'U963' ],
@@ -25915,7 +25415,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SmartTV 8K FFM'                            => [ 'Hisense', '9980', DeviceType::TELEVISION ],
     'SX40'                                      => [ 'Hisense', 'C30 Lite' ],
     'TYH201H'                                   => [ 'Hisense', '天翼1号' ],
-    'U98'                                       => [ 'Hisense', 'HS-U98' ],
     'U601S Pro'                                 => [ 'Hisense', 'U601S Pro' ],
     'U966'                                      => [ 'Hisense', 'U966' ],
     'U970'                                      => [ 'Hisense', 'U970' ],
@@ -25929,20 +25428,17 @@ DeviceModels::$ANDROID_MODELS = [
     'WA912'                                     => [ 'Hisense', 'WA912' ],
     'WA960'                                     => [ 'Hisense', 'WA960' ],
     'WE3FE'                                     => [ 'Hisense', 'VisionBoard' ],
-    'WM8'                                       => [ 'Hisense', 'WM8' ],
     'X2 SE'                                     => [ 'Hisense', 'AGM X2' ],
 
     'TAB10 EEA'                                 => [ 'HISORL', 'TAB10', DeviceType::TABLET ],
     'TAB10 ROW'                                 => [ 'HISORL', 'TAB10', DeviceType::TABLET ],
     'Y101P'                                     => [ 'HISORL', 'P50' ],
 
-    'SY07-PC01'                                 => [ 'hitabt', 'T30A SY07PC01' ],
-    'T30A'                                      => [ 'hitabt', 'T30A SY07PC01' ],
+    'SY07-PC01'                                 => [ 'hitabt', 'T30A SY07PC01', DeviceType::TABLET ],
+    'T30A'                                      => [ 'hitabt', 'T30A SY07PC01', DeviceType::TABLET ],
 
     '2K JP Google TV'                           => [ 'HKC Elec', 'HKC TV', DeviceType::TELEVISION ],
-    '2851F Google Monitor'                      => [ 'HKC Elec', 'Google Monitor' ],
 
-    'Arrow'                                     => [ 'HMD', 'CREST' ],
     'ArrowPro'                                  => [ 'HMD', 'CREST MAX' ],
     'HMD Pulse Plus'                            => [ 'HMD', 'Pulse+' ],
     'HMD Rise 4G'                               => [ 'HMD', 'NYX3' ],
@@ -25958,9 +25454,8 @@ DeviceModels::$ANDROID_MODELS = [
     'A510 4G'                                   => [ 'HOLO', 'XULTRA2' ],
     'VE1983'                                    => [ 'HOLO', 'USA' ],
 
-    'Box Q'                                     => [ 'Homatics', 'SEI600HM' ],
+    'Box Q'                                     => [ 'Homatics', 'SEI600HM', DeviceType::TELEVISION ],
     'Dongle 4K'                                 => [ 'Homatics', 'SEI700HMG' ],
-    'KP1'                                       => [ 'Homatics', 'Kickpi' ],
     'XR Theater G'                              => [ 'Homatics', 'XG Glasses' ],
 
     'HCA-6010'                                  => [ 'Homeplustv', 'Homeplus ATV HCA-6010', DeviceType::TELEVISION ],
@@ -25970,18 +25465,11 @@ DeviceModels::$ANDROID_MODELS = [
     'Alfa 11BT Lite'                            => [ 'Hometech', 'ALFA10MX' ],
     'HT 7RT'                                    => [ 'Hometech', 'HT 7RT Tablet PC', DeviceType::TABLET ],
 
-    'P33 Pro Max'                               => [ 'HOMII', 'XBOOK 12' ],
-
-    'C13'                                       => [ 'Homtom', 'C13' ],
-    'H1'                                        => [ 'Homtom', 'H1' ],
-    'H3'                                        => [ 'Homtom', 'H3' ],
-    'H5'                                        => [ 'Homtom', 'H5' ],
     'HT16S'                                     => [ 'Homtom', 'HT16S' ],
     'HT70'                                      => [ 'Homtom', 'HT70' ],
     'HT80'                                      => [ 'Homtom', 'HT80' ],
     'P30 Pro'                                   => [ 'Homtom', 'P30 pro' ],
     'S9 Plus'                                   => [ 'Homtom', 'S9 Plus' ],
-    'S17'                                       => [ 'Homtom', 'S17' ],
     'S99i'                                      => [ 'Homtom', 'S99i' ],
 
     '14A-DA'                                    => [ 'Honda', 'A-DA' ],
@@ -26255,7 +25743,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'A17 Pro Max'                               => [ 'Hotwav', 'A16 Pro Max' ],
     'A25 Ultra'                                 => [ 'Hotwav', 'A36' ],
-    'A56'                                       => [ 'Hotwav', 'A36' ],
     'Pearl K3'                                  => [ 'Hotwav', 'Pearl K3 Lite' ],
 
     '704-G'                                     => [ 'How', 'HT704-G' ],
@@ -26266,14 +25753,12 @@ DeviceModels::$ANDROID_MODELS = [
     'HP Engage Go 10 Mobile System'             => [ 'HP', 'Engage Go 10 Mobile System' ],
     'HP Engage One Essential All-in-One System' => [ 'HP', 'Engage One Essential All-in-One System' ],
     'HP Engage One Pro AIO System'              => [ 'HP', 'Engage One Pro AIO System' ],
-    'HP Googlebook 14'                          => [ 'HP', 'Googlebook 14' ],
     'HP GOOGLE TV'                              => [ 'HP', 'GOOGLE TV', DeviceType::TELEVISION ],
     'HP OMEN 32x'                               => [ 'HP', 'WW 2885' ],
     'HP Pro 8 Tablet with Voice'                => [ 'HP', 'Pro 8 Tablet with Voice', DeviceType::TABLET ],
     'HP SMART TV'                               => [ 'HP', 'SMART TV', DeviceType::TELEVISION ],
     'OmniPad 12'                                => [ 'HP', 'OmniPad 12', DeviceType::TABLET ],
 
-    'l11'                                       => [ 'HQ_bel', 'Tablet HQ T616', DeviceType::TABLET ],
     'redbeat A2'                                => [ 'HQ_bel', 'Tablet HQ T616', DeviceType::TABLET ],
 
     '2PZC5'                                     => [ 'HTC', 'U11' ],
@@ -26455,7 +25940,6 @@ DeviceModels::$ANDROID_MODELS = [
     'HRY-LX2'                                   => [ 'Huawei', 'honor 10 Lite' ],
     'HRY-TL00'                                  => [ 'Huawei', '荣耀10青春版' ],
     'HRY-TL00T'                                 => [ 'Huawei', '荣耀20i' ],
-    'HUAWEI'                                    => [ 'Huawei', 'GX8' ],
     'Huawei CAM-L53'                            => [ 'Huawei', 'Y6II' ],
     'Huawei CAM-U22'                            => [ 'Huawei', 'Y6II' ],
     'Huawei CAN-AL10'                           => [ 'Huawei', 'nova' ],
@@ -26483,7 +25967,6 @@ DeviceModels::$ANDROID_MODELS = [
     'JDN2-L09'                                  => [ 'Huawei', 'MediaPad M5 lite', DeviceType::TABLET ],
     'JDN2-W09'                                  => [ 'Huawei', 'MediaPad M5 lite', DeviceType::TABLET ],
     'JMM-TL10'                                  => [ 'Huawei', '荣耀 V9 play' ],
-    'Kestrel'                                   => [ 'Huawei', 'G535-L11' ],
     'KIW-AL20'                                  => [ 'Huawei', '荣耀5X' ],
     'KIW-L23'                                   => [ 'Huawei', 'honor 5X' ],
     'KSA-AL00'                                  => [ 'Huawei', '荣耀畅玩8' ],
@@ -26505,8 +25988,8 @@ DeviceModels::$ANDROID_MODELS = [
     'LND-TL40'                                  => [ 'Huawei', 'Honor 7C' ],
     'M220'                                      => [ 'Huawei', 'M220' ],
     'M220c'                                     => [ 'Huawei', 'M220' ],
-    'M311'                                      => [ 'Huawei', 'Honor Box voice' ],
-    'M321'                                      => [ 'Huawei', 'Honor Box' ],
+    'M311'                                      => [ 'Huawei', 'Honor Box voice', DeviceType::TELEVISION ],
+    'M321'                                      => [ 'Huawei', 'Honor Box', DeviceType::TELEVISION ],
     'M330'                                      => [ 'Huawei', 'China' ],
     'M380-10'                                   => [ 'Huawei', 'MediaQ M380' ],
     'M620'                                      => [ 'Huawei', 'M620' ],
@@ -26543,21 +26026,19 @@ DeviceModels::$ANDROID_MODELS = [
     'POT-AL00'                                  => [ 'Huawei', '麦芒 8' ],
     'POT-AL10'                                  => [ 'Huawei', '麦芒 8' ],
     'POT-TL00a'                                 => [ 'Huawei', '华为畅享 9S' ],
-    'Q22'                                       => [ 'Huawei', 'Q22' ],
     'QH-10'                                     => [ 'Huawei', 'T102' ],
     'RVL-AL09'                                  => [ 'Huawei', 'Honor Note10' ],
     'SHT-AL09'                                  => [ 'Huawei', 'MediaPad M5 8.4', DeviceType::TABLET ],
     'SLA-L23'                                   => [ 'Huawei', 'P9 lite mini' ],
-    'Speedsurfer'                               => [ 'Huawei', 'G535-L11' ],
     'SpeedTAB'                                  => [ 'Huawei', 'MediaPad 10 Link+', DeviceType::TABLET ],
     'STK-AL00'                                  => [ 'Huawei', '华为畅享10 Plus' ],
     'STK-TL00'                                  => [ 'Huawei', '华为畅享10 Plus' ],
     'T-101'                                     => [ 'Huawei', 'T101' ],
     'T1-701us'                                  => [ 'Huawei', 'MediaPad', DeviceType::TABLET ],
-    'T101 PAD'                                  => [ 'Huawei', 'T101' ],
-    'T102 PAD'                                  => [ 'Huawei', 'T102' ],
-    'T801 PAD'                                  => [ 'Huawei', 'T801' ],
-    'T802 PAD'                                  => [ 'Huawei', 'T802' ],
+    'T101 PAD'                                  => [ 'Huawei', 'T101', DeviceType::TABLET ],
+    'T102 PAD'                                  => [ 'Huawei', 'T102', DeviceType::TABLET ],
+    'T801 PAD'                                  => [ 'Huawei', 'T801', DeviceType::TABLET ],
+    'T802 PAD'                                  => [ 'Huawei', 'T802', DeviceType::TABLET ],
     'Tactile internet'                          => [ 'Huawei', 'T-Mobile Pulse' ],
     'TB01'                                      => [ 'Huawei', 'M620' ],
     'TNY-TL00'                                  => [ 'Huawei', 'Honor Magic 2' ],
@@ -26588,8 +26069,6 @@ DeviceModels::$ANDROID_MODELS = [
     'VortexPlus'                                => [ 'Hurricane', 'Volt Plus' ],
 
     'CW-SPCM'                                   => [ 'HUSHIDA', 'Interactivewhiteboard' ],
-
-    'Hyper'                                     => [ 'Hyper', 'Board' ],
 
     'PNC460'                                    => [ 'Hytera', 'PNC460 TR' ],
     'PNC550'                                    => [ 'Hytera', 'PNC550 P TU' ],
@@ -26657,7 +26136,6 @@ DeviceModels::$ANDROID_MODELS = [
     'G25022K'                                   => [ 'Hyundai', 'Eternity G22' ],
     'G25523K'                                   => [ 'Hyundai', 'Eternity G23' ],
     'G25524K'                                   => [ 'Hyundai', 'Eternity G24' ],
-    'HDP'                                       => [ 'Hyundai', 'Smartboard' ],
     'HD series'                                 => [ 'Hyundai', 'Intelliboard Xai' ],
     'HDT-7433H'                                 => [ 'Hyundai', 'HDT-7433H' ],
     'HDT-7433X'                                 => [ 'Hyundai', 'HDT-7433X' ],
@@ -26778,10 +26256,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'ISA AN15'                                  => [ 'i_smart', 'i smart Interactive Whiteboard' ],
 
-    'IACTIVE'                                   => [ 'IACTIVE', 'lactive IA75' ],
     'W Series'                                  => [ 'IACTIVE', 'IFPD' ],
 
-    'Avid'                                      => [ 'iBall', 'Avid' ],
     'Blaze V4'                                  => [ 'iBall', 'Blaze V4' ],
     'Gorgeo 4GL'                                => [ 'iBall', 'Slide Gorgeo 4GL' ],
     'iBall Slide Brace XJ'                      => [ 'iBall', 'Slide Brace XJ' ],
@@ -26805,7 +26281,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Snap 4G2'                                  => [ 'iBall', 'Slide Snap 4G2' ],
     'Spirit X2'                                 => [ 'iBall', 'Spirit X2' ],
     'Twinkle i5'                                => [ 'iBall', 'Slide Twinkle i5' ],
-    'Wings'                                     => [ 'iBall', 'iBallSlide Wings' ],
 
     'TE QS'                                     => [ 'iBoard', 'IFPD' ],
 
@@ -26823,7 +26298,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'i4901'                                     => [ 'Idea', 'i4901' ],
 
-    'CT7'                                       => [ 'IdeaUSA', 'CT7' ],
     'CT10'                                      => [ 'IdeaUSA', 'CT10' ],
 
     'MPH-MB003A'                                => [ 'IDEMIA', 'ID Screen' ],
@@ -26851,7 +26325,6 @@ DeviceModels::$ANDROID_MODELS = [
     '2707'                                      => [ 'IIIF150', 'A8' ],
     'Air1 Ultra Pro'                            => [ 'IIIF150', 'Air1 Ultra+' ],
     'B2 Ultra 2026'                             => [ 'IIIF150', 'B2 Ultra' ],
-    'Raptor'                                    => [ 'IIIF150', 'Raptor LTD' ],
 
     'TEXX12MIS'                                 => [ 'iiyama', 'PLXX12U' ],
 
@@ -26864,9 +26337,7 @@ DeviceModels::$ANDROID_MODELS = [
     'iKU X2'                                    => [ 'IkuMobile', 'X2' ],
     'iKU X3'                                    => [ 'IkuMobile', 'X3' ],
 
-    'KIDS TAB 7'                                => [ 'iLife', 'I-LIFE' ],
-
-    'AP12'                                      => [ 'iMACHINE', 'MobilePOSTerminal' ],
+    'KIDS TAB 7'                                => [ 'iLife', 'I-LIFE', DeviceType::TABLET ],
 
     'B001'                                      => [ 'ImageMobile', 'Rio' ],
     'C001'                                      => [ 'ImageMobile', 'Ipanema' ],
@@ -26901,7 +26372,6 @@ DeviceModels::$ANDROID_MODELS = [
     'I26K02'                                    => [ 'iMin', 'Penguin1' ],
     'I26K03'                                    => [ 'iMin', 'Penguin 1 Pro mini' ],
     'I26K04'                                    => [ 'iMin', 'Penguin1Pro' ],
-    'I26P01'                                    => [ 'iMin', 'Lark1SoftPOS' ],
 
     'IMO Q6 Pro'                                => [ 'IMO(In My Opinion)', 'Q6 Pro' ],
 
@@ -26940,7 +26410,6 @@ DeviceModels::$ANDROID_MODELS = [
     'RA10'                                      => [ 'iMuz', 'RA10' ],
     'RG11'                                      => [ 'iMuz', 'RG11' ],
 
-    'E38'                                       => [ 'incar', 'E38 RU' ],
     'R10 4G'                                    => [ 'incar', 'OMR104GT25-L' ],
 
     'INFINITON 4K Smart TV'                     => [ 'INFINITON', 'INITON 4K SMART TV', DeviceType::TELEVISION ],
@@ -27213,25 +26682,17 @@ DeviceModels::$ANDROID_MODELS = [
     'M518'                                      => [ 'InFocus', 'M518' ],
     'NewTab F1'                                 => [ 'InFocus', 'NewTab F1', DeviceType::TABLET ],
     'T3000'                                     => [ 'InFocus', 'T3000' ],
-    'TSP'                                       => [ 'InFocus', 'Epic 1' ],
-    'VZH'                                       => [ 'InFocus', 'VZH' ],
-    'VZU'                                       => [ 'InFocus', 'VZU' ],
     'XT 50IP600'                                => [ 'InFocus', 'XT-50IP600' ],
 
     'IMS-M70-V02'                               => [ 'Ingenico', 'Moby-M70' ],
     'IMS-M70-V03'                               => [ 'Ingenico', 'Moby-M70g' ],
     'IngenicoAxium'                             => [ 'Ingenico', 'AXIUM D7' ],
-    'NX8'                                       => [ 'Ingenico', 'AXIUM NX8' ],
 
     'IS-Series'                                 => [ 'INGSCREEN', 'Interactive Panel' ],
     'IS 6518'                                   => [ 'INGSCREEN', 'IS 6518 Pro' ],
 
     'Inhon V6'                                  => [ 'Inhon', 'V6' ],
-    'L35'                                       => [ 'Inhon', 'L35' ],
-    'L36'                                       => [ 'Inhon', 'L36' ],
-    'L55'                                       => [ 'Inhon', 'L55' ],
 
-    'EU'                                        => [ 'innex', 'Meeting hub' ],
     'EU15'                                      => [ 'innex', 'Meeting Hub' ],
     'Eu Lite'                                   => [ 'innex', 'EU Lite 3576' ],
 
@@ -27259,12 +26720,12 @@ DeviceModels::$ANDROID_MODELS = [
     'A550'                                      => [ 'INOI', 'A55 Spectre 5G' ],
     'A880'                                      => [ 'INOI', 'Flip' ],
     'inoiPad 2+32 Wi-Fi+3G'                     => [ 'INOI', 'inoiPad', DeviceType::TABLET ],
-    'inoiPad 64GB Wi-Fi+3G'                     => [ 'INOI', 'T100' ],
-    'inoiPad 64GB Wi-Fi +4G'                    => [ 'INOI', 'T108' ],
-    'inoiPad 128+4GB Wi-Fi+4G'                  => [ 'INOI', 'T107' ],
+    'inoiPad 64GB Wi-Fi+3G'                     => [ 'INOI', 'T100', DeviceType::TABLET ],
+    'inoiPad 64GB Wi-Fi +4G'                    => [ 'INOI', 'T108', DeviceType::TABLET ],
+    'inoiPad 128+4GB Wi-Fi+4G'                  => [ 'INOI', 'T107', DeviceType::TABLET ],
     'inoiPad mini 1+16 Wi-Fi'                   => [ 'INOI', 'inoiPad mini WiFi', DeviceType::TABLET ],
     'inoiPad mini 2+32 Wi-Fi+3G'                => [ 'INOI', 'inoiPad mini 3G', DeviceType::TABLET ],
-    'inoiPad Pro'                               => [ 'INOI', 'T107 Plus' ],
+    'inoiPad Pro'                               => [ 'INOI', 'T107 Plus', DeviceType::TABLET ],
 
     'IV 4G 1'                                   => [ 'INOVA', 'Northlight 4G' ],
 
@@ -27349,7 +26810,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Amber8s Mate'                              => [ 'IPRO', 'Amber8s Mate' ],
     'Amber8S plus'                              => [ 'IPRO', 'Amber8S plus' ],
     'Amber8s Pro'                               => [ 'IPRO', 'Amber8s Pro' ],
-    'Benny'                                     => [ 'IPRO', 'Benny' ],
     'Benny10'                                   => [ 'IPRO', 'Benny10' ],
     'BennyM'                                    => [ 'IPRO', 'BennyM' ],
     'BEQUE7S'                                   => [ 'IPRO', 'BEQUE7S' ],
@@ -27364,7 +26824,6 @@ DeviceModels::$ANDROID_MODELS = [
     'MEGA2'                                     => [ 'IPRO', 'MEGA' ],
     'MEGA7'                                     => [ 'IPRO', 'Mega7' ],
     'Opal 4S'                                   => [ 'IPRO', 'Opal4S' ],
-    'Perla'                                     => [ 'IPRO', 'Perla' ],
     'PHOENIX 5.0'                               => [ 'IPRO', 'PHOENIX 5.0' ],
     'Phonenix50S'                               => [ 'IPRO', 'Phonenix50S' ],
     'Pro8S'                                     => [ 'IPRO', 'Pro8S' ],
@@ -27378,13 +26837,9 @@ DeviceModels::$ANDROID_MODELS = [
     'S501APlus'                                 => [ 'IPRO', 'S501APlus' ],
     'SAMBA65S'                                  => [ 'IPRO', 'SAMBA65S' ],
     'Soda6S'                                    => [ 'IPRO', 'Soda6S' ],
-    'WePad'                                     => [ 'IPRO', 'WePad', DeviceType::TABLET ],
-    'WIN'                                       => [ 'IPRO', 'WIN' ],
-    'XPLAY'                                     => [ 'IPRO', 'XPLAY' ],
     'Y100'                                      => [ 'IPRO', 'Y100' ],
     'Y200'                                      => [ 'IPRO', 'Amber5S Pro' ],
     'Y300'                                      => [ 'IPRO', 'Y300' ],
-    'Zafiro'                                    => [ 'IPRO', 'Zafiro' ],
 
     'iQ&T N8'                                   => [ 'iQandT', 'N8' ],
 
@@ -27426,12 +26881,12 @@ DeviceModels::$ANDROID_MODELS = [
     'V2606A'                                    => [ 'iQOO', '16' ],
     'V2618A'                                    => [ 'iQOO', 'Neo12' ],
 
-    'Ira bharatab 803'                          => [ 'IRA (explore more)', 'IRAT803' ],
-    'IRA BHARATAB 1021'                         => [ 'IRA (explore more)', 'IRA explore more' ],
+    'Ira bharatab 803'                          => [ 'IRA (explore more)', 'IRAT803', DeviceType::TABLET ],
+    'IRA BHARATAB 1021'                         => [ 'IRA (explore more)', 'IRA explore more', DeviceType::TABLET ],
     'IRA T808'                                  => [ 'IRA (explore more)', 'T808' ],
     'IRA T1015'                                 => [ 'IRA (explore more)', 'T1015' ],
     'IRA T1029'                                 => [ 'IRA (explore more)', 'T1029' ],
-    'Vision Plus Tab 8A'                        => [ 'IRA (explore more)', 'IRA T803M' ],
+    'Vision Plus Tab 8A'                        => [ 'IRA (explore more)', 'IRA T803M', DeviceType::TABLET ],
 
     'SP401'                                     => [ 'Irbis', 'SP401' ],
     'SP402'                                     => [ 'Irbis', 'SP402' ],
@@ -27544,8 +26999,6 @@ DeviceModels::$ANDROID_MODELS = [
     'MM-3202'                                   => [ 'iRiver', 'MM3202' ],
     'WPT005'                                    => [ 'iRiver', 'WPT005' ],
     'YBMK01'                                    => [ 'iRiver', 'Wow(Window of the world)' ],
-
-    'Iskon.TV'                                  => [ 'Iskon', 'wh220 iskon' ],
 
     'IFP-3576'                                  => [ 'ISONIC', 'CT-Splus' ],
 
@@ -27817,12 +27270,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'H460'                                      => [ 'JabrBox', 'H460B01' ],
 
-    'JP1'                                       => [ 'Jambo_Technology', 'JamboPhone' ],
-    'JP2'                                       => [ 'Jambo_Technology', 'JamboPhone2' ],
-
     'XM75'                                      => [ 'Janam', 'XT75' ],
 
-    'BOX 1'                                     => [ 'JAV Smart-box', 'Smart-box' ],
+    'BOX 1'                                     => [ 'JAV Smart-box', 'Smart-box', DeviceType::TELEVISION ],
 
     'LEDxxH10S PRO'                             => [ 'JAV Smartboard', 'H10S PRO-Series' ],
     'LEDxxH16S'                                 => [ 'JAV Smartboard', 'Flagship model' ],
@@ -27874,9 +27324,7 @@ DeviceModels::$ANDROID_MODELS = [
     'V2459'                                     => [ 'JOVI', 'Y29s 5G' ],
 
     'A310 4G'                                   => [ 'JoyStar', 'J10' ],
-    'Pad12ultra'                                => [ 'JoyStar', 'J16' ],
-
-    'JTW'                                       => [ 'JTWORKS', 'IFPD' ],
+    'Pad12ultra'                                => [ 'JoyStar', 'J16', DeviceType::TABLET ],
 
     'R500 EEA'                                  => [ 'JUEDUR', 'R500' ],
     'R500 US'                                   => [ 'JUEDUR', 'R500' ],
@@ -27909,7 +27357,7 @@ DeviceModels::$ANDROID_MODELS = [
     'J10 EEA'                                   => [ 'JUSYEA', 'J10' ],
     'J10 US'                                    => [ 'JUSYEA', 'J10' ],
 
-    'DM65UXR'                                   => [ 'JVC', 'DM65UXR\\\\DM65USR\\\\DM85UXR' ],
+    'DM65UXR'                                   => [ 'JVC', 'DM65UXR / DM65USR / DM85UXR' ],
     'JVC 4K Smart TV'                           => [ 'JVC', 'Australia', DeviceType::TELEVISION ],
     'JVC Android TV SA'                         => [ 'JVC', 'South Africa', DeviceType::TELEVISION ],
     'JVC eplay 4KTV FF'                         => [ 'JVC', '4K Smart TV NZ', DeviceType::TELEVISION ],
@@ -27923,7 +27371,6 @@ DeviceModels::$ANDROID_MODELS = [
     'K-Touch K3'                                => [ 'K-Touch', 'K3' ],
     'K-Touch L930i'                             => [ 'K-Touch', 'L930i' ],
     'K-Touch M2s'                               => [ 'K-Touch', 'M2s' ],
-    'L5'                                        => [ 'K-Touch', 'L5' ],
     'Pace 2'                                    => [ 'K-Touch', 'Pace 2' ],
     'Pace 2 Lite'                               => [ 'K-Touch', 'Pace 2 Lite' ],
 
@@ -27987,12 +27434,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Titanium S9Plus'                           => [ 'Karbonn', 'Titanium S9Plus' ],
     'Titanium S601'                             => [ 'Karbonn', 'Titanium S601' ],
     'Titanium Vista 4G'                         => [ 'Karbonn', 'Titanium Vista 4G' ],
-    'X23'                                       => [ 'Karbonn', 'X23' ],
-    'ZenZ'                                      => [ 'Karbonn', 'ZenZ' ],
     'ZenZ ALPHA 5G'                             => [ 'Karbonn', 'ZenZ ALPHA 5G' ],
     'ZenZ Pro'                                  => [ 'Karbonn', 'ZenZ Pro' ],
-
-    'SM1'                                       => [ 'KAT(AF)', 'SM1 Tablet', DeviceType::TABLET ],
 
     'KT-2-EEA'                                  => [ 'KateMedia', 'KT-2' ],
 
@@ -28015,12 +27458,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ZKEMPLER 11PRO'                            => [ 'KEMPLER STRAUSS', '11PRO' ],
 
     'Armor C1w'                                 => [ 'KENSHI', 'Armor C1w RU' ],
-    'E17'                                       => [ 'KENSHI', 'E17 RU' ],
-    'E18'                                       => [ 'KENSHI', 'E18 RU' ],
-    'H17'                                       => [ 'KENSHI', 'H17 RU' ],
-    'H18'                                       => [ 'KENSHI', 'H18 RU' ],
-
-    'A8M'                                       => [ 'Kenxinda', 'A8' ],
 
     'BTA500'                                    => [ 'KEYENCE', 'BT-A500GA' ],
 
@@ -28046,15 +27483,15 @@ DeviceModels::$ANDROID_MODELS = [
 
     'KJG Series'                                => [ 'KJ_Board', 'KJG IR13' ],
 
-    'KL553 EEA'                                 => [ 'Klipad', 'KL553' ],
-    'KL1018E EEA'                               => [ 'Klipad', 'KL1018E' ],
-    'KL2109NB EEA'                              => [ 'Klipad', 'KL2109NB' ],
-    'KL3669 EEA'                                => [ 'Klipad', 'KL3669' ],
-    'KL3669E EEA'                               => [ 'Klipad', 'KL3669E' ],
-    'KL3678E EEA'                               => [ 'Klipad', 'KL3678E' ],
-    'KL3838'                                    => [ 'Klipad', '7588AN' ],
-    'KL9878A EEA'                               => [ 'Klipad', 'KL9878A' ],
-    'KLIPAD SMART KLI758'                       => [ 'Klipad', 'KLI758' ],
+    'KL553 EEA'                                 => [ 'Klipad', 'KL553', DeviceType::TABLET ],
+    'KL1018E EEA'                               => [ 'Klipad', 'KL1018E', DeviceType::TABLET ],
+    'KL2109NB EEA'                              => [ 'Klipad', 'KL2109NB', DeviceType::TABLET ],
+    'KL3669 EEA'                                => [ 'Klipad', 'KL3669', DeviceType::TABLET ],
+    'KL3669E EEA'                               => [ 'Klipad', 'KL3669E', DeviceType::TABLET ],
+    'KL3678E EEA'                               => [ 'Klipad', 'KL3678E', DeviceType::TABLET ],
+    'KL3838'                                    => [ 'Klipad', '7588AN', DeviceType::TABLET ],
+    'KL9878A EEA'                               => [ 'Klipad', 'KL9878A', DeviceType::TABLET ],
+    'KLIPAD SMART KLI758'                       => [ 'Klipad', 'KLI758', DeviceType::TABLET ],
 
     'arc 7'                                     => [ 'Kobo', 'Arc 7' ],
     'arc 7HD'                                   => [ 'Kobo', 'Arc 7HD' ],
@@ -28096,7 +27533,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Konchris 2K Android TV'                    => [ 'Konchris', '2K Android', DeviceType::TELEVISION ],
 
-    'Cygnus'                                    => [ 'Konka', 'Cygnus' ],
     'HK 2K Google TV'                           => [ 'Konka', 'HK 2K Google TV', DeviceType::TELEVISION ],
     'HK 4K Google TV-A'                         => [ 'Konka', 'HK 4K Google TV-A', DeviceType::TELEVISION ],
     'HK 4K Google TV-B'                         => [ 'Konka', 'HK 4K Google TV-B', DeviceType::TELEVISION ],
@@ -28123,18 +27559,6 @@ DeviceModels::$ANDROID_MODELS = [
     'KONKA Android TV 4K'                       => [ 'Konka', 'Android TV 4K', DeviceType::TELEVISION ],
     'KONKA U4K Google TV'                       => [ 'Konka', 'U4K Google TV', DeviceType::TELEVISION ],
     'M27S'                                      => [ 'Konka', 'M27S' ],
-    'MOON'                                      => [ 'Konka', 'MOON' ],
-    'N7'                                        => [ 'Konka', 'N7' ],
-    'N15'                                       => [ 'Konka', 'N15' ],
-    'N17'                                       => [ 'Konka', 'N17' ],
-    'RE1'                                       => [ 'Konka', 'RE1' ],
-    'RU1'                                       => [ 'Konka', 'RU1' ],
-    'SE1'                                       => [ 'Konka', 'SE1' ],
-    'SE2'                                       => [ 'Konka', 'SE2' ],
-    'SP3'                                       => [ 'Konka', 'SP3' ],
-    'SP5'                                       => [ 'Konka', 'SP5' ],
-    'SP6'                                       => [ 'Konka', 'sp6' ],
-    'SP9'                                       => [ 'Konka', 'SP9' ],
     'SP20'                                      => [ 'Konka', 'SP20' ],
     'TE1011'                                    => [ 'Konka', 'TE1011' ],
     'TP701'                                     => [ 'Konka', 'TP701' ],
@@ -28146,10 +27570,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SKY 55 EEA'                                => [ 'Konrow', 'SKY 55' ],
 
     'F2 Plus'                                   => [ 'koobee', 'F2 Plus' ],
-    'K20'                                       => [ 'koobee', 'K20' ],
-    'K60'                                       => [ 'koobee', 'K60' ],
-    'S12'                                       => [ 'koobee', 'S12' ],
-    'S19'                                       => [ 'koobee', 'S19' ],
     'SL004T'                                    => [ 'koobee', 'K100' ],
 
     'KPN DIW7022'                               => [ 'KPN', 'TV+ Box', DeviceType::TELEVISION ],
@@ -28178,11 +27598,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'KST-900pro'                                => [ 'Kst(TH)', 'KST' ],
 
-    'Eco Smart Display'                         => [ 'KTC', 'SD GM01' ],
-    'Eco Smart Display Lite'                    => [ 'KTC', 'SD GM03' ],
-    'Eco Smart Display ME'                      => [ 'KTC', 'SD GM02' ],
-    'Eco Smart Display Pro'                     => [ 'KTC', 'Pisces' ],
-    'EcoTV'                                     => [ 'KTC', 'EcoTVISDB', DeviceType::TELEVISION ],
     'EcoTV C'                                   => [ 'KTC', 'EcoTVCOL', DeviceType::TELEVISION ],
     'EcoTV D'                                   => [ 'KTC', 'EcoTVDVB', DeviceType::TELEVISION ],
     'W83B-F2-RK3576'                            => [ 'KTC', 'W83B-LANGO3576' ],
@@ -28216,9 +27631,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'TMS-KR01P'                                 => [ 'KTS (JP)', 'IPN99 RTD1319 TOA' ],
 
-    'Pure'                                      => [ 'KTV', 'PureKTV' ],
-
-    'HONOR CHOICE Pad 3'                        => [ 'KUMI', 'KM-TC02' ],
+    'HONOR CHOICE Pad 3'                        => [ 'KUMI', 'KM-TC02', DeviceType::TABLET ],
 
     'KMG05'                                     => [ 'KURAEMON', 'Pad', DeviceType::TABLET ],
 
@@ -28237,8 +27650,6 @@ DeviceModels::$ANDROID_MODELS = [
     'K01524'                                    => [ 'Kurio', 'K01524' ],
     'KURIO 01023'                               => [ 'Kurio', 'K01023' ],
 
-    'UPad'                                      => [ 'KUU-Tech', 'UPAD2021', DeviceType::TABLET ],
-
     'KPad U2 Pro EEA'                           => [ 'KYASTER', 'KPad U2 Pro', DeviceType::TABLET ],
     'KPad U4 EEA'                               => [ 'KYASTER', 'KPad U4', DeviceType::TABLET ],
 
@@ -28256,7 +27667,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A601KC'                                    => [ 'Kyocera', 'DIGNO BX4' ],
     'C6930'                                     => [ 'Kyocera', 'DuraSport 5G' ],
     'C6931'                                     => [ 'Kyocera', 'DuraSport 5G' ],
-    'CD8100'                                    => [ 'Kyocera', 'LifeWatch Universal Gateway' ],
     'E6790TM'                                   => [ 'Kyocera', 'DuraForce XD' ],
     'E6810'                                     => [ 'Kyocera', 'DuraForce PRO with Sapphire Shield' ],
     'E6820TM'                                   => [ 'Kyocera', 'DuraForce PRO' ],
@@ -28382,7 +27792,7 @@ DeviceModels::$ANDROID_MODELS = [
     'IliumPad RX8'                              => [ 'Lanix', 'IliumPad RX8', DeviceType::TABLET ],
     'ILIUM PAD RX8 v5'                          => [ 'Lanix', 'ILIUM PAD RX8 v5', DeviceType::TABLET ],
     'IliumPad RX8v2'                            => [ 'Lanix', 'IliumPad RX8v2', DeviceType::TABLET ],
-    'Ilium PAD RX8v4'                           => [ 'Lanix', 'RX8' ],
+    'Ilium PAD RX8v4'                           => [ 'Lanix', 'RX8', DeviceType::TABLET ],
     'ILIUM PAD RX10'                            => [ 'Lanix', 'IliumPad RX10', DeviceType::TABLET ],
     'Ilium Pad RX10v3'                          => [ 'Lanix', 'IliumPad RX10v3', DeviceType::TABLET ],
     'ILIUM PAD RX10v5'                          => [ 'Lanix', 'ILIUMPAD RX10v5', DeviceType::TABLET ],
@@ -28401,8 +27811,6 @@ DeviceModels::$ANDROID_MODELS = [
     'L540'                                      => [ 'Lanix', 'L540' ],
     'Lanix Ilium L420'                          => [ 'Lanix', 'Ilium L420' ],
     'LANIX PAD E7'                              => [ 'Lanix', 'PAD E7', DeviceType::TABLET ],
-    'M1R'                                       => [ 'Lanix', 'M1R' ],
-    'M5e'                                       => [ 'Lanix', 'M5e' ],
     'RX7 v3'                                    => [ 'Lanix', 'RX7 v3' ],
     'RX7V4'                                     => [ 'Lanix', 'RX7V4' ],
     'RX8v7'                                     => [ 'Lanix', 'RX8v7' ],
@@ -28446,14 +27854,7 @@ DeviceModels::$ANDROID_MODELS = [
     'AI System EN PO10 06'                      => [ 'LAUNCH', 'Diagnostic PRO3SV6' ],
 
     'A3 mini'                                   => [ 'Lava', 'A3 mini' ],
-    'A67'                                       => [ 'Lava', 'A67' ],
-    'A68'                                       => [ 'Lava', 'A68' ],
-    'A71'                                       => [ 'Lava', 'A71' ],
-    'A72'                                       => [ 'Lava', 'A72' ],
     'A76Plus'                                   => [ 'Lava', 'A76Plus' ],
-    'A77'                                       => [ 'Lava', 'A77' ],
-    'A82'                                       => [ 'Lava', 'A82' ],
-    'A97'                                       => [ 'Lava', 'A97' ],
     'A97 2GB'                                   => [ 'Lava', 'A97 2GB' ],
     'A97 2GB PLUS'                              => [ 'Lava', 'A97 2GB Plus' ],
     'A97 IPS'                                   => [ 'Lava', 'A97' ],
@@ -28573,45 +27974,26 @@ DeviceModels::$ANDROID_MODELS = [
     'LZX415'                                    => [ 'Lava', 'YUVA 3' ],
     'LZX417'                                    => [ 'Lava', 'Yuva 4' ],
     'Magnum Pro'                                => [ 'Lava', 'Magnum Pro' ],
-    'P3'                                        => [ 'Lava', 'Flair P3' ],
     'P7plus'                                    => [ 'Lava', 'P7 Plus' ],
     'R1 Lite'                                   => [ 'Lava', 'R1LITE' ],
-    'R2'                                        => [ 'Lava', 'R2' ],
     'T71 w'                                     => [ 'Lava', 'T71 w' ],
     'T71N'                                      => [ 'Lava', 'T71N' ],
     'T71N M'                                    => [ 'Lava', 'T71N M' ],
     'T71WW'                                     => [ 'Lava', 'T71' ],
-    'T81'                                       => [ 'Lava', 'T81' ],
     'T81 PB'                                    => [ 'Lava', 'T81' ],
     'T81N'                                      => [ 'Lava', 'T81N' ],
     'T101'                                      => [ 'Lava', 'T101' ],
     'T101N'                                     => [ 'Lava', 'T101N' ],
-    'V2s'                                       => [ 'Lava', 'V2s' ],
     'V2s M'                                     => [ 'Lava', 'V2s' ],
     'V23GB'                                     => [ 'Lava', 'V2 3GB' ],
-    'X17'                                       => [ 'Lava', 'X17' ],
-    'X28'                                       => [ 'Lava', 'X28' ],
     'X28 Plus'                                  => [ 'Lava', 'X28 Plus' ],
-    'X38'                                       => [ 'Lava', 'X38' ],
     'X38 2GB'                                   => [ 'Lava', 'X38 2GB' ],
-    'X41'                                       => [ 'Lava', 'X41' ],
     'X41 Plus'                                  => [ 'Lava', 'X41Plus' ],
-    'X46'                                       => [ 'Lava', 'X46' ],
     'X50 Plus'                                  => [ 'Lava', 'X50 Plus' ],
-    'X81'                                       => [ 'Lava', 'X81' ],
-    'Z50'                                       => [ 'Lava', 'Z50' ],
     'Z50 Pro'                                   => [ 'Lava', 'Z50 Pro' ],
-    'Z51'                                       => [ 'Lava', 'Z51' ],
     'Z60s'                                      => [ 'Lava', 'Z60s' ],
-    'Z61'                                       => [ 'Lava', 'Z61' ],
     'Z61 2GB'                                   => [ 'Lava', 'Z61 2GB' ],
-    'Z80'                                       => [ 'Lava', 'Z80' ],
-    'Z81'                                       => [ 'Lava', 'Z81' ],
-    'Z90'                                       => [ 'Lava', 'Z90' ],
-    'Z91'                                       => [ 'Lava', 'Z91' ],
-    'Z92'                                       => [ 'Lava', 'Z92' ],
     'Z100'                                      => [ 'Lava', 'Z100' ],
-    'ZX'                                        => [ 'Lava', 'ZX' ],
 
     'Chameleon 8 A13'                           => [ 'Laxton', 'Chameleon 8' ],
 
@@ -28619,11 +28001,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'K102L'                                     => [ 'LBQ (UK)', 'LbQ-F10v2' ],
 
-    'X4-40'                                     => [ 'Le', 'LeTV X40' ],
-
     'LP B-50'                                   => [ 'Leader Phone', 'B-50' ],
 
-    'Leaderhub'                                 => [ 'leaderhub', 'HPro' ],
     'S20C'                                      => [ 'leaderhub', 'S20' ],
 
     'KM1069'                                    => [ 'Lechpol', 'EAGLE1069' ],
@@ -28631,10 +28010,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'LEX727'                                    => [ 'LeEco', 'Le Pro3' ],
     'X4-55'                                     => [ 'LeEco', 'X Serials(X43 Pro, X55, X65)' ],
-
-    'ETX'                                       => [ 'Legamaster', 'EVOLVE2' ],
-    'EVX'                                       => [ 'Legamaster', 'EVOLVE3' ],
-    'NAV'                                       => [ 'Legamaster', 'NAVIGATOR' ],
 
     'LGT-08QA-2301'                             => [ 'Leica', 'CSX8' ],
 
@@ -28661,7 +28036,7 @@ DeviceModels::$ANDROID_MODELS = [
     'd-51F'                                     => [ 'Lenovo', 'dtab d-51F', DeviceType::TABLET ],
     'd-52C'                                     => [ 'Lenovo', 'd-52C' ],
     'EveryPad'                                  => [ 'Lenovo', 'EveryPad', DeviceType::TABLET ],
-    'EveryPad3'                                 => [ 'Lenovo', 'PB1-770M/Lenovo PHAB Plus' ],
+    'EveryPad3'                                 => [ 'Lenovo', 'PB1-770M/Lenovo PHAB Plus', DeviceType::TABLET ],
     'K350t'                                     => [ 'Lenovo', 'K350t' ],
     'L10041'                                    => [ 'Lenovo', 'A8' ],
     'L18011'                                    => [ 'Lenovo', 'A5' ],
@@ -28671,7 +28046,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Lenovo A3860'                              => [ 'Lenovo', 'A3860' ],
     'Lenovo A3910t30'                           => [ 'Lenovo', 'A31910t30' ],
     'Lenovo A5100'                              => [ 'Lenovo', 'A816' ],
-    'Lenovo Googlebook 15'                      => [ 'Lenovo', 'Googlebook 15' ],
     'Lenovo K'                                  => [ 'Lenovo', 'K8' ],
     'Lenovo K10e70'                             => [ 'Lenovo', 'K10e70' ],
     'Lenovo K13 Pro'                            => [ 'Lenovo', 'K13 Pro' ],
@@ -28835,7 +28209,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Lenovo YT3-X90Z'                           => [ 'Lenovo', 'YOGA Tab 3 PRO 10”', DeviceType::TABLET ],
     'Lenovo Z2w'                                => [ 'Lenovo', 'Z2w' ],
     'LET02'                                     => [ 'Lenovo', 'Tab M10a 5G', DeviceType::TABLET ],
-    'M123'                                      => [ 'Lenovo', 'Thinkpad Stack projector' ],
     'NEC PC-TS508FAM'                           => [ 'Lenovo', 'NEC PC-TS508FAM' ],
     'PC-TE507FAW'                               => [ 'Lenovo', 'NEC PC-TE507FAW' ],
     'PC-TE507JAW'                               => [ 'Lenovo', 'TAB 7', DeviceType::TABLET ],
@@ -28930,7 +28303,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'LEXA SMART 2K TV'                          => [ 'LEXA', 'Uruguay', DeviceType::TELEVISION ],
 
-    'LBOX500'                                   => [ 'Lexibook', 'Playdroid' ],
     'LT10'                                      => [ 'Lexibook', 'LT10' ],
     'LT10 01 EEA'                               => [ 'Lexibook', 'LT10 01' ],
     'LT10 10'                                   => [ 'Lexibook', 'LT10 10' ],
@@ -28969,7 +28341,6 @@ DeviceModels::$ANDROID_MODELS = [
     '901LG'                                     => [ 'LG', 'G8X ThinQ' ],
     'A001LG'                                    => [ 'LG', 'V60 ThinQ' ],
     'AK815'                                     => [ 'LG', 'G Pad 8+', DeviceType::TABLET ],
-    'Aloha'                                     => [ 'LG', 'Ally' ],
     'AS876'                                     => [ 'LG', 'AS876' ],
     'AS986'                                     => [ 'LG', 'G4' ],
     'GT540GO'                                   => [ 'LG', 'Swift' ],
@@ -29050,7 +28421,6 @@ DeviceModels::$ANDROID_MODELS = [
     'RS501'                                     => [ 'LG', 'K20' ],
     'RS987'                                     => [ 'LG', 'V10' ],
     'SU950'                                     => [ 'LG', 'Optimus Z' ],
-    'thunderc'                                  => [ 'LG', 'Optimus One' ],
     'US740'                                     => [ 'LG', 'Ally' ],
     'VS425'                                     => [ 'LG', 'K4' ],
     'VS500'                                     => [ 'LG', 'K8 V' ],
@@ -29070,8 +28440,6 @@ DeviceModels::$ANDROID_MODELS = [
     'DS2310-70LP'                               => [ 'LIAONING YIYATONG', 'DISNEY Tablet PC', DeviceType::TABLET ],
 
     'ITELL K3102 4G'                            => [ 'LIFE Digital', 'K3102 4G' ],
-
-    'LifeWatch V'                               => [ 'LifeWatch', 'V , FGL-00004' ],
 
     'M8 EU'                                     => [ 'Lincplus', 'M8' ],
     'M11 EU'                                    => [ 'Lincplus', 'M11' ],
@@ -29099,8 +28467,6 @@ DeviceModels::$ANDROID_MODELS = [
     'L201-EEA'                                  => [ 'LNMBBS', 'L201' ],
     'P40-EEA'                                   => [ 'LNMBBS', 'P40' ],
 
-    'D4 Interactive Display'                    => [ 'LOFT', 'D4xx' ],
-
     'Logic L-PAD PRO'                           => [ 'LOGIC', 'L-PAD-PRO-BK', DeviceType::TABLET ],
     'Logic LT IRXXZX'                           => [ 'LOGIC', 'ZX Series' ],
     'LT-IR65EX'                                 => [ 'LOGIC', 'EX Series' ],
@@ -29122,10 +28488,7 @@ DeviceModels::$ANDROID_MODELS = [
     'LOGIC X5A'                                 => [ 'Logic Mobility', 'X5A' ],
     'LOGIC X50'                                 => [ 'Logic Mobility', 'X50' ],
     'LOGIC X57A'                                => [ 'Logic Mobility', 'X57A' ],
-    'T3G'                                       => [ 'Logic Mobility', 'T3GPlus' ],
 
-    'AERO'                                      => [ 'Logicom', 'AERO' ],
-    'Astral'                                    => [ 'Logicom', 'Astral' ],
     'B BOT 50'                                  => [ 'Logicom', 'B bot 50' ],
     'B BOT 550'                                 => [ 'Logicom', 'B bot 550' ],
     'C Bot Tab 70'                              => [ 'Logicom', 'C bot tab 70', DeviceType::TABLET ],
@@ -29138,13 +28501,9 @@ DeviceModels::$ANDROID_MODELS = [
     'E852GP'                                    => [ 'Logicom', 'E852GP' ],
     'E884'                                      => [ 'Logicom', 'Tab 80', DeviceType::TABLET ],
     'E1052GP'                                   => [ 'Logicom', 'E1052GP' ],
-    'Elio'                                      => [ 'Logicom', 'Elio' ],
-    'EZY'                                       => [ 'Logicom', 'EZY' ],
     'EZY 2'                                     => [ 'Logicom', 'EZY 2' ],
-    'FIVE'                                      => [ 'Logicom', 'FIVE' ],
     'Five Pro'                                  => [ 'Logicom', 'Five Pro' ],
     'Five Pro 32'                               => [ 'Logicom', 'Five Pro 32' ],
-    'FLOW'                                      => [ 'Logicom', 'FLOW' ],
     'ID bot 53'                                 => [ 'Logicom', 'ID bot 53' ],
     'ID bot 53+'                                => [ 'Logicom', 'IDbot53plus' ],
     'ID bot 56'                                 => [ 'Logicom', 'ID bot 56' ],
@@ -29216,7 +28575,6 @@ DeviceModels::$ANDROID_MODELS = [
     'La tab link 74'                            => [ 'Logicom', 'La tab link 74', DeviceType::TABLET ],
     'La Tab Stand'                              => [ 'Logicom', 'La Tab Stand', DeviceType::TABLET ],
     'Le Connect'                                => [ 'Logicom', 'Le Connect' ],
-    'LeFit'                                     => [ 'Logicom', 'Le Fit' ],
     'Le Fit FR'                                 => [ 'Logicom', 'Le Fit FR' ],
     'Le Fizz'                                   => [ 'Logicom', 'Le Fizz' ],
     'Le Hello'                                  => [ 'Logicom', 'Le HELLO' ],
@@ -29260,10 +28618,7 @@ DeviceModels::$ANDROID_MODELS = [
     'LOGIKIDS 11P'                              => [ 'Logicom', 'LOGIKIDS 11P', DeviceType::TABLET ],
     'Logikids Buddy'                            => [ 'Logicom', 'Logikids Buddy', DeviceType::TABLET ],
     'LOGIKIDS STAR'                             => [ 'Logicom', 'LOGIKIDS STAR', DeviceType::TABLET ],
-    'Luma'                                      => [ 'Logicom', 'Luma' ],
-    'LUNAR'                                     => [ 'Logicom', 'LUNAR' ],
     'Lunar Pro'                                 => [ 'Logicom', 'Lunar Pro' ],
-    'LYRA'                                      => [ 'Logicom', 'LYRA' ],
     'LYRA PLUS'                                 => [ 'Logicom', 'LYRA PLUS' ],
     'M bot 51'                                  => [ 'Logicom', 'M bot 51' ],
     'M bot 52'                                  => [ 'Logicom', 'M bot 52' ],
@@ -29277,8 +28632,6 @@ DeviceModels::$ANDROID_MODELS = [
     'M BOT TAB 101'                             => [ 'Logicom', 'M bot tab 101', DeviceType::TABLET ],
     'M bot Tab 103'                             => [ 'Logicom', 'M bot Tab 103', DeviceType::TABLET ],
     'M bot tab 1150'                            => [ 'Logicom', 'M bot Tab 1150', DeviceType::TABLET ],
-    'Mistral'                                   => [ 'Logicom', 'Mistral' ],
-    'ONIX'                                      => [ 'Logicom', 'ONIX' ],
     'ORION E1'                                  => [ 'Logicom', 'ORION E1' ],
     'ORION E1 PLUS'                             => [ 'Logicom', 'ORION E1 PLUS' ],
     'ORION E2'                                  => [ 'Logicom', 'ORION E2' ],
@@ -29288,7 +28641,6 @@ DeviceModels::$ANDROID_MODELS = [
     'S1052'                                     => [ 'Logicom', 'S1052' ],
     'S7842'                                     => [ 'Logicom', 'S7842' ],
     'SMART PRO'                                 => [ 'Logicom', 'SMART PRO' ],
-    'SOLAR'                                     => [ 'Logicom', 'SOLAR' ],
     'Solar Pro'                                 => [ 'Logicom', 'Solar Pro' ],
     'TAB76'                                     => [ 'Logicom', 'TAB76', DeviceType::TABLET ],
     'TAB134'                                    => [ 'Logicom', 'TAB134', DeviceType::TABLET ],
@@ -29306,7 +28658,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Wave 2'                                    => [ 'Logicom', 'Wave 2' ],
     'WAVE 2s'                                   => [ 'Logicom', 'WAVE 2s' ],
     'Xtrem650'                                  => [ 'Logicom', 'Xtrem650' ],
-    'Yuno'                                      => [ 'Logicom', 'Yuno' ],
 
     'Look3'                                     => [ 'Look2innovate', 'LKTABLET3', DeviceType::TABLET ],
 
@@ -29314,8 +28665,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'F102-EEA'                                  => [ 'LOOQS', 'F102' ],
     'F102-T610P-EEA'                            => [ 'LOOQS', 'F102-T610P' ],
-
-    'Tambour'                                   => [ 'Louis Vuitton', 'Tambour Horizon' ],
 
     'LP T100'                                   => [ 'LP (TN)', 'T100' ],
 
@@ -29384,7 +28733,7 @@ DeviceModels::$ANDROID_MODELS = [
     'M4-SS4457-R'                               => [ 'M4Tel', 'M4 SS4457-R' ],
     'M4-SS4458-R'                               => [ 'M4Tel', 'M4 SS4458-R' ],
 
-    'X-treme Play Tab'                          => [ 'Mach Speed', 'xtreme' ],
+    'X-treme Play Tab'                          => [ 'Mach Speed', 'xtreme', DeviceType::TABLET ],
 
     'Trio Stealth 8'                            => [ 'MachSpeed (Apollo Brands)', 'Trio Stealth 8 Tablet', DeviceType::TABLET ],
     'Trio Stealth 9'                            => [ 'MachSpeed (Apollo Brands)', 'Trio Stealth 9 Tablet', DeviceType::TABLET ],
@@ -29398,8 +28747,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'MagentaTV Stick (2. Generation)'           => [ 'MagentaTV', 'Stick (2. Gen.)', DeviceType::TELEVISION ],
 
-    'JACK'                                      => [ 'Majestic', 'JACK' ],
-    'JOE'                                       => [ 'Majestic', 'JOE' ],
     'MAJESTIC 2K Android TV'                    => [ 'Majestic', '2K Android TV', DeviceType::TELEVISION ],
     'MAJESTIC 4K Android TV'                    => [ 'Majestic', '4K Android TV', DeviceType::TELEVISION ],
     'TAB-714'                                   => [ 'Majestic', 'TAB-714', DeviceType::TABLET ],
@@ -29427,15 +28774,9 @@ DeviceModels::$ANDROID_MODELS = [
     'iQM1001'                                   => [ 'Making Life Simple', 'Stage' ],
     'iQT800'                                    => [ 'Making Life Simple', 'MLS iQT800' ],
 
-    'UR5'                                       => [ 'Malata', 'UR5' ],
-    'UR7'                                       => [ 'Malata', 'UR7' ],
     'UV350'                                     => [ 'Malata', 'UV350' ],
 
     'MSP4507'                                   => [ 'Manta', 'MSP4507' ],
-
-    'Start'                                     => [ 'Mantra', 'mTerminal100' ],
-
-    'MA1'                                       => [ 'MaQ(Global)', 'M.AI Phone Gen1' ],
 
     'Mara Phones X1'                            => [ 'Mara Phones', 'Mara X1' ],
     'Mara Phones Z1'                            => [ 'Mara Phones', 'Mara Z1' ],
@@ -29499,8 +28840,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Tab10Ultra'                                => [ 'Masstel', 'Tab10Ultra', DeviceType::TABLET ],
     'Tab11 Ultra 4G'                            => [ 'Masstel', 'Tab11 Ultra 4G', DeviceType::TABLET ],
 
-    'MASETR-G Android Monitor'                  => [ 'Master-G', 'Chile,Bolivia,Peru' ],
-    'MASTER-G Android Monitor'                  => [ 'Master-G', 'Chile,Bolivia,Peru' ],
     'MASTER-G Android TV'                       => [ 'Master-G', 'Chile, Bolivia,Peru,Argentina', DeviceType::TELEVISION ],
 
     'HP4411'                                    => [ 'MauritiusTelecom', 'HP4411-MT' ],
@@ -29514,9 +28853,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'MAXTRON Genio'                             => [ 'Maxtron', 'Genio' ],
     'MAXTRON M2'                                => [ 'Maxtron', 'M2' ],
-    'smart'                                     => [ 'Maxtron', 'smart' ],
 
-    'Byybuo'                                    => [ 'Maxwest', 'TAB MAX 7', DeviceType::TABLET ],
     'MX-A6T'                                    => [ 'Maxwest', 'ASTRO 6T' ],
     'MX-A8'                                     => [ 'Maxwest', 'ASTRO 8' ],
     'MX-A8R'                                    => [ 'Maxwest', 'ASTRO 8R' ],
@@ -29569,26 +28906,13 @@ DeviceModels::$ANDROID_MODELS = [
     'TEI11011MST'                               => [ 'Mecer', 'TEI11011' ],
 
     '1AEC'                                      => [ 'Mediacom', '1AEC' ],
-    '1AY'                                       => [ 'Mediacom', '1AY' ],
     '1AZ2T'                                     => [ 'Mediacom', '1AZ2T' ],
     '1AZ2TW'                                    => [ 'Mediacom', '1AZ2T' ],
     '1AZ eea'                                   => [ 'Mediacom', '1AZ' ],
     '1BEC'                                      => [ 'Mediacom', '1BEC' ],
-    '1BY'                                       => [ 'Mediacom', '1BY' ],
-    '1CY'                                       => [ 'Mediacom', '1CY' ],
-    '1DY'                                       => [ 'Mediacom', '1DY' ],
     '1DY4G'                                     => [ 'Mediacom', '1DY4G' ],
-    '1EY'                                       => [ 'Mediacom', 'M-SP1EY' ],
     '1HY4G'                                     => [ 'Mediacom', '1HY4G' ],
     '1IY4G'                                     => [ 'Mediacom', '1IY4G' ],
-    '7BY'                                       => [ 'Mediacom', '7BY' ],
-    '7CY'                                       => [ 'Mediacom', '7CY' ],
-    '7DY'                                       => [ 'Mediacom', '7DY' ],
-    '8AY'                                       => [ 'Mediacom', '8AY' ],
-    '8BY'                                       => [ 'Mediacom', '8BY' ],
-    '8CY'                                       => [ 'Mediacom', '8CY' ],
-    '8DY'                                       => [ 'Mediacom', '8DY' ],
-    '8EY'                                       => [ 'Mediacom', 'M-SP8EY' ],
     '10edge'                                    => [ 'Mediacom', '10edge' ],
     'Azimut2'                                   => [ 'Mediacom', 'M-SP1AZ2TW' ],
     'Azimut 3 Lite'                             => [ 'Mediacom', 'M-SP1AZ3L2' ],
@@ -29623,7 +28947,7 @@ DeviceModels::$ANDROID_MODELS = [
     'S700'                                      => [ 'Mediacom', 'SP1AZ4 L' ],
     'SmartKid 8'                                => [ 'Mediacom', 'M-SP8KID2' ],
     'SmartKid10'                                => [ 'Mediacom', 'M-SP10KID' ],
-    'SmartPad iyo8'                             => [ 'Mediacom', 'M-SP8GY' ],
+    'SmartPad iyo8'                             => [ 'Mediacom', 'M-SP8GY', DeviceType::TABLET ],
 
     'B4570'                                     => [ 'Medion', 'E4507' ],
     'B5032'                                     => [ 'Medion', 'E5006/P5006' ],
@@ -29634,14 +28958,14 @@ DeviceModels::$ANDROID_MODELS = [
     'E691X'                                     => [ 'Medion', 'E691X' ],
     'E1041X'                                    => [ 'Medion', 'LIFETAB E1041X', DeviceType::TABLET ],
     'E10319'                                    => [ 'Medion', 'microstar E10319' ],
-    'LIFETAB E731X'                             => [ 'Medion', 'E731x' ],
+    'LIFETAB E731X'                             => [ 'Medion', 'E731x', DeviceType::TABLET ],
     'LIFETAB E1043X'                            => [ 'Medion', 'LIFETAB E1043X', DeviceType::TABLET ],
     'LIFETAB E1052X'                            => [ 'Medion', 'LIFETAB E1052X', DeviceType::TABLET ],
     'LIFETAB E1053X'                            => [ 'Medion', 'LIFETAB E1053X', DeviceType::TABLET ],
     'LIFETAB E1081X'                            => [ 'Medion', 'LIFETAB E1081X', DeviceType::TABLET ],
-    'LIFETAB E1090X'                            => [ 'Medion', 'E1090X' ],
+    'LIFETAB E1090X'                            => [ 'Medion', 'E1090X', DeviceType::TABLET ],
     'LIFETAB P1075X'                            => [ 'Medion', 'LIFETAB P1075X', DeviceType::TABLET ],
-    'LIFETAB P1091X'                            => [ 'Medion', 'P1091X' ],
+    'LIFETAB P1091X'                            => [ 'Medion', 'P1091X', DeviceType::TABLET ],
     'LIFETAB S733X'                             => [ 'Medion', 'LIFETAB E732X', DeviceType::TABLET ],
     'MEDION B5530'                              => [ 'Medion', 'E5504' ],
     'MEDION E5004'                              => [ 'Medion', 'E5004' ],
@@ -29665,7 +28989,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ME40K'                                     => [ 'MEFERI', 'ME40M' ],
 
     'B826C-A12'                                 => [ 'Megacable', 'Mexico' ],
-    'Xview+'                                    => [ 'Megacable', 'Mexico' ],
 
     'MP1503'                                    => [ 'Meitu', 'M6' ],
     'MP1602'                                    => [ 'Meitu', 'Victoria' ],
@@ -29674,7 +28997,6 @@ DeviceModels::$ANDROID_MODELS = [
     'MP1701'                                    => [ 'Meitu', 'T8s' ],
     'MP1709'                                    => [ 'Meitu', 'M8s' ],
     'MP1710'                                    => [ 'Meitu', 'T9' ],
-    'Vela'                                      => [ 'Meitu', 'MI CC 9 Meitu Edition' ],
 
     'D121 EEA'                                  => [ 'MEIZE', 'D121' ],
     'D122 US'                                   => [ 'MEIZE', 'D122' ],
@@ -29686,20 +29008,14 @@ DeviceModels::$ANDROID_MODELS = [
     'D126 US'                                   => [ 'MEIZE', 'D126' ],
     'D131 eea'                                  => [ 'MEIZE', 'D131' ],
 
-    '15'                                        => [ 'Meizu', '15' ],
     '15 Lite'                                   => [ 'Meizu', '15 Lite' ],
     '15 Plus'                                   => [ 'Meizu', '15 Plus' ],
-    '16'                                        => [ 'Meizu', '16' ],
     '16 X'                                      => [ 'Meizu', '16 X' ],
-    '16s'                                       => [ 'Meizu', '16s' ],
     '16s Pro'                                   => [ 'Meizu', '16s pro' ],
-    '16T'                                       => [ 'Meizu', '16T' ],
     '16th'                                      => [ 'Meizu', '16th' ],
     '16th Plus'                                 => [ 'Meizu', '16th Plus' ],
     'LynkCo Phone Note'                         => [ 'Meizu', 'LynkCo Phone Note' ],
     'LynkCo Phone Pro'                          => [ 'Meizu', 'LynkCo Phone Pro' ],
-    'M6T'                                       => [ 'Meizu', 'M6T' ],
-    'M15'                                       => [ 'Meizu', 'M15' ],
     'M1813'                                     => [ 'Meizu', 'M1813' ],
     'M1816'                                     => [ 'Meizu', 'M1816' ],
     'M1822'                                     => [ 'Meizu', 'M1822' ],
@@ -29752,7 +29068,7 @@ DeviceModels::$ANDROID_MODELS = [
     'M Q58EEA'                                  => [ 'Mengdash', 'M Q58' ],
 
     'MEOBox 4K (HP4C02)'                        => [ 'MEO(Portugal)', 'MEOBox Android TV 4K', DeviceType::TELEVISION ],
-    'MEOBox 4K (VSB3918)'                       => [ 'MEO(Portugal)', 'MEOBox 4K VSB' ],
+    'MEOBox 4K (VSB3918)'                       => [ 'MEO(Portugal)', 'MEOBox 4K VSB', DeviceType::TELEVISION ],
     'MEOBox 4K DV8985'                          => [ 'MEO(Portugal)', 'MEO TV Box 4K', DeviceType::TELEVISION ],
     'MEO TV Box 4K (DIW377)'                    => [ 'MEO(Portugal)', 'MEOBox 4K v2', DeviceType::TELEVISION ],
     'MEO TV Box 4K (DIW3930)'                   => [ 'MEO(Portugal)', 'MEOBox 4K', DeviceType::TELEVISION ],
@@ -29762,25 +29078,15 @@ DeviceModels::$ANDROID_MODELS = [
     'TR10CD2'                                   => [ 'MG series', 'Any 303' ],
     'TR10CS2'                                   => [ 'MG Series', 'Any 302' ],
 
-    'Mstick4-EEA'                               => [ 'Mgears', 'Mstick4' ],
-
-    'T4'                                        => [ 'Mgt electric', 'MGT T4' ],
+    'Mstick4-EEA'                               => [ 'Mgears', 'Mstick4', DeviceType::TELEVISION ],
 
     'M2012K11AI'                                => [ 'Mi', '11 X' ],
 
     'A068'                                      => [ 'Micromax', 'BOLT' ],
-    'A35'                                       => [ 'Micromax', 'Bolt' ],
-    'A44'                                       => [ 'Micromax', 'A44' ],
-    'A75'                                       => [ 'Micromax', 'A75' ],
-    'A78'                                       => [ 'Micromax', 'A78' ],
-    'A84'                                       => [ 'Micromax', 'A84' ],
-    'A88'                                       => [ 'Micromax', 'A88' ],
-    'A91'                                       => [ 'Micromax', 'A91' ],
     'A116'                                      => [ 'Micromax', 'A116' ],
     'B5Pro'                                     => [ 'Micromax', 'Bhart 5 PRO' ],
     'B6546'                                     => [ 'Micromax', 'CANVAS B20' ],
     'E7446'                                     => [ 'Micromax', 'IN Note2' ],
-    'IN1'                                       => [ 'Micromax', 'In1' ],
     'IN 2b'                                     => [ 'Micromax', 'IN 2b' ],
     'IN 2c'                                     => [ 'Micromax', 'IN 2c' ],
     'IN Note1'                                  => [ 'Micromax', 'IN Note1' ],
@@ -29883,7 +29189,6 @@ DeviceModels::$ANDROID_MODELS = [
     'CoolMintt Rival 2'                         => [ 'Mintt', 'Rival 2' ],
     'MINTT M5'                                  => [ 'Mintt', 'CoolMintt' ],
     'MINTT P26+'                                => [ 'Mintt', 'P26PLUS' ],
-    'P08'                                       => [ 'Mintt', 'T3' ],
     'P27+'                                      => [ 'Mintt', 'P27PLUS' ],
 
     'MioTab 2016'                               => [ 'Mio Tab', 'MioTab', DeviceType::TABLET ],
@@ -29901,8 +29206,6 @@ DeviceModels::$ANDROID_MODELS = [
     'PE3S Series'                               => [ 'MIRAI_TOUCH', 'IFP MIRAI TOUCH' ],
     'PE4S Series'                               => [ 'MIRAI_TOUCH', 'PE4S' ],
 
-    'Miramage Smart Display'                    => [ 'Miramage', 'MTJ-X43FLS' ],
-
     'mirarel JTB Google TV'                     => [ 'mirarel', '16MBTW+', DeviceType::TELEVISION ],
 
     'Miray 4k google tv'                        => [ 'MIRAY', 'Peru', DeviceType::TELEVISION ],
@@ -29916,7 +29219,6 @@ DeviceModels::$ANDROID_MODELS = [
     'N722'                                      => [ 'Mitac', 'phaeton' ],
     'N962'                                      => [ 'Mitac', 'hera pro se' ],
 
-    'A62'                                       => [ 'MITO', 'A62' ],
     'MITO A16'                                  => [ 'MITO', 'T5091A' ],
     'MITO A17'                                  => [ 'MITO', 'A17' ],
     'MITO A19 1GB'                              => [ 'MITO', 'A19 1GB' ],
@@ -29947,29 +29249,23 @@ DeviceModels::$ANDROID_MODELS = [
     'MBL Tab 8.1'                               => [ 'Mobell', 'MBLTab81', DeviceType::TABLET ],
     'Mobell S50'                                => [ 'Mobell', 'S50' ],
     'NOVA P3'                                   => [ 'Mobell', 'NOVA P3' ],
-    'P41'                                       => [ 'Mobell', 'P41' ],
-    'S47'                                       => [ 'Mobell', 'S47' ],
 
     'P11 Plus'                                  => [ 'Mobicel', 'Z6' ],
 
-    'GEM'                                       => [ 'Mobicell', 'Mobicel GEM' ],
     'LEGEND MAX'                                => [ 'Mobicell', 'LEGEND MAX LTE' ],
     'MOBICEL METRO2'                            => [ 'Mobicell', 'METRO2' ],
     'R1PLUS 1'                                  => [ 'Mobicell', 'R1Plus' ],
     'R7 1'                                      => [ 'Mobicell', 'R7' ],
-    'TREDNY'                                    => [ 'Mobicell', 'Trendy' ],
     'VX19'                                      => [ 'Mobicell', 'XV19' ],
 
     'HotahOTG'                                  => [ 'MobiIoT', 'Hotah' ],
     'MobiGo2P'                                  => [ 'MobiIoT', 'MobiGo 2+' ],
     'MobiGo2PP'                                 => [ 'MobiIoT', 'MobiGo 2+ Pro' ],
-    'MP5'                                       => [ 'MobiIoT', 'MobiPrint 5' ],
     'NAT611'                                    => [ 'MobiIoT', 'MobiScan' ],
     'WM18PPv2'                                  => [ 'MobiIoT', 'MobiGo 2+ Pro' ],
     'WM19'                                      => [ 'MobiIoT', 'MobiGo' ],
 
     'C1 Lite'                                   => [ 'Mobiistar', 'C1 Lite' ],
-    'CQ'                                        => [ 'Mobiistar', 'CQ' ],
     'E1 Selfie'                                 => [ 'Mobiistar', 'E1 Selfie' ],
     'mobiistar C1'                              => [ 'Mobiistar', 'C1' ],
     'mobiistar C1 Power'                        => [ 'Mobiistar', 'C1 Power' ],
@@ -30005,16 +29301,10 @@ DeviceModels::$ANDROID_MODELS = [
     'Cynus F9 4G'                               => [ 'Mobistel', 'Cynus F9 4G' ],
     'Cynus F10'                                 => [ 'Mobistel', 'Cynus F10' ],
 
-    'Awadjidje'                                 => [ 'Mobiwire', 'Awadjidjè' ],
     'Cygnus45'                                  => [ 'Mobiwire', 'Cygnus' ],
-    'E55'                                       => [ 'Mobiwire', 'Altice E55' ],
-    'Edjromi'                                   => [ 'Mobiwire', 'Éɖjròmi' ],
-    'Giyafa'                                    => [ 'Mobiwire', 'H5111L' ],
     'H67A1'                                     => [ 'Mobiwire', 'Rodiall Pro' ],
     'H5111L Mascom'                             => [ 'Mobiwire', 'H5111L' ],
     'H5111L MTN'                                => [ 'Mobiwire', 'H5111L common' ],
-    'Halona'                                    => [ 'Mobiwire', 'H' ],
-    'IKOSORA+'                                  => [ 'Mobiwire', 'H5111L' ],
     'Kicka 6 Plus 4G'                           => [ 'Mobiwire', 'H5111' ],
     'Moov Smart Pro'                            => [ 'Mobiwire', 'Benin' ],
     'Smart 1'                                   => [ 'Mobiwire', 'Celtiis Smart 1' ],
@@ -30049,11 +29339,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'MEP2Q421G'                                 => [ 'ModeEarnPhone', 'MEP2' ],
 
-    'Moka Prime'                                => [ 'Moka', 'POS Device Moka Prime' ],
-
     'Mollie Tap EEA'                            => [ 'MOLLIE', 'Tap' ],
 
-    'MB SUMMIT'                                 => [ 'Montblanc', 'Summit' ],
+    'MB SUMMIT'                                 => [ 'Montblanc', 'Summit', DeviceType::WATCH ],
 
     'M-764-EEA'                                 => [ 'Mookia', 'M-764' ],
     'MM-35 EEA'                                 => [ 'Mookia', 'MM-35' ],
@@ -30066,14 +29354,9 @@ DeviceModels::$ANDROID_MODELS = [
     'M850'                                      => [ 'Morep', 'Mavic 10' ],
 
     'A854'                                      => [ 'Motorola', 'Droid' ],
-    'aruba'                                     => [ 'Motorola', 'moto e20' ],
-    'cancun'                                    => [ 'Motorola', 'moto g14' ],
-    'cyprus'                                    => [ 'Motorola', 'moto e30' ],
     'Defy 2'                                    => [ 'Motorola', 'Defy 2' ],
     'DVM4KA01'                                  => [ 'Motorola', 'DVM4KA01' ],
-    'fijisc'                                    => [ 'Motorola', 'moto e(6i)' ],
     'FlipkartTVPro'                             => [ 'Motorola', 'FlipkartTVPro', DeviceType::TELEVISION ],
-    'HS1'                                       => [ 'Motorola', 'HS1' ],
     'Lenovo K10'                                => [ 'Motorola', 'Lenovo K10' ],
     'Lenovo K11 Power'                          => [ 'Motorola', 'Lenovo K11 Power' ],
     'Lenovo K12'                                => [ 'Motorola', 'Lenovo K12' ],
@@ -30085,11 +29368,9 @@ DeviceModels::$ANDROID_MODELS = [
     'Lenovo K15 Plus'                           => [ 'Motorola', 'moto g22' ],
     'Lenovo XT2081-4'                           => [ 'Motorola', 'Lenovo XT2081-4' ],
     'Lenovo XT2091-7'                           => [ 'Motorola', 'Lenovo XT2091-7' ],
-    'lion'                                      => [ 'Motorola', 'moto g04' ],
     'M-51F'                                     => [ 'Motorola', 'razr 60d M-51F' ],
     'M-51G'                                     => [ 'Motorola', 'moto g37 M-51G' ],
     'Milestone PLUS'                            => [ 'Motorola', 'Droid Pro' ],
-    'morrison'                                  => [ 'Motorola', 'CLIQ' ],
     'MOT41F'                                    => [ 'Motorola', 'Flipkart India Private Limited' ],
     'moto e(6s)'                                => [ 'Motorola', 'moto e⁶ˢ' ],
     'moto e (XT2052DL)'                         => [ 'Motorola', 'moto e (XT2052DL)' ],
@@ -30230,18 +29511,13 @@ DeviceModels::$ANDROID_MODELS = [
     'Moto X Play'                               => [ 'Motorola', 'Moto X Play' ],
     'moto z3'                                   => [ 'Motorola', 'Moto Z(3)' ],
     'moto[SPACE]g(50)'                          => [ 'Motorola', 'moto g51' ],
-    'penangf'                                   => [ 'Motorola', 'moto g13' ],
     'rolaTV'                                    => [ 'Motorola', 'MotorolaTV', DeviceType::TELEVISION ],
     'SabahLite'                                 => [ 'Motorola', 'moto e13' ],
     'Smart FHD TV'                              => [ 'Motorola', 'Smart FHD TV', DeviceType::TELEVISION ],
     'ThinkPhone 25 by motorola'                 => [ 'Motorola', 'ThinkPhone 25 by motorola' ],
     'ThinkPhone by motorola'                    => [ 'Motorola', 'ThinkPhone by Motorola' ],
-    'Titanium'                                  => [ 'Motorola', 'Opus One' ],
     'titan niibr ds'                            => [ 'Motorola', 'Moto G (2nd Gen)' ],
-    'titan retbr dstv'                          => [ 'Motorola', 'Moto G (2nd Gen)' ],
     'TV FF'                                     => [ 'Motorola', 'TV FF', DeviceType::TELEVISION ],
-    'umts'                                      => [ 'Motorola', 'Droid' ],
-    'unknown'                                   => [ 'Motorola', 'Defy' ],
     'XT0000'                                    => [ 'Motorola', 'Moto E (2nd Gen)' ],
     'XT937C'                                    => [ 'Motorola', 'Moto G (1st Gen)' ],
     'XT1754'                                    => [ 'Motorola', 'Moto C' ],
@@ -30299,9 +29575,8 @@ DeviceModels::$ANDROID_MODELS = [
     'MSLB-MKZ920'                               => [ 'Motorola Solutions', 'MOTOTRBO ION' ],
     'MSLB-MKZ920ti'                             => [ 'Motorola Solutions', 'MOTOTRBO ION' ],
 
-    'BOSS Touch'                                => [ 'Movado', 'Boss Touch / TH 24/7 YOU' ],
-    'Movado Connect 2'                          => [ 'Movado', 'Connect 2.0' ],
-    'Stargazer'                                 => [ 'Movado', 'Connect' ],
+    'BOSS Touch'                                => [ 'Movado', 'Boss Touch / TH 24/7 YOU', DeviceType::WATCH ],
+    'Movado Connect 2'                          => [ 'Movado', 'Connect 2.0', DeviceType::WATCH ],
 
     'LX50'                                      => [ 'Moveby', 'LINNEX' ],
 
@@ -30309,7 +29584,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'L452'                                      => [ 'Moviltelco Trade', 'mtt L452' ],
 
-    'Jappy Kids'                                => [ 'Movistar', 'Jappy Kids' ],
     'VIP5242A'                                  => [ 'Movistar', 'Telefonica ATV', DeviceType::TELEVISION ],
 
     'T2310'                                     => [ 'Moxee Technologies', 'Moxee T2310' ],
@@ -30317,7 +29591,7 @@ DeviceModels::$ANDROID_MODELS = [
     'P50-EEA'                                   => [ 'MOXNICE', 'P50' ],
     'P50-ROW'                                   => [ 'MOXNICE', 'P50' ],
 
-    'TU10MK1'                                   => [ 'MozaTab', 'MTN E1' ],
+    'TU10MK1'                                   => [ 'MozaTab', 'MTN E1', DeviceType::TABLET ],
 
     'MPDC1006'                                  => [ 'Mpman', 'MPDC1006' ],
     'MPQC 9'                                    => [ 'Mpman', 'MPQC 9' ],
@@ -30328,7 +29602,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'e Smarter'                                 => [ 'MPORT', 'IFPD' ],
 
-    'Google Monitor'                            => [ 'MSI', 'Google Monitor' ],
     'MS-5575'                                   => [ 'MSI', 'MS-5575' ],
     'MS-NDB2'                                   => [ 'MSI', 'Summit13AI' ],
     'MS-NDB3'                                   => [ 'MSI', 'MS-NDB3' ],
@@ -30359,7 +29632,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Monex4KAndroidTV'                          => [ 'MTC', 'Monex', DeviceType::TELEVISION ],
     'Olive 2K Android TV'                       => [ 'MTC', 'Olive', DeviceType::TELEVISION ],
     'Olive 4K Android TV'                       => [ 'MTC', 'Olive', DeviceType::TELEVISION ],
-    'Osmartphona'                               => [ 'MTC', 'Osmartphona' ],
     'Osmartphona Tablet'                        => [ 'MTC', 'Osmartphona Tablet', DeviceType::TABLET ],
     'Posfic 4K Android TV'                      => [ 'MTC', 'Posfic 4K Android TV', DeviceType::TELEVISION ],
     'S2000-Z0C11'                               => [ 'MTC', 'chile' ],
@@ -30408,7 +29680,7 @@ DeviceModels::$ANDROID_MODELS = [
     'M7s Dual ML03'                             => [ 'Multilaser', 'M7s Dual Core' ],
     'M7S Go'                                    => [ 'Multilaser', 'M7S Go' ],
     'M7sLite'                                   => [ 'Multilaser', 'M7sLite' ],
-    'M7S PLUS KIDPAD'                           => [ 'Multilaser', 'M7S PLUS' ],
+    'M7S PLUS KIDPAD'                           => [ 'Multilaser', 'M7S PLUS', DeviceType::TABLET ],
     'M7S PLUS PRINCESAS'                        => [ 'Multilaser', 'M7S PLUS' ],
     'M7SQC Plus'                                => [ 'Multilaser', 'M7SQC Plus' ],
     'M8 4G'                                     => [ 'Multilaser', 'M8 4G' ],
@@ -30455,7 +29727,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ML GW0C M10 4G'                            => [ 'Multilaser', 'ML GW0C M10 4G' ],
     'MLX8'                                      => [ 'Multilaser', 'MLX8' ],
     'MLX8 4G'                                   => [ 'Multilaser', 'MLX8 4G' ],
-    'MS6'                                       => [ 'Multilaser', 'Ms6' ],
     'MS40G'                                     => [ 'Multilaser', 'MS40G' ],
     'MS40G VIVO'                                => [ 'Multilaser', 'MS40G VIVO' ],
     'MS40S'                                     => [ 'Multilaser', 'MS40s' ],
@@ -30522,7 +29793,6 @@ DeviceModels::$ANDROID_MODELS = [
     'COMEK Tab K10'                             => [ 'MYCOM', 'COMEK Tab K', DeviceType::TABLET ],
     'COMEK Tab K20'                             => [ 'MYCOM', 'COMEK Tab K2', DeviceType::TABLET ],
 
-    'Bolt'                                      => [ 'MyPhone', 'HAMMER BOLT' ],
     'brown 1'                                   => [ 'MyPhone', 'brown 1' ],
     'CityXL'                                    => [ 'MyPhone', 'CITY XL' ],
     'FUN 18x9'                                  => [ 'MyPhone', 'Fun 18x9' ],
@@ -30538,13 +29808,9 @@ DeviceModels::$ANDROID_MODELS = [
     'MY802'                                     => [ 'MyPhone', 'myA2' ],
     'MY803'                                     => [ 'MyPhone', 'myA3' ],
     'MY805'                                     => [ 'MyPhone', 'myA5' ],
-    'MY806'                                     => [ 'MyPhone', 'myA6 DTV' ],
     'MY807'                                     => [ 'MyPhone', 'myX1' ],
     'myA1 Lite'                                 => [ 'MyPhone', 'myA1 Lite' ],
     'myA1 Plus'                                 => [ 'MyPhone', 'myA1 Plus' ],
-    'myA7 DTV'                                  => [ 'MyPhone', 'myA7 DTV' ],
-    'myA8 DTV'                                  => [ 'MyPhone', 'myA8 DTV' ],
-    'myA9 DTV'                                  => [ 'MyPhone', 'myA9 DTV' ],
     'myA10'                                     => [ 'MyPhone', 'myA10' ],
     'MYA11'                                     => [ 'MyPhone', 'myA11' ],
     'myA11i'                                    => [ 'MyPhone', 'myA11i' ],
@@ -30562,24 +29828,6 @@ DeviceModels::$ANDROID_MODELS = [
     'myPhone Fun 7'                             => [ 'MyPhone', 'FUN7 LTE' ],
     'myPhone Fun 8'                             => [ 'MyPhone', 'Fun 8' ],
     'myPhone FUN 18x9 EEA'                      => [ 'MyPhone', 'FUN 18x9' ],
-    'MyPhone my28S DTV'                         => [ 'MyPhone', 'my28S DTV' ],
-    'MyPhone my71 DTV'                          => [ 'MyPhone', 'my71 DTV' ],
-    'MyPhone my72 DTV'                          => [ 'MyPhone', 'my72 DTV' ],
-    'MyPhone my73 DTV'                          => [ 'MyPhone', 'my73 DTV' ],
-    'MyPhone my75 DTV'                          => [ 'MyPhone', 'my75 DTV' ],
-    'MyPhone my76 DTV'                          => [ 'MyPhone', 'my76 DTV' ],
-    'MyPhone my77 DTV'                          => [ 'MyPhone', 'my77 DTV' ],
-    'MyPhone my81 DTV'                          => [ 'MyPhone', 'my81 DTV' ],
-    'MyPhone my85 DTV'                          => [ 'MyPhone', 'my85 DTV' ],
-    'MyPhone my86 DTV'                          => [ 'MyPhone', 'my86 DTV' ],
-    'MyPhone my87 DTV'                          => [ 'MyPhone', 'my87 DTV' ],
-    'MyPhone my88 DTV'                          => [ 'MyPhone', 'my88 DTV' ],
-    'MyPhone my89 DTV'                          => [ 'MyPhone', 'my89 DTV' ],
-    'MyPhone my91 DTV'                          => [ 'MyPhone', 'my91 DTV' ],
-    'MyPhone my92 DTV'                          => [ 'MyPhone', 'my92 DTV' ],
-    'MyPhone my93 DTV'                          => [ 'MyPhone', 'my93 DTV' ],
-    'MyPhone my95 DTV'                          => [ 'MyPhone', 'my95 DTV' ],
-    'MyPhone my96 DTV'                          => [ 'MyPhone', 'my96 DTV' ],
     'myphone N23 5G'                            => [ 'MyPhone', 'N23 5G' ],
     'myPhone N23 Plus'                          => [ 'MyPhone', 'N23 Plus' ],
     'myPhone N23 Plus 5G'                       => [ 'MyPhone', 'N23 Plus 5G' ],
@@ -30587,9 +29835,6 @@ DeviceModels::$ANDROID_MODELS = [
     'myPhone Pocket 18x9'                       => [ 'MyPhone', 'Pocket 18X9' ],
     'myPhone Prime 5'                           => [ 'MyPhone', 'Prime 5' ],
     'myPhone Q-Smart III'                       => [ 'MyPhone', 'Q-Smart III' ],
-    'myT3 DTV'                                  => [ 'MyPhone', 'myT3 DTV' ],
-    'myT5 DTV'                                  => [ 'MyPhone', 'myT5 DTV' ],
-    'myT6 DTV'                                  => [ 'MyPhone', 'myT6 DTV' ],
     'myT6S'                                     => [ 'MyPhone', 'myT6S' ],
     'myT8'                                      => [ 'MyPhone', 'myT8' ],
     'myT8S'                                     => [ 'MyPhone', 'myT8S' ],
@@ -30622,21 +29867,14 @@ DeviceModels::$ANDROID_MODELS = [
 
     'C-Smart Glam'                              => [ 'MyPhone (PL)', 'myPhone C-Smart Glam' ],
     'C-Smart IIIS'                              => [ 'MyPhone (PL)', 'myPhone C-Smart IIIS' ],
-    'City'                                      => [ 'MyPhone (PL)', 'myPhone City' ],
     'FUN5'                                      => [ 'MyPhone (PL)', 'myPhone Fun 5' ],
     'LUNA II'                                   => [ 'MyPhone (PL)', 'myPhone Luna II' ],
-    'MAGNUS'                                    => [ 'MyPhone (PL)', 'myPhone MAGNUS' ],
     'myPhone Fun LTE'                           => [ 'MyPhone (PL)', 'Fun LTE' ],
     'myPhone Pocket Pro'                        => [ 'MyPhone (PL)', 'Pocket Pro' ],
     'Prime 2'                                   => [ 'MyPhone (PL)', 'myPhone Prime 2' ],
     'Q-Smart Elite'                             => [ 'MyPhone (PL)', 'myPhone Q-Smart Elite' ],
     'Q-Smart Plus'                              => [ 'MyPhone (PL)', 'myPhone Q-Smart Plus' ],
     'Q Smart BE'                                => [ 'MyPhone (PL)', 'myPhone' ],
-
-    '3G'                                        => [ 'Myria', '3G MY8300' ],
-    '4G'                                        => [ 'Myria', '4G MY8303' ],
-    'Cozy'                                      => [ 'Myria', 'Cozy MY8302' ],
-    'Giant'                                     => [ 'Myria', 'Giant MY8304' ],
 
     'Npad Y1'                                   => [ 'N-one', 'NpadY', DeviceType::TABLET ],
     'TAB011'                                    => [ 'N-one', 'Npad mini', DeviceType::TABLET ],
@@ -30659,9 +29897,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'D455'                                      => [ 'Navon', 'D455' ],
     'D504'                                      => [ 'Navon', 'D504' ],
-    'IQ7'                                       => [ 'Navon', 'IQ7' ],
     'iQ7 2018'                                  => [ 'Navon', 'iQ7 2018' ],
-    'IQ8'                                       => [ 'Navon', 'IQ8 2021' ],
     'M505 4G'                                   => [ 'Navon', 'M505' ],
     'NAVON F552'                                => [ 'Navon', 'F552' ],
     'Navon Infinity'                            => [ 'Navon', 'Infinity' ],
@@ -30675,7 +29911,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Predator 3G'                               => [ 'Navon', 'Predator 3G' ],
     'Predator 10'                               => [ 'Navon', 'Predator 10' ],
     'Pure Micro'                                => [ 'Navon', 'Pure Micro' ],
-    'Spirit'                                    => [ 'Navon', 'Spirit' ],
     'Spirit Plus'                               => [ 'Navon', 'Spirit Plus' ],
     'Superme Max'                               => [ 'Navon', 'Superme Max' ],
     'Supreme Chief'                             => [ 'Navon', 'Supreme Chief' ],
@@ -30690,8 +29925,6 @@ DeviceModels::$ANDROID_MODELS = [
     'T452'                                      => [ 'Navon', 'T452' ],
     'T503'                                      => [ 'Navon', 'T503' ],
     'Vision Tab 7'                              => [ 'Navon', 'Vision Tab 7', DeviceType::TABLET ],
-
-    'NV8'                                       => [ 'Ncredible', 'NV8-HD' ],
 
     'D2151'                                     => [ 'Nebula', 'X1 Pro' ],
     'D2325'                                     => [ 'Nebula', 'Mars 2 V2' ],
@@ -30747,7 +29980,7 @@ DeviceModels::$ANDROID_MODELS = [
     'GF215-REY'                                 => [ 'NEO', 'GF215-REY' ],
     'Neo-Tab-T606-Plus'                         => [ 'NEO', 'Tab-T606-Plus', DeviceType::TABLET ],
 
-    'AD115 EEA'                                 => [ 'NEOPAD', 'AD115' ],
+    'AD115 EEA'                                 => [ 'NEOPAD', 'AD115', DeviceType::TABLET ],
 
     'KT1007 EEA'                                => [ 'Neoregent', 'KT1007' ],
 
@@ -30756,7 +29989,6 @@ DeviceModels::$ANDROID_MODELS = [
     'N810 i7'                                   => [ 'NESO', 'N810 i7' ],
 
     'NM-NETPAD7'                                => [ 'Netmak', 'NETPAD7', DeviceType::TABLET ],
-    'SMART KIDS A10'                            => [ 'Netmak', 'NM VISION' ],
 
     'NB RunIQ'                                  => [ 'New Balance', 'Run IQ' ],
 
@@ -30768,15 +30000,12 @@ DeviceModels::$ANDROID_MODELS = [
     '24ZPro'                                    => [ 'Newline', 'Z Pro Series' ],
 
     'NB 65P1D WW X'                             => [ 'NEWORK', 'NewBoard' ],
-    'NB XXE1D AM W'                             => [ 'NEWORK', 'Interactive Smart Display' ],
     'NB XXPXX XX X'                             => [ 'NEWORK', 'NewBoard' ],
 
     'NXLPAD1'                                   => [ 'NEXAL', 'Pad', DeviceType::TABLET ],
 
     'P300 mini'                                 => [ 'NEXGO', 'P300' ],
     'P300 Pro'                                  => [ 'NEXGO', 'P300' ],
-
-    'N3'                                        => [ 'Next Learning', 'Nexttab N3', DeviceType::TABLET ],
 
     'NBCGGP01'                                  => [ 'Nextbase', 'GoPlayer' ],
 
@@ -30796,8 +30025,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'N380'                                      => [ 'Nexvoo', 'NexFone N380' ],
     'N380 EEA'                                  => [ 'Nexvoo', 'NexFone N380' ],
-
-    'NXW GB86 13UP'                             => [ 'NEXWIN', 'interactive flat panel display' ],
 
     'E407'                                      => [ 'NGM', 'E407' ],
     'E450'                                      => [ 'NGM', 'Youcolor E450' ],
@@ -30828,12 +30055,6 @@ DeviceModels::$ANDROID_MODELS = [
     '4K Smart GMTV'                             => [ 'Noblex', '4K Smart GMTV', DeviceType::TELEVISION ],
     'A50UNS'                                    => [ 'Noblex', 'A50' ],
     'A60UNS'                                    => [ 'Noblex', 'A60' ],
-    'B30'                                       => [ 'Noblex', 'B30' ],
-    'LILYPAD'                                   => [ 'Noblex', 'LILYPAD', DeviceType::TABLET ],
-    'MXCORE'                                    => [ 'Noblex', 'TN11A6128' ],
-    'N52'                                       => [ 'Noblex', 'N52' ],
-    'N54'                                       => [ 'Noblex', 'N54' ],
-    'N62'                                       => [ 'Noblex', 'N62' ],
     'N503'                                      => [ 'Noblex', 'Go Urban' ],
     'N504'                                      => [ 'Noblex', 'Go Street' ],
     'N551'                                      => [ 'Noblex', 'Go Action' ],
@@ -30850,19 +30071,15 @@ DeviceModels::$ANDROID_MODELS = [
     'T7A6N'                                     => [ 'Noblex', 'T7A6N' ],
     'TN11A6128'                                 => [ 'Noblex', 'TN11A6128' ],
 
-    'NOGAPAD101GHD'                             => [ 'NOGA', 'NOGA101GHD' ],
+    'NOGAPAD101GHD'                             => [ 'NOGA', 'NOGA101GHD', DeviceType::TABLET ],
 
-    'Cable'                                     => [ 'Nokia', '1.4' ],
-    'Cypher'                                    => [ 'Nokia', 'C02' ],
     'DVN2KA01'                                  => [ 'Nokia', 'DVN2KA01' ],
-    'Hope'                                      => [ 'Nokia', 'C21 Plus' ],
     'N150DL'                                    => [ 'Nokia', 'G100' ],
     'N151DL'                                    => [ 'Nokia', 'C200' ],
     'N152DL'                                    => [ 'Nokia', 'C100' ],
     'N155DL'                                    => [ 'Nokia', 'C300' ],
     'N156DL'                                    => [ 'Nokia', 'C110' ],
     'N1374DL'                                   => [ 'Nokia', 'G300' ],
-    'Nebula'                                    => [ 'Nokia', 'C2' ],
     'Nokia 1.3'                                 => [ 'Nokia', '1.3' ],
     'Nokia 1.4'                                 => [ 'Nokia', '1.4' ],
     'Nokia 2 V'                                 => [ 'Nokia', '2 V' ],
@@ -30919,9 +30136,9 @@ DeviceModels::$ANDROID_MODELS = [
     'Nokia G100'                                => [ 'Nokia', 'G100' ],
     'Nokia G310 5G'                             => [ 'Nokia', 'G310 5G' ],
     'Nokia G400 5G'                             => [ 'Nokia', 'G400 5G' ],
-    'Nokia Streaming Box 8000'                  => [ 'Nokia', 'Steaming Box 8000' ],
-    'Nokia Streaming Box 8010'                  => [ 'Nokia', 'Streaming Box 8010' ],
-    'Nokia Streaming Stick 800'                 => [ 'Nokia', 'Streaming Stick 800' ],
+    'Nokia Streaming Box 8000'                  => [ 'Nokia', 'Steaming Box 8000', DeviceType::TELEVISION ],
+    'Nokia Streaming Box 8010'                  => [ 'Nokia', 'Streaming Box 8010', DeviceType::TELEVISION ],
+    'Nokia Streaming Stick 800'                 => [ 'Nokia', 'Streaming Stick 800', DeviceType::TELEVISION ],
     'Nokia T10'                                 => [ 'Nokia', 'T10' ],
     'Nokia T20'                                 => [ 'Nokia', 'T20' ],
     'Nokia T21'                                 => [ 'Nokia', 'T21' ],
@@ -30957,8 +30174,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'NX21EE'                                    => [ 'Nordalp', 'X21-Pro' ],
 
-    'NB55'                                      => [ 'Noryox', 'Handheld POS' ],
-
     'A001T'                                     => [ 'Nothing', 'Phone (3a) Lite' ],
     'A009P'                                     => [ 'Nothing', 'Phone (4b)' ],
     'A024'                                      => [ 'Nothing', 'Phone (3)' ],
@@ -30977,7 +30192,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'EmkoBoard'                                 => [ 'nova6', 'Nova 6' ],
 
-    'NOVAT-10'                                  => [ 'NOVATAB', 'T10' ],
+    'NOVAT-10'                                  => [ 'NOVATAB', 'T10', DeviceType::TABLET ],
 
     'Now TV Android TV 3103A'                   => [ 'NowTV', '3103A', DeviceType::TELEVISION ],
 
@@ -30991,8 +30206,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'A6L-C'                                     => [ 'NUU', 'A6L-C' ],
     'A6L-G'                                     => [ 'NUU', 'A6L-G' ],
-    'N4L'                                       => [ 'NUU', 'N4L' ],
-    'N5L'                                       => [ 'NUU', 'N5L' ],
     'N5001L'                                    => [ 'NUU', 'A4L' ],
     'N5002L'                                    => [ 'NUU', 'A7L' ],
     'N5002W'                                    => [ 'NUU', 'A7' ],
@@ -31049,28 +30262,14 @@ DeviceModels::$ANDROID_MODELS = [
     'T1001L'                                    => [ 'NUU', 'Tab 10', DeviceType::TABLET ],
     'T1005L'                                    => [ 'NUU', 'Tab 10 Plus', DeviceType::TABLET ],
     'T1016X'                                    => [ 'NUU', 'Tab 10A 5G', DeviceType::TABLET ],
-    'X4'                                        => [ 'NUU', 'X4' ],
 
-    'WEBPAD1002'                                => [ 'Nuvision', 'TM1088' ],
+    'WEBPAD1002'                                => [ 'Nuvision', 'TM1088', DeviceType::TABLET ],
 
-    'ARGON'                                     => [ 'NYX Mobile', 'ARGON' ],
-    'B1'                                        => [ 'NYX Mobile', 'B1' ],
-    'BLiNK'                                     => [ 'NYX Mobile', 'BLINK' ],
-    'Cobalt'                                    => [ 'NYX Mobile', 'Cobalt' ],
-    'FIT'                                       => [ 'NYX Mobile', 'FIT' ],
-    'GLAM'                                      => [ 'NYX Mobile', 'GLAM' ],
     'GO-X'                                      => [ 'NYX Mobile', 'GO-X' ],
-    'KiN'                                       => [ 'NYX Mobile', 'KiN' ],
-    'NICKEL'                                    => [ 'NYX Mobile', 'NICKEL' ],
-    'NOBA'                                      => [ 'NYX Mobile', 'NOBA' ],
     'NYX A1'                                    => [ 'NYX Mobile', 'A1' ],
     'NYX HIT'                                   => [ 'NYX Mobile', 'HIT' ],
     'NYX SHADE'                                 => [ 'NYX Mobile', 'SHADE' ],
-    'Rex'                                       => [ 'NYX Mobile', 'REX' ],
-    'SEVEN'                                     => [ 'NYX Mobile', 'SEVEN' ],
     'TQ14'                                      => [ 'NYX Mobile', 'TQ14' ],
-    'UMBRA'                                     => [ 'NYX Mobile', 'UMBRA' ],
-    'WIDE'                                      => [ 'NYX Mobile', 'WIDE' ],
 
     'KSTB7268'                                  => [ 'O2 (O2 Slovakia)', 'KPP STB' ],
 
@@ -31091,8 +30290,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Minions3'                                  => [ 'OBE(CN)', 'Minisons3' ],
 
     'SJ1-5'                                     => [ 'Obi', 'OBJ SJ1.5' ],
-
-    'Xiphos(R)TMD'                              => [ 'Oceusnetworks', 'Xiphos®TMD' ],
 
     'A10 EEA'                                   => [ 'Odea', 'A10' ],
     'A10 ROW'                                   => [ 'Odea', 'A10' ],
@@ -31119,19 +30316,14 @@ DeviceModels::$ANDROID_MODELS = [
 
     'FP290101'                                  => [ 'Okin', 'Tablet FP', DeviceType::TABLET ],
 
-    'IFP'                                       => [ 'OKView', 'IFP86A1' ],
-
     'Q101 EEA'                                  => [ 'OLAX', 'Q101' ],
 
-    'CT3'                                       => [ 'Olive Oil', 'OliveOil Model 3' ],
     'Octopus A83 CT4'                           => [ 'Olive Oil', 'CT4' ],
     'Olive 4K UHDTV'                            => [ 'Olive Oil', 'Olive', DeviceType::TELEVISION ],
 
     'FORM300'                                   => [ 'Olivetti', 'FORM300' ],
 
     'OLYMPIA Neo Mini+'                         => [ 'Olympia', 'Smartphone2' ],
-
-    'HANJI'                                     => [ 'OMAX', 'IFPD' ],
 
     'O1 Icon'                                   => [ 'OMIX', 'X2033' ],
     'O1 Neo'                                    => [ 'OMIX', 'X2032' ],
@@ -31141,7 +30333,6 @@ DeviceModels::$ANDROID_MODELS = [
     'BE2015'                                    => [ 'OnePlus', 'Nord N100' ],
     'BE2025'                                    => [ 'OnePlus', 'Nord N10 5G' ],
     'BE2028'                                    => [ 'OnePlus', 'Nord N10 5G' ],
-    'C00'                                       => [ 'OnePlus', 'C00' ],
     'CPH2381'                                   => [ 'OnePlus', 'Nord CE 2 Lite 5G' ],
     'CPH2399'                                   => [ 'OnePlus', 'Nord 2T 5G' ],
     'CPH2401'                                   => [ 'OnePlus', 'Nord 2T 5G' ],
@@ -31201,10 +30392,8 @@ DeviceModels::$ANDROID_MODELS = [
     'CPH2955'                                   => [ 'OnePlus', 'N6' ],
     'CPH2971'                                   => [ 'OnePlus', 'N6x' ],
     'CPH2993'                                   => [ 'OnePlus', 'N6 Lite' ],
-    'D00'                                       => [ 'OnePlus', 'D00' ],
     'DE2117'                                    => [ 'OnePlus', 'Nord N200 5G' ],
     'DE2118'                                    => [ 'OnePlus', 'Nord N200 5G' ],
-    'E00'                                       => [ 'OnePlus', 'E00' ],
     'GM1920'                                    => [ 'OnePlus', '7 Pro 5G' ],
     'GM1925'                                    => [ 'OnePlus', '7 Pro' ],
     'GN2200'                                    => [ 'OnePlus', 'Nord N20 5G' ],
@@ -31286,8 +30475,6 @@ DeviceModels::$ANDROID_MODELS = [
     'DP-X1A'                                    => [ 'Onkyo', 'DP-X1A' ],
 
     '36018343'                                  => [ 'onn.', 'onn13Pro' ],
-    '36018344'                                  => [ 'onn.', 'onn8Kids' ],
-    '36018345'                                  => [ 'onn.', 'onn11Kids' ],
     '100110603'                                 => [ 'onn.', '10.4“ Tablet Pro', DeviceType::TABLET ],
     '100135923'                                 => [ 'onn.', 'Tablet Gen 4', DeviceType::TABLET ],
     '100135925'                                 => [ 'onn.', 'Tablet Gen 4', DeviceType::TABLET ],
@@ -31314,7 +30501,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A002OP'                                    => [ 'Oppo', 'Reno3 A' ],
     'A11f'                                      => [ 'Oppo', 'A11f' ],
     'A11t'                                      => [ 'Oppo', 'A11t' ],
-    'A33'                                       => [ 'Oppo', 'A33' ],
     'A33t'                                      => [ 'Oppo', 'A33t' ],
     'A51kc'                                     => [ 'Oppo', 'A51kc' ],
     'A53f'                                      => [ 'Oppo', 'A53f' ],
@@ -31522,8 +30708,6 @@ DeviceModels::$ANDROID_MODELS = [
     'CPH3669'                                   => [ 'Oppo', 'A60' ],
     'CPH21859'                                  => [ 'Oppo', 'CPH2185' ],
     'Lava A51'                                  => [ 'Oppo', 'A51' ],
-    'N1T'                                       => [ 'Oppo', 'N1T' ],
-    'N1W'                                       => [ 'Oppo', 'N1W' ],
     'OPD2101'                                   => [ 'Oppo', 'Pad', DeviceType::TABLET ],
     'OPD2102'                                   => [ 'Oppo', 'Pad Air', DeviceType::TABLET ],
     'OPD2102A'                                  => [ 'Oppo', 'OPD2102A' ],
@@ -31765,22 +30949,13 @@ DeviceModels::$ANDROID_MODELS = [
     'PYE110'                                    => [ 'Oppo', 'A7 Pro 5G' ],
     'PYE130'                                    => [ 'Oppo', 'K15s' ],
     'PYK110'                                    => [ 'Oppo', 'Reno17' ],
-    'R7'                                        => [ 'Oppo', 'R7' ],
-    'R7c'                                       => [ 'Oppo', 'R7c' ],
-    'R7g'                                       => [ 'Oppo', 'R7g' ],
     'R7kc'                                      => [ 'Oppo', 'R7kc' ],
     'R7kt'                                      => [ 'Oppo', 'R7kt' ],
     'R7Plust'                                   => [ 'Oppo', 'R7Plust' ],
-    'R7s'                                       => [ 'Oppo', 'R7s' ],
     'R7sm'                                      => [ 'Oppo', 'R7sm' ],
     'R7st'                                      => [ 'Oppo', 'R7st' ],
     'R820'                                      => [ 'Oppo', 'R820' ],
-    'U3'                                        => [ 'Oppo', 'U3' ],
     'X9009fw'                                   => [ 'Oppo', 'X9009fw' ],
-
-    'ACONZZ'                                    => [ 'Optoma', 'OPS200' ],
-    'SXXHRK'                                    => [ 'Optoma', '3XX4RK' ],
-    'SXXSRK'                                    => [ 'Optoma', 'IFP3Gen3' ],
 
     'Dive 50 Dual'                              => [ 'Orange', 'Dive 50 Dual' ],
     'DV8555'                                    => [ 'Orange', 'DV8555' ],
@@ -31831,7 +31006,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Orange V652L'                              => [ 'Orange', 'V652L' ],
     'Race 1'                                    => [ 'Orange', 'Race 1' ],
     'Rise50'                                    => [ 'Orange', 'Rise 50' ],
-    'Video Soundbox'                            => [ 'Orange', 'Video Soundbox' ],
 
     'Orange PL DIW377'                          => [ 'Orange Polska', 'opl cherryV2' ],
 
@@ -31877,7 +31051,6 @@ DeviceModels::$ANDROID_MODELS = [
     'C12 Plus'                                  => [ 'Oukitel', 'C12 Plus' ],
     'C12 Pro'                                   => [ 'Oukitel', 'C12 Pro' ],
     'C13 Pro'                                   => [ 'Oukitel', 'C13 Pro' ],
-    'C16'                                       => [ 'Oukitel', 'C16' ],
     'C16 Pro'                                   => [ 'Oukitel', 'C16 Pro' ],
     'C17 Mini'                                  => [ 'Oukitel', 'C17 Mini go' ],
     'C17 Plus'                                  => [ 'Oukitel', 'C17 Plus' ],
@@ -31886,64 +31059,36 @@ DeviceModels::$ANDROID_MODELS = [
     'C18 Pro'                                   => [ 'Oukitel', 'C18 Pro' ],
     'C18 Pro Max'                               => [ 'Oukitel', 'C18 Pro Max' ],
     'C18 Ultra'                                 => [ 'Oukitel', 'C18 Ultra' ],
-    'C19'                                       => [ 'Oukitel', 'C19' ],
     'C19 Pro'                                   => [ 'Oukitel', 'C19 Pro' ],
-    'C21'                                       => [ 'Oukitel', 'C21' ],
     'C21 Plus'                                  => [ 'Oukitel', 'C21 Plus' ],
-    'C22'                                       => [ 'Oukitel', 'C22' ],
     'C23 Pro'                                   => [ 'Oukitel', 'C23 Pro' ],
-    'C25'                                       => [ 'Oukitel', 'C25' ],
-    'C26'                                       => [ 'Oukitel', 'C26' ],
     'C26 Mini'                                  => [ 'Oukitel', 'C26 Mini go' ],
     'C27 Pro'                                   => [ 'Oukitel', 'C27 Pro' ],
-    'C31'                                       => [ 'Oukitel', 'C31' ],
     'C31 Pro'                                   => [ 'Oukitel', 'C31 Pro' ],
-    'C32'                                       => [ 'Oukitel', 'C32' ],
     'C32 Pro'                                   => [ 'Oukitel', 'C32 Pro' ],
-    'C33'                                       => [ 'Oukitel', 'C33' ],
-    'C35'                                       => [ 'Oukitel', 'C35' ],
-    'C36'                                       => [ 'Oukitel', 'C36' ],
     'C 38'                                      => [ 'Oukitel', 'C38' ],
-    'C50'                                       => [ 'Oukitel', 'C50' ],
-    'C51'                                       => [ 'Oukitel', 'C51' ],
     'C57 Pro'                                   => [ 'Oukitel', 'C57 Pro' ],
     'C57 S'                                     => [ 'Oukitel', 'C57 S' ],
     'C58 Pro'                                   => [ 'Oukitel', 'C58 Pro' ],
-    'C59'                                       => [ 'Oukitel', 'C59' ],
     'C59 Pro'                                   => [ 'Oukitel', 'C59 Pro' ],
-    'C60'                                       => [ 'Oukitel', 'C60' ],
     'C60 Pro'                                   => [ 'Oukitel', 'C60 Pro' ],
-    'C61'                                       => [ 'Oukitel', 'C61' ],
     'C61 CDMA'                                  => [ 'Oukitel', 'C61 Plus' ],
     'C61 Pro'                                   => [ 'Oukitel', 'C61 Pro' ],
-    'C62'                                       => [ 'Oukitel', 'C62' ],
     'C62 CDMA'                                  => [ 'Oukitel', 'C62 CDMA' ],
     'C62 Pro'                                   => [ 'Oukitel', 'C62 Pro' ],
-    'C63'                                       => [ 'Oukitel', 'C63' ],
     'C63 Pro'                                   => [ 'Oukitel', 'C63 Pro' ],
     'C65 Pro'                                   => [ 'Oukitel', 'C65 Pro' ],
-    'C66'                                       => [ 'Oukitel', 'C66' ],
-    'C67'                                       => [ 'Oukitel', 'C67' ],
     'C67 CDMA'                                  => [ 'Oukitel', 'C67 CDMA' ],
-    'C68'                                       => [ 'Oukitel', 'C68' ],
     'C68 Plus'                                  => [ 'Oukitel', 'C68 Plus' ],
-    'C69'                                       => [ 'Oukitel', 'C69' ],
     'C69 Pro'                                   => [ 'Oukitel', 'C69 Pro' ],
-    'C71'                                       => [ 'Oukitel', 'C71' ],
     'C71 Pro'                                   => [ 'Oukitel', 'C71 Pro' ],
-    'C72'                                       => [ 'Oukitel', 'C72' ],
     'C72 Pro'                                   => [ 'Oukitel', 'C72 Pro' ],
-    'C90'                                       => [ 'Oukitel', 'C90' ],
     'C90 Pro'                                   => [ 'Oukitel', 'C90 Pro' ],
     'G1 S'                                      => [ 'Oukitel', 'G1 S' ],
     'IHTPRO64'                                  => [ 'Oukitel', 'OT8' ],
-    'Industry'                                  => [ 'Oukitel', 'Industry' ],
     'K3 Pro'                                    => [ 'Oukitel', 'K3 Pro' ],
-    'K5'                                        => [ 'Oukitel', 'K5' ],
-    'K6'                                        => [ 'Oukitel', 'K6' ],
     'K7 Power'                                  => [ 'Oukitel', 'K7 Power' ],
     'K7 Pro'                                    => [ 'Oukitel', 'K7 Pro' ],
-    'K9'                                        => [ 'Oukitel', 'K9' ],
     'K9 Pro'                                    => [ 'Oukitel', 'K9 Pro' ],
     'K13 Pro'                                   => [ 'Oukitel', 'K13 Pro' ],
     'K15 Plus'                                  => [ 'Oukitel', 'K15 Plus' ],
@@ -31957,16 +31102,9 @@ DeviceModels::$ANDROID_MODELS = [
     'OKC8 4G'                                   => [ 'Oukitel', 'OKC8 4G' ],
     'OKT1'                                      => [ 'Oukitel', 'OKT1' ],
     'OKT3'                                      => [ 'Oukitel', 'OKT3' ],
-    'OT5'                                       => [ 'Oukitel', 'OT5' ],
     'OT5 S'                                     => [ 'Oukitel', 'OT5 S' ],
-    'OT6'                                       => [ 'Oukitel', 'OT6' ],
     'OT6 Air'                                   => [ 'Oukitel', 'OT6 Air' ],
-    'OT6 Air Kids'                              => [ 'Oukitel', 'OT6 Air Kids' ],
-    'OT6 Kids'                                  => [ 'Oukitel', 'OT6' ],
     'OT6 Pro'                                   => [ 'Oukitel', 'OT6 Pro' ],
-    'OT7'                                       => [ 'Oukitel', 'OT7' ],
-    'OT8'                                       => [ 'Oukitel', 'OT8' ],
-    'OT9'                                       => [ 'Oukitel', 'OT9' ],
     'OT11'                                      => [ 'Oukitel', 'OT11' ],
     'OT12'                                      => [ 'Oukitel', 'OT12' ],
     'OT13'                                      => [ 'Oukitel', 'OT13 A16' ],
@@ -31982,15 +31120,9 @@ DeviceModels::$ANDROID_MODELS = [
     'OUKITEL G5'                                => [ 'Oukitel', 'G5' ],
     'P2 Plus'                                   => [ 'Oukitel', 'P2 Plus' ],
     'P2 Plus 5G'                                => [ 'Oukitel', 'P2 Plus 5G' ],
-    'RT1'                                       => [ 'Oukitel', 'RT1' ],
-    'RT2'                                       => [ 'Oukitel', 'RT2' ],
     'RT3 Plus'                                  => [ 'Oukitel', 'RT3 Plus' ],
     'RT3 Pro'                                   => [ 'Oukitel', 'RT3 Pro' ],
-    'RT5'                                       => [ 'Oukitel', 'RT5' ],
-    'RT6'                                       => [ 'Oukitel', 'RT6' ],
     'RT7 TITAN'                                 => [ 'Oukitel', 'RT7 TITAN' ],
-    'RT8'                                       => [ 'Oukitel', 'RT8' ],
-    'RT9'                                       => [ 'Oukitel', 'RT9' ],
     'RT10'                                      => [ 'Oukitel', 'RT10' ],
     'RT10 Pro'                                  => [ 'Oukitel', 'RT10 Pro' ],
     'RT11'                                      => [ 'Oukitel', 'RT11' ],
@@ -31998,21 +31130,10 @@ DeviceModels::$ANDROID_MODELS = [
     'U7 Plus'                                   => [ 'Oukitel', 'U7 Plus' ],
     'U11 Plus'                                  => [ 'Oukitel', 'U11 Plus' ],
     'U16 Max'                                   => [ 'Oukitel', 'U16 Max' ],
-    'U17'                                       => [ 'Oukitel', 'U17' ],
-    'U18'                                       => [ 'Oukitel', 'U18' ],
     'U20 Plus'                                  => [ 'Oukitel', 'U20 Plus' ],
-    'U22'                                       => [ 'Oukitel', 'U22' ],
-    'U23'                                       => [ 'Oukitel', 'U23' ],
-    'U25'                                       => [ 'Oukitel', 'U25' ],
     'U25 Pro'                                   => [ 'Oukitel', 'U25 Pro' ],
-    'WP1'                                       => [ 'Oukitel', 'WP1' ],
-    'WP2'                                       => [ 'Oukitel', 'WP2' ],
-    'WP5'                                       => [ 'Oukitel', 'WP5' ],
     'WP5 Pro'                                   => [ 'Oukitel', 'WP5 Pro' ],
-    'WP6'                                       => [ 'Oukitel', 'WP6' ],
-    'WP7'                                       => [ 'Oukitel', 'WP7' ],
     'WP8 Pro'                                   => [ 'Oukitel', 'WP8 Pro' ],
-    'WP9'                                       => [ 'Oukitel', 'WP9' ],
     'WP10'                                      => [ 'Oukitel', 'WP10' ],
     'WP12'                                      => [ 'Oukitel', 'WP12' ],
     'WP12 Pro'                                  => [ 'Oukitel', 'WP12 Pro' ],
@@ -32223,10 +31344,6 @@ DeviceModels::$ANDROID_MODELS = [
     'P-01K'                                     => [ 'Panasonic', 'P-01K' ],
     'P55 Max'                                   => [ 'Panasonic', 'P55 Max' ],
     'P55 Novo 4G'                               => [ 'Panasonic', 'P55 Novo' ],
-    'P66'                                       => [ 'Panasonic', 'P66' ],
-    'P71'                                       => [ 'Panasonic', 'P71' ],
-    'P88'                                       => [ 'Panasonic', 'P88' ],
-    'P91'                                       => [ 'Panasonic', 'P91' ],
     'P100'                                      => [ 'Panasonic', 'P100' ],
     'P101'                                      => [ 'Panasonic', 'P101' ],
     'Panasonic 2K TV'                           => [ 'Panasonic', '2K TV', DeviceType::TELEVISION ],
@@ -32261,7 +31378,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Panasonic UHD TV'                          => [ 'Panasonic', '2021 UHD Android TV', DeviceType::TELEVISION ],
     'POE-SMB400-PS1'                            => [ 'Panasonic', 'POE-SMB400-PS1' ],
     'RSE1708'                                   => [ 'Panasonic', 'RSE1708' ],
-    'SDU'                                       => [ 'Panasonic', 'SDU' ],
     'SKYWORTH 4K TV'                            => [ 'Panasonic', 'SKYWORTH 4K TV', DeviceType::TELEVISION ],
     'SKYWORTH 4K TV NF'                         => [ 'Panasonic', 'SKYWORTH 4K TV NF', DeviceType::TELEVISION ],
     'SMLK2A'                                    => [ 'Panasonic', 'SMLK2A' ],
@@ -32280,7 +31396,6 @@ DeviceModels::$ANDROID_MODELS = [
     'TH55DR600C'                                => [ 'Panasonic', 'TH-55DR600C' ],
     'TH 55DX700C'                               => [ 'Panasonic', 'TH-55DX700C' ],
     'TH 65DX400C'                               => [ 'Panasonic', 'TH-65DX400C' ],
-    'Theater'                                   => [ 'Panasonic', 'Theater12' ],
     'theaterv3'                                 => [ 'Panasonic', 'Theater v3' ],
     'Video Handset'                             => [ 'Panasonic', 'VHS v2' ],
     'VTSH v1'                                   => [ 'Panasonic', 'VTSH v1' ],
@@ -32313,7 +31428,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Pebble Quad'                               => [ 'Pebble Quad', 'PTPC01' ],
 
     'Chagall 10.1 WiFi'                         => [ 'Pegatron', 'chagall' ],
-    'E-Tab 4G'                                  => [ 'Pegatron', 'chagall' ],
+    'E-Tab 4G'                                  => [ 'Pegatron', 'chagall', DeviceType::TABLET ],
     'MaxiIQ'                                    => [ 'Pegatron', 'MaxiIQ' ],
 
     'AT11K'                                     => [ 'PEICHENG', 'AT11PROK' ],
@@ -32325,7 +31440,6 @@ DeviceModels::$ANDROID_MODELS = [
     'CP81'                                      => [ 'PEICHENG', 'CP81S PRO' ],
     'NV10S'                                     => [ 'PEICHENG', 'NV10ST' ],
     'P13Max'                                    => [ 'PEICHENG', 'P13TMax' ],
-    'Q1K'                                       => [ 'PEICHENG', 'Q1' ],
     'Q8K PRO'                                   => [ 'PEICHENG', 'Q8PRO' ],
     'ZB10'                                      => [ 'PEICHENG', 'ZB10A' ],
 
@@ -32353,7 +31467,7 @@ DeviceModels::$ANDROID_MODELS = [
     'E1027'                                     => [ 'Philips', 'E1027' ],
     'FHD Android TV'                            => [ 'Philips', '2K Android TV', DeviceType::TELEVISION ],
     'NeoViu D1'                                 => [ 'Philips', 'NeoViu D1' ],
-    'OmniTab 2'                                 => [ 'Philips', 'T8017' ],
+    'OmniTab 2'                                 => [ 'Philips', 'T8017', DeviceType::TABLET ],
     'PFT6130'                                   => [ 'Philips', 'PFT6130' ],
     'Philips-24NA-4K'                           => [ 'Philips', '24NA-4K' ],
     'Philips-S6020'                             => [ 'Philips', 'Essence 01' ],
@@ -32406,7 +31520,6 @@ DeviceModels::$ANDROID_MODELS = [
     'PQT9030'                                   => [ 'Philips', 'PQT9030' ],
     'QM161E'                                    => [ 'Philips', '4K Razor Slim OLED TV powered by Android TV', DeviceType::TELEVISION ],
     'QM164E'                                    => [ 'Philips', 'FHD Ultra Slim LED TV Powered by Android', DeviceType::TELEVISION ],
-    'R8G'                                       => [ 'Philips', 'whitefield' ],
     'S397'                                      => [ 'Philips', 'S397' ],
     'S6122'                                     => [ 'Philips', 'S6122' ],
     'S6133S'                                    => [ 'Philips', 'S6133S' ],
@@ -32445,7 +31558,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SMARTlink EEA'                             => [ 'PHYWE', 'SMARTlink' ],
 
     'DTP9762'                                   => [ 'Pioneer', 'DTP9762' ],
-    'R1'                                        => [ 'Pioneer', 'R1' ],
     'SDA-8TAB'                                  => [ 'Pioneer', 'SDA-8TAB', DeviceType::TABLET ],
     'SDA-80TAB'                                 => [ 'Pioneer', 'SDA-80TAB', DeviceType::TABLET ],
     'SDA-835TAB'                                => [ 'Pioneer', 'SDA-835TAB', DeviceType::TABLET ],
@@ -32491,19 +31603,14 @@ DeviceModels::$ANDROID_MODELS = [
     'Turbo-X Coral II'                          => [ 'Plaisio', 'Coral II' ],
     'Turbo-X e3'                                => [ 'Plaisio', 'Lithium Ion' ],
     'Turbo-X lamda'                             => [ 'Plaisio', 'lamda' ],
-    'TURBOX I4G'                                => [ 'Plaisio', 'I4G' ],
 
     'Gemini 4G'                                 => [ 'Planet Computers', 'Gemini' ],
 
-    'Kids10 A15 EEA'                            => [ 'Plimpton', 'Kids10 A15' ],
-    'Kids10 A15 US'                             => [ 'Plimpton', 'Kids10 A15' ],
-    'Kids20 PA15 EEA'                           => [ 'Plimpton', 'Kids20 PA15' ],
     'P1A15 EEA'                                 => [ 'Plimpton', 'P1A15' ],
     'P2 EEA'                                    => [ 'Plimpton', 'P2' ],
     'P8Pro'                                     => [ 'Plimpton', 'P8ProA14' ],
     'P60Plus EEA'                               => [ 'Plimpton', 'P60Plus' ],
-    'P70'                                       => [ 'Plimpton', 'P70 14' ],
-    'PlimPad P60 Pro'                           => [ 'Plimpton', 'P60 Pro' ],
+    'PlimPad P60 Pro'                           => [ 'Plimpton', 'P60 Pro', DeviceType::TABLET ],
 
     'A1190'                                     => [ 'Ployer', 'A1190' ],
     'CP-518'                                    => [ 'Ployer', 'CP-518' ],
@@ -32541,7 +31648,6 @@ DeviceModels::$ANDROID_MODELS = [
     'BDLT107'                                   => [ 'Polaroid', 'BDLT107' ],
     'CARBON PRO4543'                            => [ 'Polaroid', 'V45M' ],
     'Connect4G'                                 => [ 'Polaroid', 'Connect4G' ],
-    'L9'                                        => [ 'Polaroid', 'L9' ],
     'MID4G64PR002'                              => [ 'Polaroid', 'MID4G64PR002' ],
     'MID4X07'                                   => [ 'Polaroid', 'MID4X07' ],
     'MID4X10'                                   => [ 'Polaroid', 'MID4X10' ],
@@ -32630,9 +31736,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     '8MA-A 3G'                                  => [ 'Positivo', '8MA-A' ],
     'AB10PGN'                                   => [ 'Positivo', 'AB10PGN' ],
-    'First'                                     => [ 'Positivo', 'First' ],
     'M10 4G PRO X'                              => [ 'Positivo', 'M10 4G PRO X' ],
-    'OCTA'                                      => [ 'Positivo', 'OCTA' ],
     'Positivo BGH Mini'                         => [ 'Positivo', 'Ypy Mini' ],
     'Positivo BGH Y200'                         => [ 'Positivo', 'BGH Y200' ],
     'Positivo BGH Y300'                         => [ 'Positivo', 'mini I' ],
@@ -32642,7 +31746,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Positivo One'                              => [ 'Positivo', 'One' ],
     'Positivo Q20'                              => [ 'Positivo', 'Q20' ],
     'Positivo Slim'                             => [ 'Positivo', 'Slim' ],
-    'Positivo Stilo T730 Kids'                  => [ 'Positivo', 'T730' ],
     'Positivo SX1000'                           => [ 'Positivo', 'SX1000' ],
     'Positivo T710'                             => [ 'Positivo', 'T710' ],
     'Positivo T750'                             => [ 'Positivo', 'T750' ],
@@ -32655,7 +31758,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Positivo Ypy 7 - TB07FTA'                  => [ 'Positivo', 'YPY7 3G' ],
     'Positivo Ypy 7 - TB07STA'                  => [ 'Positivo', 'YPY7 wifi' ],
     'Quantum Q20'                               => [ 'Positivo', 'Q20' ],
-    'quattro'                                   => [ 'Positivo', 'quattro' ],
     'S420'                                      => [ 'Positivo', 'One' ],
     'S421 Positivo Life'                        => [ 'Positivo', 'Life' ],
     'S430 Positivo Twist Mini'                  => [ 'Positivo', 'S430 Positivo Twist Mini' ],
@@ -32665,7 +31767,6 @@ DeviceModels::$ANDROID_MODELS = [
     'S545'                                      => [ 'Positivo', 'Twist SE' ],
     'S550'                                      => [ 'Positivo', 'S550' ],
     'S620'                                      => [ 'Positivo', 'S620' ],
-    'SP2'                                       => [ 'Positivo', 'SP2' ],
     'Stilo T715'                                => [ 'Positivo', 'T715' ],
     'Stilo T725'                                => [ 'Positivo', 'Stilo T725' ],
     'T307F'                                     => [ 'Positivo', 'Vision Tab 7', DeviceType::TABLET ],
@@ -32685,8 +31786,8 @@ DeviceModels::$ANDROID_MODELS = [
     'T2070'                                     => [ 'Positivo', 'T2070D' ],
     'T2072'                                     => [ 'Positivo', 'T2072' ],
     'T3011D'                                    => [ 'Positivo', 'Vision Tab 11', DeviceType::TABLET ],
-    'Tab Q8 Lite'                               => [ 'Positivo', 'T810' ],
-    'TabQ8-T800'                                => [ 'Positivo', 'T800' ],
+    'Tab Q8 Lite'                               => [ 'Positivo', 'T810', DeviceType::TABLET ],
+    'TabQ8-T800'                                => [ 'Positivo', 'T800', DeviceType::TABLET ],
     'TL10'                                      => [ 'Positivo', 'TL10' ],
     'TUPI1500'                                  => [ 'Positivo', 'TUPI 1500' ],
     'Twist (2018)'                              => [ 'Positivo', 'Twist 2018' ],
@@ -32720,20 +31821,17 @@ DeviceModels::$ANDROID_MODELS = [
     'Vaio TL10A'                                => [ 'Positivo', 'TL10' ],
     'Vaio TL12'                                 => [ 'Positivo', 'Vaio TL12' ],
     'Y230'                                      => [ 'Positivo', 'BGH Y230' ],
-    'YOLO'                                      => [ 'Positivo', 'Twist 4 Fit' ],
     'YPY 07STA'                                 => [ 'Positivo', 'YPY7 wifi' ],
     'YPY10STA'                                  => [ 'Positivo', 'Ypy 10 STA' ],
     'YPY AB7K'                                  => [ 'Positivo', 'Ypy AB7K' ],
     'YPY AB10DP'                                => [ 'Positivo', 'Ypy AB10DP' ],
     'Ypy AB10i'                                 => [ 'Positivo', 'Ypy AB10i' ],
 
-    'L701 TV'                                   => [ 'Positivo BGH', 'Ypy' ],
     'Positivo BGH Series Q10"'                  => [ 'Positivo BGH', 'BGH Series Q10' ],
     'Positivo BGH Y100'                         => [ 'Positivo BGH', 'BGH Y100' ],
     'Positivo BGH Y210'                         => [ 'Positivo BGH', 'BGH Y210' ],
     'Positivo BGH Y700'                         => [ 'Positivo BGH', 'BGH Y700' ],
-    'Positivo BGH Y710 KIDS'                    => [ 'Positivo BGH', 'BGH Y710 kids' ],
-    'TAB Q10"s'                                 => [ 'Positivo BGH', 'BGH Series Q10' ],
+    'TAB Q10"s'                                 => [ 'Positivo BGH', 'BGH Series Q10', DeviceType::TABLET ],
     'Y400'                                      => [ 'Positivo BGH', 'BGH Y400' ],
 
     'OrderGo 6'                                 => [ 'POSSAFE', 'OrderGo 6 TR' ],
@@ -32751,7 +31849,6 @@ DeviceModels::$ANDROID_MODELS = [
     '186HS2080531'                              => [ 'Premio', 'X1' ],
     'P570'                                      => [ 'Premio', '186HS1080233' ],
     'X75-2021'                                  => [ 'Premio', 'X750-2021' ],
-    'X82'                                       => [ 'Premio', 'NEON RAY 2' ],
 
     'GV7790'                                    => [ 'Prestigio', 'GV7790' ],
     'PMT1107 4G D RU'                           => [ 'Prestigio', 'PMT1107 4G D RU' ],
@@ -32971,9 +32068,6 @@ DeviceModels::$ANDROID_MODELS = [
     'RC Series'                                 => [ 'PRIMA', 'Interactive Screens' ],
     'SA Series'                                 => [ 'PRIMA', 'SA Interactive Screens' ],
 
-    'Primebook Duo Max'                         => [ 'Primebook', 'PB1380' ],
-    'Primebook Duo Pro'                         => [ 'Primebook', 'PB1310' ],
-
     '1AZ2P eea'                                 => [ 'Pritom', '1AZ2P' ],
     'K7 A101 EEA'                               => [ 'Pritom', 'K7 A101' ],
     'L8 A02 EEA'                                => [ 'Pritom', 'L8 A02' ],
@@ -32993,7 +32087,6 @@ DeviceModels::$ANDROID_MODELS = [
     'M10 PRO EEA'                               => [ 'Pritom', 'M10 PRO' ],
     'M10 R01 EEA'                               => [ 'Pritom', 'M10 R01' ],
     'M10 R02 EEA'                               => [ 'Pritom', 'M10 R02' ],
-    'M10 R06 Kids EEA'                          => [ 'Pritom', 'M10 R06 Kids' ],
     'M10 R07 EEA'                               => [ 'Pritom', 'M10 R07' ],
     'M10 T01 EEA'                               => [ 'Pritom', 'M10 T01' ],
     'M10-EEA'                                   => [ 'Pritom', 'M10' ],
@@ -33004,14 +32097,12 @@ DeviceModels::$ANDROID_MODELS = [
     'P7PRO EEA'                                 => [ 'Pritom', 'P7PRO' ],
     'Pritom M10 EEA'                            => [ 'Pritom', 'M10' ],
     'Pritom M50 EEA'                            => [ 'Pritom', 'M50' ],
-    'TAB 10 MAX'                                => [ 'Pritom', 'M10 A02' ],
+    'TAB 10 MAX'                                => [ 'Pritom', 'M10 A02', DeviceType::TABLET ],
     'TOUCH 7'                                   => [ 'Pritom', 'K7Pro' ],
 
     'H1010'                                     => [ 'Proline', 'base10.3g silver' ],
 
     'NeoSmart5'                                 => [ 'Prolink', 'NeoSmart5' ],
-
-    'APLE'                                      => [ 'Promethean', 'ActivPanel-LE' ],
 
     'PELTDV1029'                                => [ 'Proscan', 'PELTDV1029' ],
     'PLT1065G'                                  => [ 'Proscan', 'PLT1065G' ],
@@ -33071,12 +32162,9 @@ DeviceModels::$ANDROID_MODELS = [
     'Elise T90A'                                => [ 'Quantum', 'Elise T65V' ],
     'Elite T90E'                                => [ 'Quantum', 'Elise T65V' ],
     'GO 2'                                      => [ 'Quantum', 'Go 2' ],
-    'LIO+'                                      => [ 'Quantum', 'Lio +' ],
-    'MUV'                                       => [ 'Quantum', 'Muv' ],
     'MUV 3G'                                    => [ 'Quantum', 'MUV 3G' ],
     'Q-test'                                    => [ 'Quantum', 'Q-Test' ],
     'QMobile I9i'                               => [ 'Quantum', 'i9i' ],
-    'Qrash'                                     => [ 'Quantum', 'Qrash' ],
     'QT-195W-aa2'                               => [ 'Quantum', 'QSPT-1952' ],
     'Quantum Fit'                               => [ 'Quantum', 'Fit' ],
     'Quantum Fly'                               => [ 'Quantum', 'FLY' ],
@@ -33093,10 +32181,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Quantum You 2'                             => [ 'Quantum', 'You 2' ],
     'Quantum You E'                             => [ 'Quantum', 'You E' ],
     'twist neo'                                 => [ 'Quantum', 'Twist Neo' ],
-    'You'                                       => [ 'Quantum', 'You' ],
     'You L'                                     => [ 'Quantum', 'You L' ],
-
-    'TKIDS 100'                                 => [ 'QUBO', 'YKIDS 100' ],
 
     'QVY 4K Laser Home Theatre'                 => [ 'QVY TV', 'huangshan QVY' ],
 
@@ -33109,11 +32194,7 @@ DeviceModels::$ANDROID_MODELS = [
     '21061119BI'                                => [ 'Radger', 'Redmi 10 Prime' ],
     '22011119TI'                                => [ 'Radger', 'Redmi 10 Prime' ],
 
-    'L30'                                       => [ 'raemond', 'L30 US YK' ],
-    'M90'                                       => [ 'raemond', 'M90 EEA B' ],
-
     'the101loop'                                => [ 'rainx', 'Loop' ],
-    'theloop'                                   => [ 'rainx', 'Loop' ],
 
     '3917JR'                                    => [ 'Rakuten', 'BIG s' ],
     'P780'                                      => [ 'Rakuten', 'Hand5G' ],
@@ -33122,7 +32203,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'PHOENIX H1PLUS'                            => [ 'Raylandz', 'H1 PLUS' ],
 
-    'Forge'                                     => [ 'Razer', 'Forge TV', DeviceType::TELEVISION ],
     'Razer Edge WiFi'                           => [ 'Razer', 'Edge' ],
 
     '2K Android TV'                             => [ 'RCA', '2K Android TV', DeviceType::TELEVISION ],
@@ -33134,7 +32214,6 @@ DeviceModels::$ANDROID_MODELS = [
     'DRP29101QD'                                => [ 'RCA', 'DRP29101QD' ],
     'DRP29101QT'                                => [ 'RCA', 'DRP29101QT' ],
     'OA-SAHARA'                                 => [ 'RCA', 'RC10TB' ],
-    'Q2'                                        => [ 'RCA', 'Q2' ],
     'RAKR30824'                                 => [ 'RCA', 'RAKR30824' ],
     'RATM3144B'                                 => [ 'RCA', 'RATM3144B' ],
     'RATM20831'                                 => [ 'RCA', 'RATM20831' ],
@@ -33562,7 +32641,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'H1A1000'                                   => [ 'RED', 'HydrogenONE' ],
 
-    'I11'                                       => [ 'redbeat', 'redbeatM2' ],
     'RG-TB10'                                   => [ 'redbeat', 'redbeatA2' ],
 
     'P11-6128H'                                 => [ 'redfox', 'P11' ],
@@ -33577,7 +32655,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A8i-Q2'                                    => [ 'Reeder', 'A8i Q2' ],
     'M7Go 2019'                                 => [ 'Reeder', 'M7Go 2019' ],
     'M7Plus'                                    => [ 'Reeder', 'M7 Plus' ],
-    'M7S'                                       => [ 'Reeder', 'M7S' ],
     'M8 Go'                                     => [ 'Reeder', 'M8 Go' ],
     'M8Go2020'                                  => [ 'Reeder', 'M8Go2020' ],
     'M10 Blue Max'                              => [ 'Reeder', 'M10 Blue Max' ],
@@ -33585,7 +32662,6 @@ DeviceModels::$ANDROID_MODELS = [
     'M10S'                                      => [ 'Reeder', 'M10S' ],
     'M10SPlus'                                  => [ 'Reeder', 'M10SPlus' ],
     'M11 Pro Max'                               => [ 'Reeder', 'M11 Pro Max' ],
-    'P9C'                                       => [ 'Reeder', 'P9C' ],
     'P10S'                                      => [ 'Reeder', 'P10S' ],
     'P10SE'                                     => [ 'Reeder', 'P10SE' ],
     'P12Curve'                                  => [ 'Reeder', 'P12 Curve' ],
@@ -33628,17 +32704,14 @@ DeviceModels::$ANDROID_MODELS = [
     'S23 Pro Max'                               => [ 'Reeder', 'S23 Pro Max' ],
     'S23 Pro Max 256GB'                         => [ 'Reeder', 'S23 Pro Max 256GB' ],
     'S23 SE'                                    => [ 'Reeder', 'S23 SE' ],
-    'S71'                                       => [ 'Reeder', 'S71' ],
     'S71 Flip'                                  => [ 'Reeder', 'S71 Flip' ],
     'S919'                                      => [ 'Reeder', 'S919' ],
     'S919 SE'                                   => [ 'Reeder', 'S919 SE' ],
     'Turkcell T Tablet'                         => [ 'Reeder', 'Turkcell T Tablet', DeviceType::TABLET ],
 
-    'Rego'                                      => [ 'Rego', 'Chocolate' ],
-
     'BPL Smart'                                 => [ 'Reliance', 'Retail Limited' ],
     'BPL Smart TV'                              => [ 'Reliance', 'Retail Limited', DeviceType::TELEVISION ],
-    'IPSetTopBox'                               => [ 'Reliance', 'MCM3000' ],
+    'IPSetTopBox'                               => [ 'Reliance', 'MCM3000', DeviceType::TELEVISION ],
     'RC505L-RW'                                 => [ 'Reliance', 'Orbic RC505L-RW' ],
 
     'P60 US'                                    => [ 'Relndoo', 'P60' ],
@@ -33671,12 +32744,9 @@ DeviceModels::$ANDROID_MODELS = [
     'T5SE-001'                                  => [ 'Rhino', 'T5SE' ],
 
     'RG-TB711-V1'                               => [ 'RIRO', 'X100' ],
-    'RIRO Pad'                                  => [ 'RIRO', 'X100' ],
-
-    'Rivian'                                    => [ 'Rivian', 'R1' ],
+    'RIRO Pad'                                  => [ 'RIRO', 'X100', DeviceType::TABLET ],
 
     'R10s'                                      => [ 'Rizzen', 'NovaTab R10s', DeviceType::TABLET ],
-    'S1s'                                       => [ 'Rizzen', 'Novatab', DeviceType::TABLET ],
 
     'R67S'                                      => [ 'Rogue mobile Inc', 'R67SA' ],
 
@@ -33708,7 +32778,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Celtiis Smart 3'                           => [ 'Ruio', 'S6539Q' ],
     'Edge X1'                                   => [ 'Ruio', 'S6539Q' ],
     'Hot2'                                      => [ 'Ruio', 'S6539Q' ],
-    'i7c'                                       => [ 'Ruio', 'i7c Tablet', DeviceType::TABLET ],
     'IYOU A10'                                  => [ 'Ruio', 'S5521Q' ],
     'M675M4'                                    => [ 'Ruio', 'Cola Plus 4G' ],
     'RS2503'                                    => [ 'Ruio', 'ZIP' ],
@@ -33722,7 +32791,6 @@ DeviceModels::$ANDROID_MODELS = [
     'M159-EEA'                                  => [ 'RUSHAR', 'M159' ],
 
     'SVISION 2K Android TV'                     => [ 'S Vision', 'SVISION', DeviceType::TELEVISION ],
-    'SVISION Android Monitor'                   => [ 'S Vision', 'Japan,USA,Australia, Italy,German' ],
     'Svision Android TV'                        => [ 'S Vision', 'S android TV', DeviceType::TELEVISION ],
     'Svision Android TV 2K'                     => [ 'S Vision', 'Australia', DeviceType::TELEVISION ],
 
@@ -33737,8 +32805,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A125'                                      => [ 'Samsonix', 'A1250' ],
     'P34 Ultra'                                 => [ 'Samsonix', 'W12' ],
 
-    'archer'                                    => [ 'Samsung', 'Galaxy A' ],
-    'gprimelteacg'                              => [ 'Samsung', 'Galaxy Grand Prime' ],
     'GravityQuad'                               => [ 'Samsung', 'Galaxy S3' ],
     'SC-01J'                                    => [ 'Samsung', 'Galaxy Note7' ],
     'SC-02M'                                    => [ 'Samsung', 'Galaxy A20' ],
@@ -34618,10 +33684,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SM-X940'                                   => [ 'Samsung', 'Galaxy Tab S12 Ultra', DeviceType::TABLET ],
     'SM-X946B'                                  => [ 'Samsung', 'Galaxy Tab S12 Ultra 5G', DeviceType::TABLET ],
     'SM-X946N'                                  => [ 'Samsung', 'Galaxy Tab S12 Ultra 5G', DeviceType::TABLET ],
-    'WA65D'                                     => [ 'Samsung', 'Interactive Display' ],
-    'WA75D'                                     => [ 'Samsung', 'Interactive Display' ],
-    'WA86D'                                     => [ 'Samsung', 'Interactive Display' ],
-    'WAF'                                       => [ 'Samsung', 'WAF' ],
     'WAF-S'                                     => [ 'Samsung', 'WAF-S' ],
     'WAFX-P'                                    => [ 'Samsung', 'WAFX-P' ],
     'WAFX-PS'                                   => [ 'Samsung', 'WAFX-PS' ],
@@ -34636,10 +33698,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ETAB I7043G VP3'                           => [ 'Sansui', 'Tab 7"', DeviceType::TABLET ],
     'ETAB M9021G'                               => [ 'Sansui', 'ETAB M9021G', DeviceType::TABLET ],
     'ETAB S7042G'                               => [ 'Sansui', 'ETAB S7042G', DeviceType::TABLET ],
-    'Go'                                        => [ 'Sansui', 'Go' ],
-    'Grand'                                     => [ 'Sansui', 'Grand' ],
-    'NGamer'                                    => [ 'Sansui', 'NGamer' ],
-    'Nitro'                                     => [ 'Sansui', 'Nitro' ],
     'SAN-8487'                                  => [ 'Sansui', 'Israel' ],
     'SANSUI 2K Smart TV'                        => [ 'Sansui', '2K Smart TV', DeviceType::TELEVISION ],
     'SANSUI 4K Smart TV'                        => [ 'Sansui', '4K Smart TV', DeviceType::TELEVISION ],
@@ -34656,8 +33714,6 @@ DeviceModels::$ANDROID_MODELS = [
     '40TL04'                                    => [ 'Sanyo', 'Benesse' ],
     '41EA04'                                    => [ 'Sanyo', 'Benesse' ],
     'CEM1'                                      => [ 'Sanyo', '55CE6139M1' ],
-
-    'P1+'                                       => [ 'SARL WISE TECHNOLOGIE', 'P1 Plus' ],
 
     'HMB2213PW22WA'                             => [ 'Sasktel', 'maxTV Stream', DeviceType::TELEVISION ],
 
@@ -34689,7 +33745,6 @@ DeviceModels::$ANDROID_MODELS = [
     'S23 U US'                                  => [ 'SEBBE', 'S23 U' ],
 
     'DT6P30YK'                                  => [ 'SEGO', 'S PAD', DeviceType::TABLET ],
-    'O2'                                        => [ 'SEGO', 'Orbit O2' ],
 
     'Seleco AndroidTV'                          => [ 'Seleco', '2K Smart TV', DeviceType::TELEVISION ],
 
@@ -34730,7 +33785,6 @@ DeviceModels::$ANDROID_MODELS = [
     'RK3576'                                    => [ 'SENSES', 'EDGE PRO' ],
     'SE 9679'                                   => [ 'SENSES', 'XXIP1000' ],
 
-    'LS5'                                       => [ 'Senwa', 'LS5' ],
     'LS5U'                                      => [ 'Senwa', 'LS5U' ],
     'LS50'                                      => [ 'Senwa', 'Telcel LS50' ],
     'LS55'                                      => [ 'Senwa', 'Telcel LS55' ],
@@ -34949,14 +34003,12 @@ DeviceModels::$ANDROID_MODELS = [
     'LP-01'                                     => [ 'Sharp', 'Leitz Phone1' ],
     'LP-02'                                     => [ 'Sharp', 'Leitz Phone 2' ],
     'LP-03'                                     => [ 'Sharp', 'Leitz Phone 3' ],
-    'P1X'                                       => [ 'Sharp', 'AQUOS P1' ],
     'PN-ZC02'                                   => [ 'Sharp', 'PN-ZC02' ],
     'PN B series'                               => [ 'Sharp', 'PN-B501/PN-B401' ],
     'PN L2B series'                             => [ 'Sharp', 'PN-L752B' ],
     'PN LB3 series'                             => [ 'Sharp', 'PN LB3 Sereies' ],
     'PN M series'                               => [ 'Sharp', 'PN-M501/PN-M401' ],
     'R4-SH'                                     => [ 'Sharp', 'R4-SH' ],
-    'RCL'                                       => [ 'Sharp', 'AQUOS sense9' ],
     'RZ-E302'                                   => [ 'Sharp', 'RZ-E302' ],
     'RZ-H270'                                   => [ 'Sharp', 'RZ-H271' ],
     'S3-SH'                                     => [ 'Sharp', 'S3' ],
@@ -35095,7 +34147,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     '4K Dongle Research'                        => [ 'Shenzhen SEI Robotics', '4K Dongle' ],
     'ANDROID TV MEDIA BOX'                      => [ 'Shenzhen SEI Robotics', 'SEI103V', DeviceType::TELEVISION ],
-    'planck'                                    => [ 'Shenzhen SEI Robotics', 'AMLogic Ref' ],
 
     'SKIEDLA65'                                 => [ 'Shiarffe', 'Smart Board' ],
 
@@ -35147,9 +34198,9 @@ DeviceModels::$ANDROID_MODELS = [
     'X style Tab A801'                          => [ 'Sigma Mobile', 'X style Tab A801', DeviceType::TABLET ],
     'X style Tab A1010'                         => [ 'Sigma Mobile', 'X style Tab A1010', DeviceType::TABLET ],
 
-    'ExcelloTab'                                => [ 'Simbans', 'Excello' ],
+    'ExcelloTab'                                => [ 'Simbans', 'Excello', DeviceType::TABLET ],
     'PicassoTab X'                              => [ 'Simbans', 'PicassoTab X12', DeviceType::TABLET ],
-    'TangoTab 9'                                => [ 'Simbans', 'TANGO' ],
+    'TangoTab 9'                                => [ 'Simbans', 'TANGO', DeviceType::TABLET ],
 
     'Edge X2'                                   => [ 'SIMI', 'COOL2' ],
 
@@ -35157,13 +34208,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Rugged tablet v10 EEA'                     => [ 'sincoole', 'Rugged tablet v10', DeviceType::TABLET ],
 
-    'H51'                                       => [ 'Singtech', 'SAPPHIRE H51' ],
-
     'TA-L'                                      => [ 'Sinoeview', 'TA IFPD' ],
-
-    'R60'                                       => [ 'SinoGNSS', 'R60 Data Collector' ],
-
-    'SOLARIN'                                   => [ 'Sirin', 'LABS SOLARIN' ],
 
     'BAS-AT800'                                 => [ 'SK Broadband', 'BTV', DeviceType::TELEVISION ],
     'BFX-UA300'                                 => [ 'SK Broadband', 'SWAN' ],
@@ -35266,9 +34311,7 @@ DeviceModels::$ANDROID_MODELS = [
     'PLATINUM O'                                => [ 'Sky Devices', 'PLATINUM O' ],
     'Platinum P4'                               => [ 'Sky Devices', 'Platinum P4' ],
     'Platinum UNO'                              => [ 'Sky Devices', 'Platinum UNO' ],
-    'PLATINUMVIEW'                              => [ 'Sky Devices', 'PLATINUM VIEW' ],
     'PLATINUM VIEW2'                            => [ 'Sky Devices', 'Platinum View2' ],
-    'Premier'                                   => [ 'Sky Devices', 'Premier' ],
     'Premier5'                                  => [ 'Sky Devices', 'Premier5' ],
     'PRO SELFIE'                                => [ 'Sky Devices', 'pro selfie' ],
     'SKY 5.0LM'                                 => [ 'Sky Devices', 'SKY 5.0LM' ],
@@ -35281,7 +34324,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SKY D63'                                   => [ 'Sky Devices', 'SKY D63' ],
     'SKY KID'                                   => [ 'Sky Devices', 'Sky Vision2 Plus' ],
     'SKY KID1'                                  => [ 'Sky Devices', 'SKY KID1' ],
-    'SKY KIDs PRO1'                             => [ 'Sky Devices', 'SKY KIDs PRO1' ],
     'SKY PAD8MAX'                               => [ 'Sky Devices', 'SKY PAD8MAX', DeviceType::TABLET ],
     'SKY Pad Max'                               => [ 'Sky Devices', 'SKY Pad Max', DeviceType::TABLET ],
     'SKY Prestige'                              => [ 'Sky Devices', 'SKY Prestige' ],
@@ -35291,14 +34333,11 @@ DeviceModels::$ANDROID_MODELS = [
     'SKY PrestigeX2'                            => [ 'Sky Devices', 'SKY PrestigeX2' ],
     'SKY Pro III'                               => [ 'Sky Devices', 'SKY Pro III' ],
     'SKY T10 ULTRA'                             => [ 'Sky Devices', 'SKY T10 ULTRA' ],
-    'SKYVISION'                                 => [ 'Sky Devices', 'SKY VISION1' ],
     'Sky Vision2'                               => [ 'Sky Devices', 'Sky Vision2' ],
     'SKY Volt'                                  => [ 'Sky Devices', 'SKY Volt' ],
     'UNO Personal'                              => [ 'Sky Devices', 'UNO Personal' ],
     'UNO Personal Plus'                         => [ 'Sky Devices', 'UNO Personal Plus' ],
     'UNO Royale Plus'                           => [ 'Sky Devices', 'UNO Royale Plus' ],
-    'X8A'                                       => [ 'Sky Devices', 'X8A' ],
-    'X63'                                       => [ 'Sky Devices', 'X63' ],
     'X63Max'                                    => [ 'Sky Devices', 'X63Max' ],
 
     'IMT-H6300'                                 => [ 'sky HCN', 'skyhcn Android UHD STB' ],
@@ -35326,7 +34365,6 @@ DeviceModels::$ANDROID_MODELS = [
     'USI-7000NA'                                => [ 'SkyLife', 'android 2nd TV', DeviceType::TELEVISION ],
 
     '2K TV'                                     => [ 'Skyworth', '2K TV', DeviceType::TELEVISION ],
-    'globe'                                     => [ 'Skyworth', 'globe' ],
     'HPA02'                                     => [ 'Skyworth', 'HPA02' ],
     'METZ 2K TV'                                => [ 'Skyworth', 'METZ 2K TV', DeviceType::TELEVISION ],
     'NT-01'                                     => [ 'Skyworth', 'NT-01' ],
@@ -35334,19 +34372,14 @@ DeviceModels::$ANDROID_MODELS = [
     'UrTV1'                                     => [ 'Skyworth', 'UrTV1', DeviceType::TELEVISION ],
     'VGK02'                                     => [ 'Skyworth', 'VGK02' ],
 
-    'TAB PRO 14'                                => [ 'SLIDER', 'S1000' ],
+    'TAB PRO 14'                                => [ 'SLIDER', 'S1000', DeviceType::TABLET ],
 
     'SMADL Abay5+'                              => [ 'Smadl', 'Abay5 Plus' ],
-
-    'Expresso'                                  => [ 'Smart', 'Mouridiyya Phone' ],
-
-    'Smartplus'                                 => [ 'SMART +', 'S40 PLUS' ],
 
     'AMG series'                                => [ 'SMART Technologies', 'AMG1' ],
     'SMART AMG1'                                => [ 'SMART Technologies', 'SMART AMG series' ],
     'SMART Board GX (V4) Plus Series'           => [ 'SMART Technologies', 'GX1xxG-V4' ],
     'SMART Board GX (V4) Plus Series NA'        => [ 'SMART Technologies', 'gxv4na' ],
-    'SMART Board Interactive Display'           => [ 'SMART Technologies', 'SMART Board® RX Series' ],
 
     'SK3402'                                    => [ 'SMART_KASSEL', 'ARGENTINA' ],
 
@@ -35540,17 +34573,14 @@ DeviceModels::$ANDROID_MODELS = [
     'XQ-GH54'                                   => [ 'Sony', 'Xperia 10 VIII' ],
     'XQ-GH74'                                   => [ 'Sony', 'Xperia 10 VIII' ],
 
-    'Zeus'                                      => [ 'Sony Ericsson', 'Xperia Play' ],
-
     'NW-A100Series'                             => [ 'SonyAudio', 'NW-A100' ],
     'NW-ZX500Series'                            => [ 'SonyAudio', 'NW-ZX500' ],
 
-    'Smart TAB 1003s'                           => [ 'Sourcing Creation', 'ST1003S' ],
+    'Smart TAB 1003s'                           => [ 'Sourcing Creation', 'ST1003S', DeviceType::TABLET ],
     'Smarttab 9701'                             => [ 'Sourcing Creation', 'Key\'TAB 1001', DeviceType::TABLET ],
     'Wooze I55'                                 => [ 'Sourcing Creation', 'Wooze I 5.5 Gris' ],
 
     'EM756'                                     => [ 'Southern Telecom', 'Emerson EM756' ],
-    'X13'                                       => [ 'Southern Telecom', 'Streamachine' ],
 
     'SoyMomo Lite V2'                           => [ 'SoyMomo', 'LATAM and America' ],
     'SoyMomo Lite V3 EEA'                       => [ 'SoyMomo', 'Lite V3' ],
@@ -35562,14 +34592,11 @@ DeviceModels::$ANDROID_MODELS = [
     'EB PRO MAX 2'                              => [ 'SPC', 'EB PRO MAX' ],
     'GRAVITY 5 EEA'                             => [ 'SPC', 'GRAVITY 5' ],
 
-    'L51'                                       => [ 'SPC Mobile', 'L51 BLITZ' ],
     'SPC L50E'                                  => [ 'SPC Mobile', 'L50E' ],
 
     'UDX Pro series'                            => [ 'Specktron', 'UDX series' ],
     'UDX S2 Pro2 series'                        => [ 'Specktron', 'UDX S2 Pro2' ],
 
-    'SAH55'                                     => [ 'SPECTRA', 'TAP-POS' ],
-    'SAH55AM'                                   => [ 'SPECTRA', 'tap-POS-AM' ],
     'Spectra J2 Pro'                            => [ 'SPECTRA', 'Cell C Pro' ],
 
     '8753'                                      => [ 'Spectralink', 'PIVOT 8741/8753' ],
@@ -35625,16 +34652,11 @@ DeviceModels::$ANDROID_MODELS = [
     'UP Selfie'                                 => [ 'Starmobile', 'UP Selfie' ],
     'UP XL'                                     => [ 'Starmobile', 'UP XL' ],
     'UP Xtreme'                                 => [ 'Starmobile', 'UP Xtreme' ],
-    'Y11'                                       => [ 'Starmobile', 'Y11' ],
-    'Y15'                                       => [ 'Starmobile', 'Y15' ],
 
     'StarSat 4K TV'                             => [ 'STARSAT', 'United Arab Emirates', DeviceType::TELEVISION ],
 
     'HP44J-stc-tv-3.0'                          => [ 'stc myhome', 'stc-tv', DeviceType::TELEVISION ],
 
-    'Block'                                     => [ 'STF Mobile', 'STF-BLOCK' ],
-
-    'Helix'                                     => [ 'STK(Santok)', 'STK Helix' ],
     'STK Ace'                                   => [ 'STK(Santok)', 'cayenne' ],
     'STK Hero X'                                => [ 'STK(Santok)', 'Hero X' ],
     'STK Storm 3'                               => [ 'STK(Santok)', 'Storm 3' ],
@@ -35669,8 +34691,8 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Tab3'                                      => [ 'Stylos', 'TAB8F', DeviceType::TABLET ],
 
-    'ETAB I1041G'                               => [ 'Stylus', 'FUNDA' ],
-    'ETAB I7041G'                               => [ 'Stylus', 'FUNDA' ],
+    'ETAB I1041G'                               => [ 'Stylus', 'FUNDA', DeviceType::TABLET ],
+    'ETAB I7041G'                               => [ 'Stylus', 'FUNDA', DeviceType::TABLET ],
     'WIN4'                                      => [ 'Stylus', 'Wintech' ],
 
     'G2 S EEA'                                  => [ 'SUAAT', 'G2 S' ],
@@ -35727,18 +34749,13 @@ DeviceModels::$ANDROID_MODELS = [
     'V2s TR'                                    => [ 'Sunmi', 'V2s' ],
     'V3 MIX EDLA GL'                            => [ 'Sunmi', 'V3 MIX' ],
 
-    'L4'                                        => [ 'SUNPHONE', 'L3' ],
-
     'SUNSTECH SD ANDROID TV'                    => [ 'Sunstech', 'Spain / Portugal', DeviceType::TELEVISION ],
-
-    'CHIPPY'                                    => [ 'SUNTAK', 'CHIPPY S' ],
 
     'SKY 9 A102 3G SS9236PG'                    => [ 'SUNWIND', 'SKY 9 A102 3G' ],
     'SKY 9 E201 3G SS9237MG'                    => [ 'SUNWIND', 'SKY 9 E201 3G' ],
     'Sky 1123B 3G SS1259PG'                     => [ 'SUNWIND', 'Sky 1123B 3G' ],
     'Sky 1262C 3G SS1260PG'                     => [ 'SUNWIND', 'Sky 1262C 3G' ],
     'Sky 1430D 4G SS1270PL'                     => [ 'SUNWIND', 'SS1270PL' ],
-    'SKY Kids 70 SS7238PG'                      => [ 'SUNWIND', 'SS7238PG' ],
     'SUNWIND SKY 7 E200 3G ST7230MG'            => [ 'SUNWIND', 'SKY 7 E200 3G' ],
 
     'Hatch 102S'                                => [ 'Supersonic', 'SC-9810' ],
@@ -35783,14 +34800,12 @@ DeviceModels::$ANDROID_MODELS = [
     'TAB P1300 EEA'                             => [ 'SVITOO', 'TAB P1300', DeviceType::TABLET ],
 
     'BCGA92'                                    => [ 'SWACONNECT', 'SWA310' ],
-    'GMS TAB10'                                 => [ 'SWACONNECT', 'SWA310' ],
+    'GMS TAB10'                                 => [ 'SWACONNECT', 'SWA310', DeviceType::TABLET ],
 
     'Elite 4G'                                  => [ 'Swipe', 'Elite 4G' ],
     'EliteDual'                                 => [ 'Swipe', 'Elite Dual' ],
     'Elite VR'                                  => [ 'Swipe', 'Elite VR' ],
-    'Razor'                                     => [ 'Swipe', 'Razor' ],
     'Slate2'                                    => [ 'Swipe', 'Slate2' ],
-    'Strike'                                    => [ 'Swipe', 'Strike' ],
     'Swipe Slate 3'                             => [ 'Swipe', 'Slate 3' ],
     'Swipe Slate 3 WiFi'                        => [ 'Swipe', 'Slate 3 WiFi' ],
     'Swipe Strike8'                             => [ 'Swipe', 'Strike8' ],
@@ -35798,53 +34813,19 @@ DeviceModels::$ANDROID_MODELS = [
 
     'IP2300'                                    => [ 'Swisscom', 'TV-Box5', DeviceType::TELEVISION ],
 
-    'SWTV-20NA'                                 => [ 'SWTV', '20N' ],
-    'SWTV-24H-4K'                               => [ 'SWTV', '24HK-4K' ],
-    'SWTV-24H-4K NF'                            => [ 'SWTV', '24HK-4K NF' ],
-
     'SLTDVD1024'                                => [ 'Sylvania', 'SLTDVD1024' ],
     'SLTDVD1024 B'                              => [ 'Sylvania', 'SLTDVD1024 B' ],
     'SLTDVD9220-C'                              => [ 'Sylvania', 'SLTDVD9220 C' ],
 
-    'Allegro'                                   => [ 'Symphony', 'Allegro' ],
     'Atom3'                                     => [ 'Symphony', 'Atom3' ],
     'ATOM4'                                     => [ 'Symphony', 'ATOM4' ],
-    'E90'                                       => [ 'Symphony', 'E90' ],
-    'E95'                                       => [ 'Symphony', 'E95' ],
     'G10+'                                      => [ 'Symphony', 'G10plus' ],
-    'G26'                                       => [ 'Symphony', 'G26' ],
     'G27 Lite'                                  => [ 'Symphony', 'G27 Lite' ],
-    'H58'                                       => [ 'Symphony', 'H58' ],
     'H300'                                      => [ 'Symphony', 'H300' ],
     'H400'                                      => [ 'Symphony', 'H400' ],
     'helio 30'                                  => [ 'Symphony', 'helio 30' ],
     'helio 80'                                  => [ 'Symphony', 'helio 80' ],
     'Helio S60'                                 => [ 'Symphony', 'Helio S60' ],
-    'i12'                                       => [ 'Symphony', 'i12' ],
-    'i15'                                       => [ 'Symphony', 'i15' ],
-    'i18'                                       => [ 'Symphony', 'i18' ],
-    'i20'                                       => [ 'Symphony', 'i20' ],
-    'i25'                                       => [ 'Symphony', 'i25' ],
-    'i30'                                       => [ 'Symphony', 'i30' ],
-    'i32'                                       => [ 'Symphony', 'i32' ],
-    'i60'                                       => [ 'Symphony', 'i60' ],
-    'i65'                                       => [ 'Symphony', 'i65' ],
-    'i66'                                       => [ 'Symphony', 'i66' ],
-    'i67'                                       => [ 'Symphony', 'i67' ],
-    'i68'                                       => [ 'Symphony', 'i68' ],
-    'i69'                                       => [ 'Symphony', 'i69' ],
-    'i71'                                       => [ 'Symphony', 'i71' ],
-    'i72'                                       => [ 'Symphony', 'i72' ],
-    'i73'                                       => [ 'Symphony', 'i73' ],
-    'i74'                                       => [ 'Symphony', 'i74' ],
-    'i80'                                       => [ 'Symphony', 'i80' ],
-    'i85'                                       => [ 'Symphony', 'i85' ],
-    'i90'                                       => [ 'Symphony', 'i90' ],
-    'i95'                                       => [ 'Symphony', 'i95' ],
-    'i96'                                       => [ 'Symphony', 'i96' ],
-    'i97'                                       => [ 'Symphony', 'i97' ],
-    'i98'                                       => [ 'Symphony', 'i98' ],
-    'i99'                                       => [ 'Symphony', 'i99' ],
     'i100'                                      => [ 'Symphony', 'i100' ],
     'i120'                                      => [ 'Symphony', 'i120' ],
     'innova10'                                  => [ 'Symphony', 'innova10' ],
@@ -35852,7 +34833,6 @@ DeviceModels::$ANDROID_MODELS = [
     'innova30'                                  => [ 'Symphony', 'innova30' ],
     'innova 40'                                 => [ 'Symphony', 'innova 40' ],
     'innova 50'                                 => [ 'Symphony', 'Innova 50' ],
-    'INOVA'                                     => [ 'Symphony', 'INOVA' ],
     'MAX 15'                                    => [ 'Symphony', 'MAX 15' ],
     'MAX 16'                                    => [ 'Symphony', 'MAX 16' ],
     'MAX 20'                                    => [ 'Symphony', 'MAX 20' ],
@@ -35862,8 +34842,6 @@ DeviceModels::$ANDROID_MODELS = [
     'MAX 70'                                    => [ 'Symphony', 'MAX 70' ],
     'MAX 100'                                   => [ 'Symphony', 'Max 100' ],
     'P9 Plus'                                   => [ 'Symphony', 'P9+' ],
-    'R30'                                       => [ 'Symphony', 'R30' ],
-    'R40'                                       => [ 'Symphony', 'R40' ],
     'Roar V78'                                  => [ 'Symphony', 'Roar V78' ],
     'roarV95'                                   => [ 'Symphony', 'roarV95' ],
     'roar V150'                                 => [ 'Symphony', 'roar V150' ],
@@ -35882,19 +34860,7 @@ DeviceModels::$ANDROID_MODELS = [
     'SYMTAB25'                                  => [ 'Symphony', 'SYMTAB25', DeviceType::TABLET ],
     'SYMTAB60'                                  => [ 'Symphony', 'SYMTAB60', DeviceType::TABLET ],
     'SYMTAB 80'                                 => [ 'Symphony', 'SYMTAB 80', DeviceType::TABLET ],
-    'V34'                                       => [ 'Symphony', 'V34' ],
-    'V44'                                       => [ 'Symphony', 'V44' ],
-    'V47'                                       => [ 'Symphony', 'V47' ],
-    'V48'                                       => [ 'Symphony', 'V48' ],
-    'V65'                                       => [ 'Symphony', 'V65' ],
-    'V75'                                       => [ 'Symphony', 'V75' ],
     'V75m'                                      => [ 'Symphony', 'V75m' ],
-    'V85'                                       => [ 'Symphony', 'V85' ],
-    'V92'                                       => [ 'Symphony', 'V92' ],
-    'V94'                                       => [ 'Symphony', 'V94' ],
-    'V96'                                       => [ 'Symphony', 'V96' ],
-    'V97'                                       => [ 'Symphony', 'V97' ],
-    'V98'                                       => [ 'Symphony', 'V98' ],
     'V99+'                                      => [ 'Symphony', 'V99+' ],
     'V100'                                      => [ 'Symphony', 'V100' ],
     'V102'                                      => [ 'Symphony', 'V102' ],
@@ -35913,19 +34879,9 @@ DeviceModels::$ANDROID_MODELS = [
     'V142'                                      => [ 'Symphony', 'V142' ],
     'V145'                                      => [ 'Symphony', 'V145' ],
     'V155'                                      => [ 'Symphony', 'V155' ],
-    'Z15'                                       => [ 'Symphony', 'Z15' ],
-    'Z16'                                       => [ 'Symphony', 'Z16' ],
-    'Z20'                                       => [ 'Symphony', 'Z20' ],
-    'Z28'                                       => [ 'Symphony', 'Z28' ],
     'Z30 pro'                                   => [ 'Symphony', 'Z30 pro' ],
-    'Z33'                                       => [ 'Symphony', 'Z33' ],
-    'Z42'                                       => [ 'Symphony', 'Z42' ],
     'Z42 pro'                                   => [ 'Symphony', 'Z42 pro' ],
-    'Z47'                                       => [ 'Symphony', 'Z47' ],
-    'Z55'                                       => [ 'Symphony', 'Z55' ],
     'Z60 plus'                                  => [ 'Symphony', 'Z60 Plus' ],
-    'Z72'                                       => [ 'Symphony', 'Z72' ],
-    'ZVIII'                                     => [ 'Symphony', 'ZVIII' ],
 
     'G7576'                                     => [ 'Synetech', 'Gemini' ],
     'P7579L'                                    => [ 'Synetech', 'Piscis' ],
@@ -35942,9 +34898,6 @@ DeviceModels::$ANDROID_MODELS = [
     'REVVL 2'                                   => [ 'T-Mobile', 'REVVL 2' ],
     'REVVL 2 5052W'                             => [ 'T-Mobile', 'REVVL 2' ],
     'REVVL 2 PLUS'                              => [ 'T-Mobile', 'REVVL 2 PLUS' ],
-    'REVVLRY'                                   => [ 'T-Mobile', 'REVVLRY' ],
-    'REVVLRY+'                                  => [ 'T-Mobile', 'REVVLRY+' ],
-    'REVVLution'                                => [ 'T-Mobile', 'REVVLRY+' ],
     'REVVL V+ 5G'                               => [ 'T-Mobile', 'REVVL V+ 5G' ],
     'T790W'                                     => [ 'T-Mobile', 'REVVL 5G' ],
     'T790Z'                                     => [ 'T-Mobile', 'REVVL 5G' ],
@@ -35961,19 +34914,17 @@ DeviceModels::$ANDROID_MODELS = [
 
     'TA71CA5'                                   => [ 'TA71CA5_JP', 'JP SA COUTO, S.A. MG070A2T' ],
 
-    'EUTB-758 TABI Argos'                       => [ 'Tabi_by_T_GO', 'EUTB 758 Argos' ],
-    'EUTB 758G TABI Argos KIDS'                 => [ 'Tabi_by_T_GO', 'EUTB 758G' ],
+    'EUTB-758 TABI Argos'                       => [ 'Tabi_by_T_GO', 'EUTB 758 Argos', DeviceType::TABLET ],
+    'EUTB 758G TABI Argos KIDS'                 => [ 'Tabi_by_T_GO', 'EUTB 758G', DeviceType::TABLET ],
 
-    'T12 Pro'                                   => [ 'TABWEE', 'T12 Pro RU' ],
-    'V90'                                       => [ 'TABWEE', 'V90T' ],
-    'V90 EEA'                                   => [ 'TABWEE', 'V90' ],
-    'V90 NEU'                                   => [ 'TABWEE', 'V90' ],
-    'V90 US'                                    => [ 'TABWEE', 'V90' ],
-    'W90'                                       => [ 'TABWEE', 'W90 RU' ],
+    'T12 Pro'                                   => [ 'TABWEE', 'T12 Pro RU', DeviceType::TABLET ],
+    'V90 EEA'                                   => [ 'TABWEE', 'V90', DeviceType::TABLET ],
+    'V90 NEU'                                   => [ 'TABWEE', 'V90', DeviceType::TABLET ],
+    'V90 US'                                    => [ 'TABWEE', 'V90', DeviceType::TABLET ],
 
     'TADI TOUCH 1'                              => [ 'TADI', 'TOUCH 1 SERIES' ],
 
-    'TAG Heuer'                                 => [ 'TAG Heuer', 'Connected' ],
+    'TAG Heuer'                                 => [ 'TAG Heuer', 'Connected', DeviceType::WATCH ],
 
     'studybook Tablets'                         => [ 'TAG-TECH', 'TAG Pluto TAB II', DeviceType::TABLET ],
     'TT-III'                                    => [ 'TAG-TECH', 'TAG-TABKIDS', DeviceType::TABLET ],
@@ -36121,10 +35072,8 @@ DeviceModels::$ANDROID_MODELS = [
     'BeyondTV2'                                 => [ 'TCL', 'BeyondTV2', DeviceType::TELEVISION ],
     'BPL TV'                                    => [ 'TCL', 'Percee TV', DeviceType::TELEVISION ],
     'MICROMAX TV'                               => [ 'TCL', 'Percee TV', DeviceType::TELEVISION ],
-    'movo'                                      => [ 'TCL', 'LE50UHDE5692G' ],
     'movo la'                                   => [ 'TCL', 'L55E6700UDS' ],
     'Percee TV'                                 => [ 'TCL', 'Percee TV', DeviceType::TELEVISION ],
-    'ProjectorC1'                               => [ 'TCL', 'ProjectorC1' ],
     'SANYO TV'                                  => [ 'TCL', 'Percee TV', DeviceType::TELEVISION ],
     'SH-C03'                                    => [ 'TCL', 'AQUOS V6' ],
     'SH-C04'                                    => [ 'TCL', 'AQUOS V6 plus' ],
@@ -36277,18 +35226,14 @@ DeviceModels::$ANDROID_MODELS = [
     'P11-F102-MT8781-EEA'                       => [ 'TECHcomputer', 'P11 F102-MT8781' ],
     'P31-F102-T606-EEA'                         => [ 'TECHcomputer', 'P31-F102-T606' ],
 
-    'TLPADNEO'                                  => [ 'TECHLIFE', 'TLPADNEO a', DeviceType::TABLET ],
     'TLPADPRO1'                                 => [ 'TECHLIFE', 'Pad Pro 12"', DeviceType::TABLET ],
 
-    'cooper'                                    => [ 'Technicolor', 'Euskaltel' ],
     'CWM19'                                     => [ 'Technicolor', 'WOW! Sapphire' ],
-    'pearl'                                     => [ 'Technicolor', 'NETBOX' ],
-    'uiw4030dnm'                                => [ 'Technicolor', 'NETBOX' ],
+    'uiw4030dnm'                                => [ 'Technicolor', 'NETBOX', DeviceType::TELEVISION ],
 
     'QUANTUM ZIRCON 11Q801'                     => [ 'Technopc', 'QUANTUM ZIRCON 11Q801 TR' ],
     'Signtech 12NS'                             => [ 'Technopc', 'Zircon 12NS' ],
 
-    '732'                                       => [ 'Techpad', 'Tech732' ],
     '816x'                                      => [ 'Techpad', 'Tech Pad', DeviceType::TABLET ],
     'Tech Pad X10'                              => [ 'Techpad', 'Tech Pad X10B', DeviceType::TABLET ],
 
@@ -36423,7 +35368,6 @@ DeviceModels::$ANDROID_MODELS = [
     'P85 EEA'                                   => [ 'Teclast', 'P85' ],
     'P85 ROW'                                   => [ 'Teclast', 'P85' ],
     'P85 RUS'                                   => [ 'Teclast', 'P85 RUS' ],
-    'P85Kids ROW'                               => [ 'Teclast', 'P85Kids' ],
     'P85Pro EEA'                                => [ 'Teclast', 'P85Pro' ],
     'P85Pro ROW'                                => [ 'Teclast', 'P85Pro' ],
     'P85T EEA'                                  => [ 'Teclast', 'P85T' ],
@@ -36517,7 +35461,6 @@ DeviceModels::$ANDROID_MODELS = [
     'DP8D'                                      => [ 'Tecno', 'DroiPad 8Ⅱ', DeviceType::TABLET ],
     'DP10A'                                     => [ 'Tecno', 'Droipad10', DeviceType::TABLET ],
     'DP10APro'                                  => [ 'Tecno', 'DP10APro-SLA1' ],
-    'H7S'                                       => [ 'Tecno', 'H7S' ],
     'Phantom6'                                  => [ 'Tecno', 'Phantom6' ],
     'Phantom6-Plus'                             => [ 'Tecno', 'Phantom6 plus' ],
     'Phantom6S'                                 => [ 'Tecno', 'Phantom6S' ],
@@ -36820,9 +35763,6 @@ DeviceModels::$ANDROID_MODELS = [
     'TECNO P703'                                => [ 'Tecno', 'DroiPad 7F', DeviceType::TABLET ],
     'TECNO P704'                                => [ 'Tecno', 'Tab', DeviceType::TABLET ],
     'TECNO P704a'                               => [ 'Tecno', 'Tab', DeviceType::TABLET ],
-    'TECNO PhonePad 3'                          => [ 'Tecno', 'PhonePad 3' ],
-    'TECNO PP7E-DLA1'                           => [ 'Tecno', 'PhonePad 7 II' ],
-    'TECNO PP7E-SLA1'                           => [ 'Tecno', 'PhonePad 7 II' ],
     'TECNO PR651'                               => [ 'Tecno', 'SPARK 7' ],
     'TECNO PR651E'                              => [ 'Tecno', 'SPARK 7' ],
     'TECNO PR651H'                              => [ 'Tecno', 'SPARK 7' ],
@@ -36902,7 +35842,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SmartTAB 1002'                             => [ 'Teleepoch', 'Essentiel B SmartTab 1002', DeviceType::TABLET ],
     'U680C'                                     => [ 'Teleepoch', 'UMX U680C' ],
 
-    'TE1'                                       => [ 'Telefunken', 'Enjoy TE1' ],
     'TEL-73GIQA'                                => [ 'Telefunken', 'TEL-73GIQA' ],
     'TEL-73GIQA11'                              => [ 'Telefunken', 'TEL-73GIQA11' ],
     'TEL-74GIQA'                                => [ 'Telefunken', 'TEL-74GIQA' ],
@@ -36916,12 +35855,11 @@ DeviceModels::$ANDROID_MODELS = [
     'TELEFUNKEN SMART TV'                       => [ 'Telefunken', 'SMART TV', DeviceType::TELEVISION ],
     'TelefunkenTV'                              => [ 'Telefunken', 'TelefunkenTV', DeviceType::TELEVISION ],
     'TF5X'                                      => [ 'Telefunken', 'TF5X' ],
-    'TF6'                                       => [ 'Telefunken', 'TF6' ],
     'TF501 EC'                                  => [ 'Telefunken', 'TF501 EC' ],
     'TF600'                                     => [ 'Telefunken', 'TF600' ],
     'VP73 Telefunken'                           => [ 'Telefunken', 'VP73 Telefunken' ],
 
-    'TADAAM Box'                                => [ 'Telenet', 'Tadaam' ],
+    'TADAAM Box'                                => [ 'Telenet', 'Tadaam', DeviceType::TELEVISION ],
 
     'Elite57'                                   => [ 'Telenor', 'Elite57' ],
     'Infinity a'                                => [ 'Telenor', 'Infinity a' ],
@@ -36940,11 +35878,11 @@ DeviceModels::$ANDROID_MODELS = [
     'Telenor Mediahubb'                         => [ 'Telenor', 'Mediahubb' ],
     'Telenor Smart 4G'                          => [ 'Telenor', 'Smart4G' ],
 
-    'TL-5 ROW'                                  => [ 'Teletab', 'TL-5' ],
-    'TL 4 ROW'                                  => [ 'Teletab', 'TL 4' ],
+    'TL-5 ROW'                                  => [ 'Teletab', 'TL-5', DeviceType::TABLET ],
+    'TL 4 ROW'                                  => [ 'Teletab', 'TL 4', DeviceType::TABLET ],
 
     'DV8919X-EE'                                => [ 'Telia', 'DV8919X-KET' ],
-    'Telia Play Box'                            => [ 'Telia', 'Nordic STB' ],
+    'Telia Play Box'                            => [ 'Telia', 'Nordic STB', DeviceType::TELEVISION ],
 
     'Telma Titan 4G'                            => [ 'Telma', 'TITAN' ],
 
@@ -36952,12 +35890,9 @@ DeviceModels::$ANDROID_MODELS = [
     'TE590P E'                                  => [ 'TeloSystems', 'TE590P' ],
     'TE590P O'                                  => [ 'TeloSystems', 'TE590P' ],
 
-    'M1s'                                       => [ 'Telpo', 'M1' ],
     'M8 for arm64'                              => [ 'Telpo', 'M8' ],
     'M10 for arm64'                             => [ 'Telpo', 'M10' ],
-    'Mobile POS'                                => [ 'Telpo', 'M1T' ],
     'P9 arm64'                                  => [ 'Telpo', 'P9' ],
-    'Pos terminal'                              => [ 'Telpo', 'M10B' ],
 
     'HMB2213PW22TS'                             => [ 'Telus', 'Pik TV Media Box', DeviceType::TELEVISION ],
 
@@ -37002,13 +35937,8 @@ DeviceModels::$ANDROID_MODELS = [
     'TM-5702'                                   => [ 'teXet', 'TM-5702' ],
     'TM-5703'                                   => [ 'teXet', 'TM-5703' ],
 
-    'HDBC'                                      => [ 'TheNudge', 'HyundaiIT Smartboard Ci' ],
-    'HDBN'                                      => [ 'TheNudge', 'HyundaiIT Smartboard Ai' ],
-    'HDJN'                                      => [ 'TheNudge', 'Smartboard Ai' ],
-
     'Knight 2'                                  => [ 'THL', 'Knight 2' ],
 
-    '270'                                       => [ 'Thomson', '270' ],
     '5014G'                                     => [ 'Thomson', '5014G' ],
     'Delight TH201'                             => [ 'Thomson', 'Delight TH201' ],
     'EBK 5014G'                                 => [ 'Thomson', 'EBK 5014G' ],
@@ -37062,7 +35992,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'TIS001-T2'                                 => [ 'Tigers', 'TIS001' ],
 
-    'TIMVISION Crystal'                         => [ 'TIM', 'TIMVISION Box' ],
+    'TIMVISION Crystal'                         => [ 'TIM', 'TIMVISION Box', DeviceType::TELEVISION ],
 
     'Metal Tablet 10'                           => [ 'TJC', 'Metal Tablet', DeviceType::TABLET ],
 
@@ -37080,7 +36010,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'TL66'                                      => [ 'Tonino Lamborghini', 'Antares' ],
 
-    'KIDS707A-708'                              => [ 'TOPELOTEK', 'KIDS707A 708A' ],
     'ZIDS 701'                                  => [ 'TOPELOTEK', 'ZIDS701 A' ],
 
     'mdt865'                                    => [ 'Topicon', 'mdt865 gms' ],
@@ -37122,7 +36051,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SmartTV FFM'                               => [ 'Toshiba', 'taishan-jpT', DeviceType::TELEVISION ],
     'ToshibaTV'                                 => [ 'Toshiba', 'ToshibaTV', DeviceType::TELEVISION ],
     'Toshiba TV with MIC'                       => [ 'Toshiba', 'TV with MIC', DeviceType::TELEVISION ],
-    'TOSPASB'                                   => [ 'Toshiba', 'STB10' ],
     'U7900'                                     => [ 'Toshiba', 'laoshan Toshiba' ],
 
     'TouchView Companion'                       => [ 'Touchview Interactive', 'SD ODMGM02' ],
@@ -37154,19 +36082,15 @@ DeviceModels::$ANDROID_MODELS = [
     'SmarTab-8'                                 => [ 'Treq', 'SmarTab-8', DeviceType::TABLET ],
 
     'KID-Tab-7-S03'                             => [ 'Trevi', 'KID-Tab-7-S03', DeviceType::TABLET ],
-    'KID TAB 7 S02'                             => [ 'Trevi', 'Retailer Stores' ],
+    'KID TAB 7 S02'                             => [ 'Trevi', 'Retailer Stores', DeviceType::TABLET ],
     'KIDTAB 7 S04'                              => [ 'Trevi', 'KIDTAB 7 S04', DeviceType::TABLET ],
     'Tab104GS2'                                 => [ 'Trevi', 'Tab104GS2', DeviceType::TABLET ],
 
     'A23 Max'                                   => [ 'Trident', 'A23 Max' ],
-    'A24'                                       => [ 'Trident', 'A24' ],
-    'A25'                                       => [ 'Trident', 'A25' ],
     'Trident A75 Pro Max'                       => [ 'Trident', 'A75 Pro Max' ],
 
-    'DUO'                                       => [ 'Trimble Navigation', 'Trimble DUO' ],
     'MobileMapper50 4G'                         => [ 'Trimble Navigation', 'MM50' ],
     'MobileMapper60'                            => [ 'Trimble Navigation', 'TDC600/MM60' ],
-    'PD5'                                       => [ 'Trimble Navigation', 'MobileDisplayTerminal' ],
     'TDC6'                                      => [ 'Trimble Navigation', 'Trimble TDC6' ],
     'TDC100 4G'                                 => [ 'Trimble Navigation', 'MM50' ],
     'TDC100 WiFi'                               => [ 'Trimble Navigation', 'MM50' ],
@@ -37214,7 +36138,7 @@ DeviceModels::$ANDROID_MODELS = [
 
     'ITP-R408W'                                 => [ 'TUNTUN English', 'DREAM PAD', DeviceType::TABLET ],
 
-    'TU7 18222'                                 => [ 'TUPAD', 'TU7 58212 18222' ],
+    'TU7 18222'                                 => [ 'TUPAD', 'TU7 58212 18222', DeviceType::TABLET ],
 
     'Fire II WiFi'                              => [ 'Turbo-X', 'Fire II (2GB) Tablet 10.1" WIFI', DeviceType::TABLET ],
     'TURBO-X Android TV'                        => [ 'Turbo-X', 'Android TV', DeviceType::TELEVISION ],
@@ -37223,20 +36147,15 @@ DeviceModels::$ANDROID_MODELS = [
     'TURBO-X UHD Android TV'                    => [ 'Turbo-X', 'Greek and Bulgarian', DeviceType::TELEVISION ],
     'Turbo X8'                                  => [ 'Turbo-X', 'Turbo X8' ],
 
-    'Turbokids Star'                            => [ 'Turbokids', 'TurbokidsStarA100' ],
-
     'TN800A1'                                   => [ 'Turbonet', 'TurboTab E1', DeviceType::TABLET ],
 
-    'TurboX Ray'                                => [ 'Turbopad', 'TurboX' ],
+    'TurboX Ray'                                => [ 'Turbopad', 'TurboX', DeviceType::TABLET ],
 
     'TV StickL'                                 => [ 'TVCore', 'ts401l', DeviceType::TELEVISION ],
 
     '2E E450 2018'                              => [ 'TWOE', '2E E450A 2018' ],
 
     'UD SMART TV'                               => [ 'UD (EU)', 'UD', DeviceType::TELEVISION ],
-
-    'UT2'                                       => [ 'ugee', 'UT1Lite NOEEA' ],
-    'UT3'                                       => [ 'ugee', 'UT3 Drawing Pad', DeviceType::TABLET ],
 
     'U3 EEA'                                    => [ 'UJJ(SZ)', 'U3' ],
     'U3 US'                                     => [ 'UJJ(SZ)', 'U3' ],
@@ -37387,11 +36306,10 @@ DeviceModels::$ANDROID_MODELS = [
     '8Qa 3G'                                    => [ 'Umax', 'MediaTek' ],
     '10A LTE eea'                               => [ 'Umax', '10A LTE' ],
     'VB 10Q Plus'                               => [ 'Umax', 'VisionBook10Q' ],
-    'VisionBook 10Qa 3G'                        => [ 'Umax', '10Qa 3G' ],
 
     '3Q-3'                                      => [ 'Umidigi', 'G5 Tab', DeviceType::TABLET ],
     'A3-Pro'                                    => [ 'Umidigi', 'G5 Tab', DeviceType::TABLET ],
-    'AblePad'                                   => [ 'Umidigi', 'MT02' ],
+    'AblePad'                                   => [ 'Umidigi', 'MT02', DeviceType::TABLET ],
     'FunPad-8-WIFI'                             => [ 'Umidigi', 'G1 Tab Mini', DeviceType::TABLET ],
     'MP01'                                      => [ 'Umidigi', 'A11S' ],
     'MP02'                                      => [ 'Umidigi', 'Power 5S' ],
@@ -37458,18 +36376,13 @@ DeviceModels::$ANDROID_MODELS = [
     'Jelly 2E'                                  => [ 'Unihertz', 'Jelly 2E' ],
     'Jelly Max'                                 => [ 'Unihertz', 'Jelly Max' ],
     'Jelly Star'                                => [ 'Unihertz', 'Jelly Star' ],
-    'Luna'                                      => [ 'Unihertz', 'Luna' ],
     'TANK 01'                                   => [ 'Unihertz', 'TANK 01' ],
-    'Ticktock'                                  => [ 'Unihertz', 'Ticktock' ],
     'TickTock-S'                                => [ 'Unihertz', 'TickTock-S' ],
-    'Titan'                                     => [ 'Unihertz', 'Titan' ],
     'Titan 2'                                   => [ 'Unihertz', 'Titan 2' ],
     'Titan Slim'                                => [ 'Unihertz', 'Titan Slim' ],
     'UNIA62 S01'                                => [ 'Unihertz', 'TickTock-E' ],
 
     'Unionaire Android TV'                      => [ 'Unionaire', 'UnionaireATV4K', DeviceType::TELEVISION ],
-
-    's6w'                                       => [ 'Uniscope', 's6w' ],
 
     'EA320'                                     => [ 'Unitech', 'EA320' ],
     'EA500Plus'                                 => [ 'Unitech', 'EA500Plus' ],
@@ -37493,8 +36406,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Unitel SMART 4G II SP136'                  => [ 'unitel', 'SMART 4G II' ],
     'Unitel Smart III 4G SP160A'                => [ 'unitel', 'SMART 4G III' ],
-
-    'UNIDEAS'                                   => [ 'UNITRADING', 'IFPD' ],
 
     'UB101'                                     => [ 'Unnecto', 'UB101 albssl' ],
     'UB202'                                     => [ 'Unnecto', 'UB202 albssl' ],
@@ -37558,8 +36469,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Z1 EEA'                                    => [ 'Vankyo', 'Z1' ],
     'Z4 EEA'                                    => [ 'Vankyo', 'Z4' ],
 
-    'G4'                                        => [ 'VANTEC', 'telma i401' ],
-
     'L10 T06 EEA'                               => [ 'VASOUN', 'L10 T06' ],
     'L10 T08 EEA'                               => [ 'VASOUN', 'L10 T08' ],
     'L10 T10 EEA'                               => [ 'VASOUN', 'L10 T10' ],
@@ -37567,7 +36476,7 @@ DeviceModels::$ANDROID_MODELS = [
     'L10-T02-EEA'                               => [ 'VASOUN', 'L10-T02' ],
     'L10-T11-EEA'                               => [ 'VASOUN', 'L10-T11' ],
     'L10-T17-EEA'                               => [ 'VASOUN', 'L10-T17' ],
-    'VISION Tab'                                => [ 'VASOUN', 'L10-T02' ],
+    'VISION Tab'                                => [ 'VASOUN', 'L10-T02', DeviceType::TABLET ],
 
     'KindPad SA8 EEA'                           => [ 'Vastking', 'KindPad SA8', DeviceType::TABLET ],
     'KingPad K10 EEA'                           => [ 'Vastking', 'KingPad K10', DeviceType::TABLET ],
@@ -37579,8 +36488,6 @@ DeviceModels::$ANDROID_MODELS = [
     'KingPad Z10S EEA'                          => [ 'Vastking', 'KingPad Z10S', DeviceType::TABLET ],
 
     'v7-EEA'                                    => [ 'vatenick', 'v7' ],
-
-    'UIT'                                       => [ 'VECT', 'IFPD' ],
 
     'VEGA 4K Android TV'                        => [ 'Vega', 'European and African countries', DeviceType::TELEVISION ],
     'VEGA FHD Android TV'                       => [ 'Vega', 'Tunisa, Europe and Algeria', DeviceType::TELEVISION ],
@@ -37617,7 +36524,6 @@ DeviceModels::$ANDROID_MODELS = [
     'QTAXIA1'                                   => [ 'Verizon Wireless', 'Ellipsis ® 10 HD' ],
 
     'G1701'                                     => [ 'Vertex', 'S1' ],
-    'IL-5865-PRO'                               => [ 'Vertex', 'Interactive-Multimedia-Display' ],
     'Impress Calypso'                           => [ 'Vertex', 'Calypso' ],
     'IMPRESS CLICK'                             => [ 'Vertex', 'Impress Click (3G)' ],
     'IMPRESS ECLIPSE'                           => [ 'Vertex', 'Impress Eclipse (4G)' ],
@@ -37626,8 +36532,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Impress Spring'                            => [ 'Vertex', 'Impress Spring (4G)' ],
     'Impress Vega'                              => [ 'Vertex', 'Impress Vega (4G)' ],
     'Pro P310 4G'                               => [ 'Vertex', 'Pro P300 4G' ],
-    'Sun'                                       => [ 'Vertex', 'Impress Sun' ],
-    'Tiger'                                     => [ 'Vertex', 'Impress Tiger' ],
 
     'ASTER P'                                   => [ 'Vertu', 'ASTER P' ],
     'CONSTELLATION X'                           => [ 'Vertu', 'Constellation X' ],
@@ -37663,11 +36567,9 @@ DeviceModels::$ANDROID_MODELS = [
     'verykool Wave Pro s5021'                   => [ 'verykool', 's5021' ],
 
     '10.1Myros'                                 => [ 'Vestel', 'VP100+' ],
-    'Farabi'                                    => [ 'Vestel', 'Farabi' ],
     'S7252'                                     => [ 'Vestel', 'S7252' ],
-    'S TAB 10\'\' II'                           => [ 'Vestel', 'VT10E2' ],
+    'S TAB 10\'\' II'                           => [ 'Vestel', 'VT10E2', DeviceType::TABLET ],
     'V3 5580 Dual'                              => [ 'Vestel', 'V3 5580 Dual' ],
-    'V6S'                                       => [ 'Vestel', 'Venus V6 S' ],
     'Venus E2 Plus'                             => [ 'Vestel', 'Venus E2 Plus' ],
     'Venus E3'                                  => [ 'Vestel', 'Venus E3' ],
     'Venus E4'                                  => [ 'Vestel', 'Venus E4' ],
@@ -37709,13 +36611,13 @@ DeviceModels::$ANDROID_MODELS = [
     'VT10E2'                                    => [ 'Vestel', 'VT10E2' ],
     'VT97PRO'                                   => [ 'Vestel', 'V TAB 9.7\'\' PRO', DeviceType::TABLET ],
     'VT785P2-Celcus'                            => [ 'Vestel', 'VT785P2' ],
-    'VT785P2-Cleverpad'                         => [ 'Vestel', 'VT785P2' ],
+    'VT785P2-Cleverpad'                         => [ 'Vestel', 'VT785P2', DeviceType::TABLET ],
     'VT785P2-Finlux'                            => [ 'Vestel', 'VT785P2' ],
     'VT785P2-Vestel'                            => [ 'Vestel', 'VT785P2' ],
     'V TAB 7 LITE II'                           => [ 'Vestel', 'V TAB 7\'\' LITE II', DeviceType::TABLET ],
-    'V TAB 7.85\'\' LITE'                       => [ 'Vestel', 'VT785P2' ],
+    'V TAB 7.85\'\' LITE'                       => [ 'Vestel', 'VT785P2', DeviceType::TABLET ],
     'VTAB7LITEII'                               => [ 'Vestel', 'V TAB 7" LITE II', DeviceType::TABLET ],
-    'V TAB 10\'\' LITE'                         => [ 'Vestel', 'VT10E2' ],
+    'V TAB 10\'\' LITE'                         => [ 'Vestel', 'VT10E2', DeviceType::TABLET ],
     'V TAB 1040'                                => [ 'Vestel', 'VTAB 1040', DeviceType::TABLET ],
     'V TAB 1049'                                => [ 'Vestel', 'VTAB1049', DeviceType::TABLET ],
     'V TAB 1050'                                => [ 'Vestel', 'VTAB1050', DeviceType::TABLET ],
@@ -37736,7 +36638,7 @@ DeviceModels::$ANDROID_MODELS = [
     'V TAB c1'                                  => [ 'Vestel', 'V TAB c1', DeviceType::TABLET ],
     'V TAB Z1'                                  => [ 'Vestel', 'V TAB Z1', DeviceType::TABLET ],
     'V TAB Z1 A'                                => [ 'Vestel', 'VTABZ1A', DeviceType::TABLET ],
-    'V TAB Z1 PRO'                              => [ 'Vestel', 'ARWEN' ],
+    'V TAB Z1 PRO'                              => [ 'Vestel', 'ARWEN', DeviceType::TABLET ],
     'V TAB Z2 LTE'                              => [ 'Vestel', 'V TAB Z2 LTE', DeviceType::TABLET ],
     'V Tab Z2 LTE A'                            => [ 'Vestel', 'VTABZ2A', DeviceType::TABLET ],
 
@@ -37756,7 +36658,7 @@ DeviceModels::$ANDROID_MODELS = [
     'V8802'                                     => [ 'Viettel', 'V8802' ],
     'ViettelTV 4K BOX'                          => [ 'Viettel', 'ViettelTV 4K BOX', DeviceType::TELEVISION ],
 
-    'Viewedge Tab 11'                           => [ 'VIEWEDGE', 'V11' ],
+    'Viewedge Tab 11'                           => [ 'VIEWEDGE', 'V11', DeviceType::TABLET ],
 
     'IFP34'                                     => [ 'ViewSonic', 'IFP34' ],
     'IFP41 1'                                   => [ 'ViewSonic', 'IFP41 1 Series' ],
@@ -37777,14 +36679,14 @@ DeviceModels::$ANDROID_MODELS = [
     'ViewSonic smart'                           => [ 'ViewSonic', 'Technologies India private Limited' ],
     'VPC-A31-O1'                                => [ 'ViewSonic', 'VPC-A31-O1' ],
     'VSD242'                                    => [ 'ViewSonic', 'VSD242' ],
-    'VS EDLA Box'                               => [ 'ViewSonic', 'VS EDLA Box' ],
+    'VS EDLA Box'                               => [ 'ViewSonic', 'VS EDLA Box', DeviceType::TELEVISION ],
     'vsi7q 1'                                   => [ 'ViewSonic', 'ViewPadi7Q', DeviceType::TABLET ],
     'vsi7q 1 coho'                              => [ 'ViewSonic', 'ViewPadi7Q', DeviceType::TABLET ],
     'vsi8q 1'                                   => [ 'ViewSonic', 'ViewPadi8Q', DeviceType::TABLET ],
     'vsi8q 1 coho'                              => [ 'ViewSonic', 'ViewPadi8Q', DeviceType::TABLET ],
 
     'P32 Pro'                                   => [ 'VIKUSHA', 'VZ-30Pro' ],
-    'Pad12pro'                                  => [ 'VIKUSHA', 'V M1' ],
+    'Pad12pro'                                  => [ 'VIKUSHA', 'V M1', DeviceType::TABLET ],
     'V-Z70Plus'                                 => [ 'VIKUSHA', 'V-Z70' ],
     'VZ-30'                                     => [ 'VIKUSHA', 'VZ-30Pro' ],
 
@@ -37863,8 +36765,6 @@ DeviceModels::$ANDROID_MODELS = [
     'VIVAX TV'                                  => [ 'Vivax', 'TV', DeviceType::TELEVISION ],
 
     'VIVIMAGE A10 EEA'                          => [ 'VIVIMAGE', 'A10' ],
-
-    'EK4'                                       => [ 'VIVITEK', 'NovoTouch' ],
 
     'I1927'                                     => [ 'Vivo', 'I1927' ],
     'I1928'                                     => [ 'Vivo', 'I1928' ],
@@ -38542,14 +37442,12 @@ DeviceModels::$ANDROID_MODELS = [
     'XR6M10'                                    => [ 'Vizio', 'XR6M10' ],
     'XR6P10'                                    => [ 'Vizio', 'XR6P10' ],
 
-    'VKONEBOX'                                  => [ 'VK DIGITAL', 'VKONBOX' ],
-
     'VK4000'                                    => [ 'Vkworld', 'VK400' ],
 
     'VL68'                                      => [ 'VL Wireless Inc', 'VL68 Lite' ],
 
-    'VNPT SmartBox 3'                           => [ 'VNPT Technology', 'VNPT SmartBox' ],
-    'VNTTab2'                                   => [ 'VNPT Technology', 'VNPTTechnology' ],
+    'VNPT SmartBox 3'                           => [ 'VNPT Technology', 'VNPT SmartBox', DeviceType::TELEVISION ],
+    'VNTTab2'                                   => [ 'VNPT Technology', 'VNPTTechnology', DeviceType::TABLET ],
 
     'VOCAL V0CoreN'                             => [ 'Vocal', 'V0 Core' ],
 
@@ -38573,7 +37471,7 @@ DeviceModels::$ANDROID_MODELS = [
     'VFD 630'                                   => [ 'Vodafone', 'Smart N10' ],
     'VFD 730'                                   => [ 'Vodafone', 'Smart V10' ],
     'V Lite 3'                                  => [ 'Vodafone', 'V Lite 3' ],
-    'Vodacom Power Tab 10'                      => [ 'Vodafone', 'VF-1296' ],
+    'Vodacom Power Tab 10'                      => [ 'Vodafone', 'VF-1296', DeviceType::TABLET ],
     'VODAFONE TV'                               => [ 'Vodafone', 'TV', DeviceType::TELEVISION ],
     'Vodafone TV 3'                             => [ 'Vodafone', 'TV 3', DeviceType::TELEVISION ],
     'Vodafone TV Hub'                           => [ 'Vodafone', 'TV Hub', DeviceType::TELEVISION ],
@@ -38595,7 +37493,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Volt S A7'                                 => [ 'Vonino', 'Volt S' ],
     'Xavy L8'                                   => [ 'Vonino', 'Xavy L8 A6' ],
     'Xavy T7'                                   => [ 'Vonino', 'Xavy T7 A6' ],
-    'Xylo'                                      => [ 'Vonino', 'Xylo Z' ],
     'Zun X'                                     => [ 'Vonino', 'Zun X A6' ],
     'ZUN XO'                                    => [ 'Vonino', 'ZUN XO A6' ],
 
@@ -38608,7 +37505,6 @@ DeviceModels::$ANDROID_MODELS = [
     'VOTO V2i'                                  => [ 'VOTO', 'V2i`' ],
     'VOTO V3'                                   => [ 'VOTO', 'V3' ],
     'VOTO V5X'                                  => [ 'VOTO', 'V5X' ],
-    'VX'                                        => [ 'VOTO', 'VX' ],
 
     'Pseries 2K Android TV'                     => [ 'VOXelectronics', '2K Android TV', DeviceType::TELEVISION ],
 
@@ -38628,9 +37524,6 @@ DeviceModels::$ANDROID_MODELS = [
     'N8 EEA'                                    => [ 'VUCATIMES', 'N8' ],
     'VucaPad NS20 EEA'                          => [ 'VUCATIMES', 'VucaPad NS20', DeviceType::TABLET ],
 
-    '7LV'                                       => [ 'Vue Micro', 'Vue7LV' ],
-    '81V'                                       => [ 'Vue Micro', 'Vue81V' ],
-
     'HT0704W08'                                 => [ 'Vulcan', 'Koral 7W4' ],
     'Hyundai Eternity G57'                      => [ 'Vulcan', 'Eternity G57' ],
     'VP5004A'                                   => [ 'Vulcan', 'Tempo 5' ],
@@ -38645,12 +37538,10 @@ DeviceModels::$ANDROID_MODELS = [
     'VT1002A16'                                 => [ 'Vulcan', 'Rhyme 10A' ],
     'VT1003J16'                                 => [ 'Vulcan', 'Rhyme 10J' ],
 
-    'Surftab WAF'                               => [ 'Waf', 'THMTKAW01216' ],
+    'Surftab WAF'                               => [ 'Waf', 'THMTKAW01216', DeviceType::TABLET ],
 
     'G 4K TV Dongle'                            => [ 'Walton', 'G 4K TV Dongle', DeviceType::TELEVISION ],
     'LT750'                                     => [ 'Walton', 'LT750' ],
-    'N28'                                       => [ 'Walton', 'NEXG N28' ],
-    'N76'                                       => [ 'Walton', 'NEXG N76' ],
     'NEXG N8'                                   => [ 'Walton', 'NEXG N8' ],
     'NEXG N25'                                  => [ 'Walton', 'NEXG N25' ],
     'NEXG N26'                                  => [ 'Walton', 'NEXG N26' ],
@@ -38830,7 +37721,6 @@ DeviceModels::$ANDROID_MODELS = [
     'WLT710M'                                   => [ 'Wexler', 'WLT710M' ],
 
     'KT1028'                                    => [ 'Whitedeer', 'KT1028A' ],
-    'X7L'                                       => [ 'Whitedeer', 'X7' ],
 
     'WIDEVU Google TV'                          => [ 'Widevu', '4K ATV5S', DeviceType::TELEVISION ],
     'WIDEVU Smart TV'                           => [ 'Widevu', 'korea', DeviceType::TELEVISION ],
@@ -38841,19 +37731,14 @@ DeviceModels::$ANDROID_MODELS = [
     'B-KOOL'                                    => [ 'Wiko', 'B-KOOL' ],
     'C210AE'                                    => [ 'Wiko', 'C210AE' ],
     'CAPT-AN00'                                 => [ 'Wiko', 'T30' ],
-    'FREDDY'                                    => [ 'Wiko', 'FREDDY' ],
-    'Golf'                                      => [ 'Wiko', 'IGGY' ],
     'HIGHWAY 4G'                                => [ 'Wiko', 'HIGHWAY 4G' ],
     'HIGHWAY STAR'                              => [ 'Wiko', 'HIGHWAY STAR' ],
-    'JERRY'                                     => [ 'Wiko', 'JERRY' ],
     'JERRY2'                                    => [ 'Wiko', 'JERRY2' ],
     'JERRY MAX'                                 => [ 'Wiko', 'JERRY MAX' ],
     'K-KOOL'                                    => [ 'Wiko', 'K-KOOL' ],
-    'KENNY'                                     => [ 'Wiko', 'KENNY' ],
     'LENNY3 MAX'                                => [ 'Wiko', 'LENNY3 MAX' ],
     'Lenny4 Plus'                               => [ 'Wiko', 'Lenny4 Plus' ],
     'M10 Lite'                                  => [ 'Wiko', 'M10 Lite' ],
-    'MACARON'                                   => [ 'Wiko', 'MACARON' ],
     'P4903JP'                                   => [ 'Wiko', 'P4903JP' ],
     'PULP FAB'                                  => [ 'Wiko', 'PULP FAB' ],
     'PULP FAB 4G'                               => [ 'Wiko', 'PULP FAB 4G' ],
@@ -38863,17 +37748,13 @@ DeviceModels::$ANDROID_MODELS = [
     'RAINBOW UP'                                => [ 'Wiko', 'RAINBOW UP' ],
     'RAINBOW UP 4G'                             => [ 'Wiko', 'RAINBOW UP 4G' ],
     'Ridge 4G-Fever'                            => [ 'Wiko', 'FEVER' ],
-    'ROBBY'                                     => [ 'Wiko', 'ROBBY' ],
     'ROBBY2'                                    => [ 'Wiko', 'ROBBY2' ],
-    'SELFY'                                     => [ 'Wiko', 'SELFY' ],
     'SELFY 4G'                                  => [ 'Wiko', 'SELFY 4G' ],
     'SLIDE2'                                    => [ 'Wiko', 'PULP FAB' ],
-    'SUNNY'                                     => [ 'Wiko', 'SUNNY' ],
     'SUNNY2'                                    => [ 'Wiko', 'SUNNY2' ],
     'Sunny2 Plus'                               => [ 'Wiko', 'Sunny2 Plus' ],
     'Sunny3 Mini'                               => [ 'Wiko', 'Sunny3 Mini' ],
     'SUNNY MAX'                                 => [ 'Wiko', 'SUNNY MAX' ],
-    'TOMMY'                                     => [ 'Wiko', 'TOMMY' ],
     'TOMMY2'                                    => [ 'Wiko', 'TOMMY2' ],
     'Tommy2 Plus'                               => [ 'Wiko', 'Tommy2 Plus' ],
     'Tommy3'                                    => [ 'Wiko', 'Tommy3' ],
@@ -38884,7 +37765,6 @@ DeviceModels::$ANDROID_MODELS = [
     'U FEEL FAB'                                => [ 'Wiko', 'U FEEL FAB' ],
     'U FEEL GO'                                 => [ 'Wiko', 'U FEEL GO' ],
     'U PULSE'                                   => [ 'Wiko', 'U PULSE' ],
-    'VHEM'                                      => [ 'Wiko', '10' ],
     'W-K130-BYT'                                => [ 'Wiko', 'Y50' ],
     'W-K130-EEA'                                => [ 'Wiko', 'Y50' ],
     'W-K130-OPE'                                => [ 'Wiko', 'Y50' ],
@@ -38894,7 +37774,6 @@ DeviceModels::$ANDROID_MODELS = [
     'W-K211-OPE'                                => [ 'Wiko', 'Y51' ],
     'W-K211-TH'                                 => [ 'Wiko', 'Sunny5 Lite' ],
     'W-K211-TVM'                                => [ 'Wiko', 'Sunny5 Lite' ],
-    'W-K360-TV'                                 => [ 'Wiko', 'sunny4 Plus' ],
     'W-K380-TH'                                 => [ 'Wiko', 'Sunny5' ],
     'W-K380-TVM'                                => [ 'Wiko', 'Sunny5' ],
     'W-K380-TVM2G'                              => [ 'Wiko', 'Sunny5' ],
@@ -38976,14 +37855,11 @@ DeviceModels::$ANDROID_MODELS = [
     'Wiko U316AT'                               => [ 'Wiko', 'Life 3' ],
     'Wiko U520AS'                               => [ 'Wiko', 'U520AS' ],
     'Wiko U614AS'                               => [ 'Wiko', 'Ride 3' ],
-    'WIM'                                       => [ 'Wiko', 'WIM' ],
     'W K300S'                                   => [ 'Wiko', 'K300S' ],
     'W P130'                                    => [ 'Wiko', 'W P130' ],
     'W P200CM'                                  => [ 'Wiko', 'W P200CM' ],
 
     'Wileyfox Swift 2 Plus'                     => [ 'Wileyfox', 'Swift 2' ],
-
-    'W7'                                        => [ 'Wings', 'W7 Q' ],
 
     'Wink Glory SE'                             => [ 'Wink', 'Glory SE' ],
     'Wink Share SE'                             => [ 'Wink', 'Share SE' ],
@@ -39014,11 +37890,9 @@ DeviceModels::$ANDROID_MODELS = [
 
     'WB25SPMTA15P2'                             => [ 'Wobble', 'One' ],
 
-    'WOM'                                       => [ 'WOM', 'SEI500W' ],
-
     'BP-1001'                                   => [ 'Woongjin', 'WoongjinThinkbig' ],
 
-    'Wopad-Kids7Q'                              => [ 'Wopad', 'Kids7Q' ],
+    'Wopad-Kids7Q'                              => [ 'Wopad', 'Kids7Q', DeviceType::TABLET ],
 
     'M166-EEA'                                  => [ 'WOREGOO', 'M166' ],
     'M226-EEA'                                  => [ 'WOREGOO', 'M226' ],
@@ -39055,19 +37929,11 @@ DeviceModels::$ANDROID_MODELS = [
 
     'X TIGI Photo P16'                          => [ 'X-TIGI', 'P16' ],
 
-    'AMBER KIDS'                                => [ 'X-View', 'AMBER KIDS' ],
-    'Bears'                                     => [ 'X-View', 'Bears' ],
     'FTB13'                                     => [ 'X-View', 'FTB13' ],
-    'Kids10'                                    => [ 'X-View', 'Kids10' ],
-    'PRO BOOK'                                  => [ 'X-View', 'PRO BOOK' ],
-    'Probook E L-10'                            => [ 'X-View', 'Probook E L-10' ],
-    'Probook E M-10'                            => [ 'X-View', 'Probook E M-10' ],
     'Proton Amber HD'                           => [ 'X-View', 'PROTON AMBER HD' ],
     'Proton Helium Max'                         => [ 'X-View', 'Proton Helium Max' ],
     'Proton Neon'                               => [ 'X-View', 'Proton Neon' ],
     'Proton Tungsten Max'                       => [ 'X-View', 'Proton Tungsten Max' ],
-    'Q7'                                        => [ 'X-View', 'Q7' ],
-    'Q11'                                       => [ 'X-View', 'Q11' ],
     'Quantum Q7s'                               => [ 'X-View', 'Quantum Q7s' ],
     'Quantum Q7s Plus'                          => [ 'X-View', 'Quantum Q7s Plus' ],
     'QUANTUM Q10X'                              => [ 'X-View', 'QUANTUM Q10X' ],
@@ -39547,23 +38413,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A401XM'                                    => [ 'Xiaomi', 'Redmi 12 5G' ],
     'A402XM'                                    => [ 'Xiaomi', '14T Pro' ],
     'A501XM'                                    => [ 'Xiaomi', 'Redmi 15 5G' ],
-    'angelica'                                  => [ 'Xiaomi', 'Redmi 9C' ],
-    'angelican'                                 => [ 'Xiaomi', 'Redmi 9C NFC' ],
-    'begonia'                                   => [ 'Xiaomi', 'Redmi Note 8 Pro' ],
-    'bomb'                                      => [ 'Xiaomi', 'Redmi 10X pro' ],
-    'C025RGN'                                   => [ 'Xiaomi', 'Smart Projector L1' ],
-    'C045RGN'                                   => [ 'Xiaomi', 'Smart Projector L1 Pro' ],
-    'cattail'                                   => [ 'Xiaomi', 'Redmi 9' ],
-    'Cmi'                                       => [ 'Xiaomi', 'Mi 10 Pro' ],
-    'curtana'                                   => [ 'Xiaomi', 'Redmi Note 9 Pro' ],
-    'dandelion'                                 => [ 'Xiaomi', 'Redmi 9A' ],
-    'equuleus'                                  => [ 'Xiaomi', 'MI 8 UD' ],
-    'galahad'                                   => [ 'Xiaomi', 'Redmi 9' ],
-    'GINKGO'                                    => [ 'Xiaomi', 'Redmi Note 8' ],
-    'ido'                                       => [ 'Xiaomi', 'Redmi 3' ],
-    'laurus'                                    => [ 'Xiaomi', 'MI CC 9e' ],
-    'Lmi'                                       => [ 'Xiaomi', 'Redmi K30 PRO' ],
-    'lotus'                                     => [ 'Xiaomi', 'MI PLAY' ],
     'M025EC'                                    => [ 'Xiaomi', '17T Pro' ],
     'M098FE'                                    => [ 'Xiaomi', 'Redmi K100 Pro Max' ],
     'M154FF'                                    => [ 'Xiaomi', '18 Pro Max' ],
@@ -39612,16 +38461,13 @@ DeviceModels::$ANDROID_MODELS = [
     'M2104K10I'                                 => [ 'Xiaomi', 'Poco F3 GT' ],
     'M2105K81AC'                                => [ 'Xiaomi', 'Pad 5 Pro', DeviceType::TABLET ],
     'M2105K81C'                                 => [ 'Xiaomi', 'Pad 5 Pro 5G', DeviceType::TABLET ],
-    'Meri'                                      => [ 'Xiaomi', 'MI 5C' ],
     'MI 8 Explorer Edition'                     => [ 'Xiaomi', 'MI 8 Explorer Edition' ],
-    'MIBOX4'                                    => [ 'Xiaomi', 'MiBox S' ],
-    'MiBOX mini'                                => [ 'Xiaomi', 'MiBOX mini' ],
-    'MiBOX PRO'                                 => [ 'Xiaomi', 'MIBOXPRO' ],
+    'MIBOX4'                                    => [ 'Xiaomi', 'MiBox S', DeviceType::TELEVISION ],
+    'MiBOX mini'                                => [ 'Xiaomi', 'MiBOX mini', DeviceType::TELEVISION ],
+    'MiBOX PRO'                                 => [ 'Xiaomi', 'MIBOXPRO', DeviceType::TELEVISION ],
     'MI CC 9'                                   => [ 'Xiaomi', 'MI CC 9' ],
     'MI CC9 Pro'                                => [ 'Xiaomi', 'MI CC9 Pro' ],
     'MI CC 9e'                                  => [ 'Xiaomi', 'MI CC 9e' ],
-    'MiProjA1'                                  => [ 'Xiaomi', 'Mi Laser Projector 150"' ],
-    'MiProjM05'                                 => [ 'Xiaomi', 'Mi smart projector' ],
     'MiTV-AESP0'                                => [ 'Xiaomi', 'Mi TV Stick', DeviceType::TELEVISION ],
     'MiTV-AFKR0'                                => [ 'Xiaomi', 'TV Box S (2nd Gen)', DeviceType::TELEVISION ],
     'MiTV-AFMU0'                                => [ 'Xiaomi', 'TV Box S', DeviceType::TELEVISION ],
@@ -39663,21 +38509,11 @@ DeviceModels::$ANDROID_MODELS = [
     'MiTV3S'                                    => [ 'Xiaomi', 'MITV3S', DeviceType::TELEVISION ],
     'MiTV4C'                                    => [ 'Xiaomi', 'MiTV4C', DeviceType::TELEVISION ],
     'MiTV4I'                                    => [ 'Xiaomi', 'MiTV', DeviceType::TELEVISION ],
-    'Mi Watch'                                  => [ 'Xiaomi', '小米手表' ],
-    'ONC'                                       => [ 'Xiaomi', 'Redmi 7' ],
-    'pine'                                      => [ 'Xiaomi', 'Redmi 7A' ],
-    'Platina'                                   => [ 'Xiaomi', 'MI 8 Lite' ],
+    'Mi Watch'                                  => [ 'Xiaomi', '小米手表', DeviceType::WATCH ],
     'POCO M2 Pro'                               => [ 'Xiaomi', 'Poco M2 Pro' ],
-    'Pyxis'                                     => [ 'Xiaomi', 'MI CC 9' ],
     'Redmi K30'                                 => [ 'Xiaomi', 'Redmi K30' ],
     'Redmi K30i 5G'                             => [ 'Xiaomi', 'Redmi K30i 5G' ],
     'Redmi Y3'                                  => [ 'Xiaomi', 'Redmi 7' ],
-    'sirius'                                    => [ 'Xiaomi', 'MI 8 SE' ],
-    'TBD'                                       => [ 'Xiaomi', 'Redmi Note 10T 5G' ],
-    'Thyme'                                     => [ 'Xiaomi', 'Mi 10S' ],
-    'toco'                                      => [ 'Xiaomi', 'Mi Note 10 Lite' ],
-    'Umi'                                       => [ 'Xiaomi', 'Mi 10' ],
-    'willow'                                    => [ 'Xiaomi', 'Redmi Note 8T' ],
     'Xiaomi Watch 2'                            => [ 'Xiaomi', 'Watch 2', DeviceType::WATCH ],
     'Xiaomi Watch 2 Pro'                        => [ 'Xiaomi', 'Watch 2 Pro', DeviceType::WATCH ],
     'Xiaomi Watch 5'                            => [ 'Xiaomi', 'Watch 5', DeviceType::WATCH ],
@@ -39713,11 +38549,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Android XR Puck'                           => [ 'XREAL', 'Aura' ],
     'X4000'                                     => [ 'XREAL', 'Beam Pro' ],
 
-    'XRZ'                                       => [ 'XRZ(sz)', 'XRZPro' ],
-
     'XRZDual2'                                  => [ 'XRZDual2', 'A16' ],
 
-    'S10'                                       => [ 'Xtouch', 'S10' ],
     'X9 16GB'                                   => [ 'Xtouch', 'X9' ],
     'XBot Junior'                               => [ 'Xtouch', 'XBot Junior' ],
     'X Bot Senior'                              => [ 'Xtouch', 'XBOT SENIOR' ],
@@ -39735,10 +38568,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Xpad M9 3G'                                => [ 'Xwave', 'Xpad', DeviceType::TABLET ],
 
     'YNDX-000SB'                                => [ 'Yandex', 'Amber' ],
-
-    'MARTINI'                                   => [ 'Yashi', 'MARTINI' ],
-
-    'Trend'                                     => [ 'Yekani', 'T3A Trend' ],
 
     'M651G MY'                                  => [ 'Yes', 'Altitude 2' ],
     'M685Y4'                                    => [ 'Yes', 'Altitude 3' ],
@@ -39768,11 +38597,7 @@ DeviceModels::$ANDROID_MODELS = [
     'X9 US'                                     => [ 'YesTeL', 'X9' ],
     'X11 EEA'                                   => [ 'YesTeL', 'X11' ],
 
-    '4E'                                        => [ 'Yezz', '4E' ],
     '5.5M'                                      => [ 'Yezz', '5.5M' ],
-    '5E'                                        => [ 'Yezz', '5E' ],
-    '5E4'                                       => [ 'Yezz', '5E4' ],
-    '5EQ'                                       => [ 'Yezz', '5EQ' ],
     'ART1'                                      => [ 'Yezz', 'ART1' ],
     'ART1 PRO'                                  => [ 'Yezz', 'ART1 PRO' ],
     'ART2PRO'                                   => [ 'Yezz', 'ART2PRO' ],
@@ -39781,8 +38606,6 @@ DeviceModels::$ANDROID_MODELS = [
     'ART 3S'                                    => [ 'Yezz', 'ART 3S' ],
     'E400A'                                     => [ 'Yezz', 'E400A' ],
     'EPIC T'                                    => [ 'Yezz', 'EPIC T' ],
-    'GO1'                                       => [ 'Yezz', 'GO1' ],
-    'GO2'                                       => [ 'Yezz', 'GO2' ],
     'GO 3'                                      => [ 'Yezz', 'GO 3' ],
     'LIV1'                                      => [ 'Yezz', 'LIV1' ],
     'LIV 1S'                                    => [ 'Yezz', 'LIV 1S' ],
@@ -39811,7 +38634,7 @@ DeviceModels::$ANDROID_MODELS = [
     'Y103 EEA'                                  => [ 'YOTOPT', 'Y103' ],
     'Y121-EEA'                                  => [ 'YOTOPT', 'Y121' ],
 
-    'YOU-BOX'                                   => [ 'YOUIN', 'SEI600EN' ],
+    'YOU-BOX'                                   => [ 'YOUIN', 'SEI600EN', DeviceType::TELEVISION ],
 
     'YQ-SVAIOR-EEA'                             => [ 'YQSVAIOR', 'YQ-SVAIOR' ],
     'YQ81-ROW'                                  => [ 'YQSVAIOR', 'YQ81' ],
@@ -39826,11 +38649,9 @@ DeviceModels::$ANDROID_MODELS = [
     'U221-EEA'                                  => [ 'YUMKEM', 'U221' ],
     'U320-EEA'                                  => [ 'YUMKEM', 'U320' ],
 
-    'YUNTAB-K107 EEA'                           => [ 'YUNTAB', 'K107' ],
+    'YUNTAB-K107 EEA'                           => [ 'YUNTAB', 'K107', DeviceType::TABLET ],
 
     'G-8600'                                    => [ 'ZAIKAI', 'Mannat Smart Board' ],
-
-    'ZH600 Series'                              => [ 'ZBOE', 'Interactive Flat Display' ],
 
     'CC605'                                     => [ 'Zebra', 'Customer Concierge 600' ],
     'CCHUB1'                                    => [ 'Zebra', 'CC5000' ],
@@ -39998,7 +38819,6 @@ DeviceModels::$ANDROID_MODELS = [
 
     'Star9 3G-Gen2'                             => [ 'Zoom', 'ULTRA Plus' ],
 
-    'L63'                                       => [ 'Zopo', 'L63' ],
     'P5000'                                     => [ 'Zopo', 'P5000' ],
     'PRO1'                                      => [ 'Zopo', 'PRO1' ],
     'Z5000'                                     => [ 'Zopo', 'Z5000' ],
@@ -40013,9 +38833,6 @@ DeviceModels::$ANDROID_MODELS = [
     'A001ZT'                                    => [ 'ZTE', 'A001ZT' ],
     'A003ZT'                                    => [ 'ZTE', 'A003ZT' ],
     'A1 Alpha'                                  => [ 'ZTE', 'A1 Alpha' ],
-    'A1P'                                       => [ 'ZTE', 'A1P' ],
-    'A1R'                                       => [ 'ZTE', 'A1R' ],
-    'A4C'                                       => [ 'ZTE', 'Bouygues Telecom Bs 402' ],
     'A73 Pro 5G'                                => [ 'ZTE', 'Optus X Pro 5G' ],
     'A75 Pro 5G'                                => [ 'ZTE', 'Telstra T-Elite 5G' ],
     'A103ZT'                                    => [ 'ZTE', 'A103ZT' ],
@@ -40048,7 +38865,6 @@ DeviceModels::$ANDROID_MODELS = [
     'B860H V1.1'                                => [ 'ZTE', 'B860H' ],
     'B866'                                      => [ 'ZTE', 'B866' ],
     'B8405'                                     => [ 'ZTE', 'V815W' ],
-    'Baker'                                     => [ 'ZTE', 'Baker' ],
     'Beeline E700'                              => [ 'ZTE', 'V807' ],
     'BGH Joy Smart A1'                          => [ 'ZTE', 'V795' ],
     'BGH Joy Smart A2'                          => [ 'ZTE', 'V809' ],
@@ -40120,7 +38936,6 @@ DeviceModels::$ANDROID_MODELS = [
     'Blade V580'                                => [ 'ZTE', 'Blade V580' ],
     'Blade Vec'                                 => [ 'ZTE', 'Blade Vec' ],
     'BLADE V Ultra'                             => [ 'ZTE', 'BLADE V Ultra' ],
-    'Carl'                                      => [ 'ZTE', 'Racer' ],
     'CELL C EMPIRE E8'                          => [ 'ZTE', 'CELL C EMPIRE E8' ],
     'Cellcom 4G'                                => [ 'ZTE', 'V793' ],
     'CMCC M970'                                 => [ 'ZTE', 'China Mobile Forerunner X1' ],
@@ -40143,19 +38958,11 @@ DeviceModels::$ANDROID_MODELS = [
     'Helios X1'                                 => [ 'ZTE', 'Helios X1' ],
     'Infinity X^2 mini'                         => [ 'ZTE', 'Infinity X^2 mini' ],
     'ISE-T100C'                                 => [ 'ZTE', 'ISE-T100C' ],
-    'K75'                                       => [ 'ZTE', 'K75' ],
-    'K81'                                       => [ 'ZTE', 'K81' ],
-    'K82'                                       => [ 'ZTE', 'Avid Slate' ],
-    'K83'                                       => [ 'ZTE', 'K83' ],
     'K83CA'                                     => [ 'ZTE', 'Grand X View 3' ],
-    'K85'                                       => [ 'ZTE', 'K85' ],
     'K87CA'                                     => [ 'ZTE', 'K87CA' ],
     'K87CC'                                     => [ 'ZTE', 'K87CC' ],
-    'K88'                                       => [ 'ZTE', 'K88' ],
     'K90U'                                      => [ 'ZTE', 'ZPAD', DeviceType::TABLET ],
-    'K92'                                       => [ 'ZTE', 'K92' ],
     'K95L'                                      => [ 'ZTE', 'K95L' ],
-    'K97'                                       => [ 'ZTE', 'K97' ],
     'K99J'                                      => [ 'ZTE', 'nubia Pad SE', DeviceType::TABLET ],
     'L8301'                                     => [ 'ZTE', 'C310' ],
     'Leopard MF800'                             => [ 'ZTE', 'Leopard MF800' ],
@@ -40173,11 +38980,11 @@ DeviceModels::$ANDROID_MODELS = [
     'mobifone M9001'                            => [ 'ZTE', 'LEO Q1' ],
     'Momodesign MD Droid'                       => [ 'ZTE', 'Momodesign MD Droid' ],
     'Movitel M8410'                             => [ 'ZTE', 'C310' ],
-    'myPad P2'                                  => [ 'ZTE', 'V9' ],
-    'my Pad P3'                                 => [ 'ZTE', 'V9A' ],
-    'myPad P3'                                  => [ 'ZTE', 'V9A' ],
-    'myPadP4'                                   => [ 'ZTE', 'V9S' ],
-    'myPad P4 Lite'                             => [ 'ZTE', 'V72' ],
+    'myPad P2'                                  => [ 'ZTE', 'V9', DeviceType::TABLET ],
+    'my Pad P3'                                 => [ 'ZTE', 'V9A', DeviceType::TABLET ],
+    'myPad P3'                                  => [ 'ZTE', 'V9A', DeviceType::TABLET ],
+    'myPadP4'                                   => [ 'ZTE', 'V9S', DeviceType::TABLET ],
+    'myPad P4 Lite'                             => [ 'ZTE', 'V72', DeviceType::TABLET ],
     'myPad P5'                                  => [ 'ZTE', 'myPad P5', DeviceType::TABLET ],
     'N720'                                      => [ 'ZTE', 'N720' ],
     'N765 APT'                                  => [ 'ZTE', 'N765 APT' ],
@@ -40267,7 +39074,7 @@ DeviceModels::$ANDROID_MODELS = [
     'NX769J'                                    => [ 'ZTE', 'REDMAGIC 9' ],
     'NX789J'                                    => [ 'ZTE', 'REDMAGIC 10 Pro' ],
     'NX907J'                                    => [ 'ZTE', 'NX907J' ],
-    'One Pad'                                   => [ 'ZTE', 'V9' ],
+    'One Pad'                                   => [ 'ZTE', 'V9', DeviceType::TABLET ],
     'Orange Neva jet'                           => [ 'ZTE', 'Orange Neva jet' ],
     'OWN FUN 5(4G)'                             => [ 'ZTE', 'OWN FUN 5(4G)' ],
     'Own One'                                   => [ 'ZTE', 'Own One' ],
@@ -40289,22 +39096,16 @@ DeviceModels::$ANDROID_MODELS = [
     'P652 Pro'                                  => [ 'ZTE', 'P652 Pro' ],
     'P656'                                      => [ 'ZTE', 'Optus X-Total' ],
     'P660'                                      => [ 'ZTE', 'Optus X Tap 3' ],
-    'Quartz'                                    => [ 'ZTE', 'Quartz' ],
     'RACER III mini'                            => [ 'ZTE', 'RACER III mini' ],
     'Rook from EE'                              => [ 'ZTE', 'Rook from EE' ],
     'RTK D1'                                    => [ 'ZTE', 'Racer' ],
     'RTK V8'                                    => [ 'ZTE', 'Blade' ],
     'RTK V9'                                    => [ 'ZTE', 'V9' ],
-    'S8Q'                                       => [ 'ZTE', 'S8Q' ],
     'SMART Start 3'                             => [ 'ZTE', 'SMART Start 3' ],
     'SoshPhone 3'                               => [ 'ZTE', 'SoshPhone 3' ],
     'Spro 2'                                    => [ 'ZTE', 'Spro 2' ],
     'Spro 2 LTE'                                => [ 'ZTE', 'Spro 2' ],
     'T01-SE'                                    => [ 'ZTE', 'PAD SE', DeviceType::TABLET ],
-    'T57'                                       => [ 'ZTE', 'T57' ],
-    'T77'                                       => [ 'ZTE', 'T77' ],
-    'T86'                                       => [ 'ZTE', 'Telstra Tough Max 3' ],
-    'T98'                                       => [ 'ZTE', 'T98' ],
     'TaiWan Mobile T2'                          => [ 'ZTE', 'Racer' ],
     'Telcel T20'                                => [ 'ZTE', 'V793' ],
     'TO101'                                     => [ 'ZTE', 'V9' ],
@@ -40341,15 +39142,12 @@ DeviceModels::$ANDROID_MODELS = [
     'VFD 822'                                   => [ 'ZTE', 'Vodafone Smart X9' ],
     'Vip Droid'                                 => [ 'ZTE', 'Racer' ],
     'Vip Racer III'                             => [ 'ZTE', 'Vip Racer III' ],
-    'W216DS'                                    => [ 'ZTE', 'uSmart Cloud Terminal' ],
-    'Warp'                                      => [ 'ZTE', 'N860' ],
     'WayteQ Libra'                              => [ 'ZTE', 'Blade' ],
     'X501 USA OM'                               => [ 'ZTE', 'X501 USA OM' ],
     'X1102N'                                    => [ 'ZTE', 'Pad X1102N', DeviceType::TABLET ],
     'X8607'                                     => [ 'ZTE', 'Blade L3' ],
-    'XXXX'                                      => [ 'ZTE', 'Libero Flip' ],
-    'YURATAB YT108'                             => [ 'ZTE', 'Blade X8 II' ],
-    'YURATAB YT110'                             => [ 'ZTE', 'Blade X10 II' ],
+    'YURATAB YT108'                             => [ 'ZTE', 'Blade X8 II', DeviceType::TABLET ],
+    'YURATAB YT110'                             => [ 'ZTE', 'Blade X10 II', DeviceType::TABLET ],
     'Z-01K'                                     => [ 'ZTE', 'Z-01K' ],
     'Z-Ultra'                                   => [ 'ZTE', 'Blade A5 2020' ],
     'Z353VL'                                    => [ 'ZTE', 'Z353VL' ],
@@ -40441,8 +39239,8 @@ DeviceModels::$ANDROID_MODELS = [
     'Z6750M'                                    => [ 'ZTE', 'Blade X1 5G' ],
     'Z7540'                                     => [ 'ZTE', 'Z7540' ],
     'Z8900CA'                                   => [ 'ZTE', 'nubia Flip 2 5G' ],
-    'zBox 1'                                    => [ 'ZTE', 'zBox 1' ],
-    'zBOX 2'                                    => [ 'ZTE', 'zBOX 2' ],
+    'zBox 1'                                    => [ 'ZTE', 'zBox 1', DeviceType::TELEVISION ],
+    'zBOX 2'                                    => [ 'ZTE', 'zBOX 2', DeviceType::TELEVISION ],
     'ZKB2A'                                     => [ 'ZTE', 'Spro 2' ],
     'ZR01'                                      => [ 'ZTE', 'ZR01' ],
     'ZTE 1010L'                                 => [ 'ZTE', '1010L' ],
@@ -40667,7 +39465,6 @@ DeviceModels::$ANDROID_MODELS = [
     'SENS PLUS'                                 => [ 'Zuum', 'SENS PLUS1' ],
 
     'ZA833'                                     => [ 'Zyrex', 'ZA833' ],
-    'ZPad'                                      => [ 'Zyrex', 'ZPad 10', DeviceType::TABLET ],
     'ZT 216'                                    => [ 'Zyrex', 'ZT 216' ],
     'ZT216 1'                                   => [ 'Zyrex', 'ZT216 1' ],
     'ZT216 2'                                   => [ 'Zyrex', 'ZT216 2' ],

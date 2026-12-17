@@ -87,6 +87,25 @@ const NOT_TV_WORDS = [
 ];
 
 /* Watches: "watch" inside a word, such as TicWatch or ZenWatch, apart from these */
+/* Words ending in box or stick that are not set-top boxes or TV sticks */
+const NOT_BOX_WORDS = [
+    'pcbox',            /* PCBOX, a tablet brand */
+    'soundbox',
+    'turbox',           /* Plaisio and Turbopad phones */
+    'lbox500',          /* Lexibook Playdroid, a kids tablet */
+];
+
+/* Brands whose Android devices are all watches, even when the name does not say so */
+const WATCH_BRANDS = [
+    'Fossil',
+    'Guess',
+    'Louis Vuitton',
+    'Montblanc',
+    'Movado',
+    'Skagen',
+    'TAG Heuer',
+];
+
 const NOT_WATCH_WORDS = [
     'lifewatch',        /* Kyocera LifeWatch, a medical gateway */
 ];
@@ -105,7 +124,9 @@ loadCuratedModels($curated);
 $brands = getKnownBrands($curated);
 
 $candidates = [];
-$skipped = [ 'incomplete' => 0, 'emulator' => 0, 'unusable model' => 0, 'repeats model of a new brand' => 0 ];
+$skipped = [
+    'incomplete' => 0, 'emulator' => 0, 'unusable model' => 0, 'generic model' => 0, 'repeats model of a new brand' => 0
+];
 
 foreach ($rows as $row) {
     list($brand, $name, $device, $model) = $row;
@@ -123,6 +144,11 @@ foreach ($rows as $row) {
     $key = DeviceModels::cleanup($model);
     if (!isUsableKey($model, $key)) {
         $skipped['unusable model']++;
+        continue;
+    }
+
+    if (isGenericKey($key)) {
+        $skipped['generic model']++;
         continue;
     }
 
@@ -176,7 +202,11 @@ foreach ($candidates as $id => $list) {
         $renamed[] = $entry['key'] . ': ' . implode(' | ', $entry['names']);
     }
 
-    $entry['type'] = getDeviceType($entry['name'], $doubtful, $entry);
+    $entry['type'] = getDeviceType($entry, $doubtful);
+    if ($entry['type'] === false) {
+        continue;
+    }
+
     $entries[] = $entry;
 }
 
@@ -220,21 +250,30 @@ function readSupportedDevices($source)
     fwrite($stream, $data);
     rewind($stream);
 
-    $header = fgetcsv($stream, null, ',', '"', '');
+    /*
+     * The list does not use backslash escapes, so the escape character is one that
+     * never occurs: PHP before 7.4 does not accept an empty one
+     */
+    $header = fgetcsv($stream, 0, ',', '"', "\x01");
     if ($header !== [ 'Retail Branding', 'Marketing Name', 'Device', 'Model' ]) {
         fwrite(STDERR, "Unexpected columns: " . implode(', ', $header) . "\n");
         exit(1);
     }
 
     $rows = [];
-    while (($row = fgetcsv($stream, null, ',', '"', '')) !== false) {
+    while (($row = fgetcsv($stream, 0, ',', '"', "\x01")) !== false) {
         if (count($row) != 4) {
             continue;
         }
 
-        /* Some names escape their quotes with a backslash */
+        /*
+         * Some names escape their quotes with a backslash, and a few separate the
+         * models of a series with one, as in JVC DM65UXR\DM65USR\DM85UXR
+         */
         $rows[] = array_map(function ($value) {
-            return trim(preg_replace('/\s+/u', ' ', str_replace([ "\\'", '\\"' ], [ "'", '"' ], $value)));
+            $value = str_replace([ "\\'", '\\"' ], [ "'", '"' ], $value);
+            $value = preg_replace('/\s*\\\\+\s*/', ' / ', $value);
+            return trim(preg_replace('/\s+/u', ' ', $value));
         }, $row);
     }
 
@@ -253,6 +292,11 @@ function removeGeneratedBlock($text)
     }
 
     $end = strpos($text, BLOCK_END, $begin);
+    if ($end === false) {
+        fwrite(STDERR, "The generated block in " . DATA_FILE . " has no end marker, fix the file by hand\n");
+        exit(1);
+    }
+
     $before = rtrim(substr($text, 0, $begin)) . "\n";
     $after = substr($text, $end + strlen(BLOCK_END));
 
@@ -372,6 +416,27 @@ function isUsableKey($model, $key)
     }
 
     return strlen($key) >= 2;
+}
+
+/*
+ * Matching ignores case and covers every brand, so a short code or a plain word
+ * such as A10, SE, Hugo, Air or ICON would claim devices of other brands that
+ * report the same model. A model needs at least four characters, and a single
+ * word without digits only counts when it is written in camel case and is at
+ * least six characters long (CherryRoam, NoblexTV). Words in capitals are left
+ * out, since many are plain words or brand names (HUAWEI, VISION, SENIOR).
+ */
+function isGenericKey($key)
+{
+    if (strlen($key) < 4) {
+        return true;
+    }
+
+    if (preg_match('/\d/', $key) || preg_match('/[\s\-_.]/', $key)) {
+        return false;
+    }
+
+    return !preg_match('/[a-z][A-Z]/', $key) || strlen($key) < 6;
 }
 
 function normalizeBrand($brand, $brands)
@@ -535,6 +600,21 @@ function isWatchName($name)
     return false;
 }
 
+function isBoxName($name)
+{
+    preg_match_all('/[\p{L}\p{N}]+/u', $name, $matches);
+
+    foreach ($matches[0] as $word) {
+        $word = strtolower($word);
+
+        if (preg_match('/(box|stick)\d*$/', $word) && !in_array($word, NOT_BOX_WORDS)) {
+            return true;
+        }
+    }
+
+    return false;
+}
+
 function isTelevisionName($name)
 {
     if (preg_match('/\b(TV|Television)\b/i', $name)) {
@@ -576,19 +656,28 @@ function isTelevisionModel($model)
     return preg_match($phrases, $model) === 1 || preg_match('/[a-z]TV\b/', $model) === 1;
 }
 
-function getDeviceType($name, &$doubtful, $entry)
+/*
+ * Returns the device type, null for the default type (mobile), or false when the
+ * name or model hints at another kind of device without settling which one: such
+ * entries are left out, since an untyped tablet or TV box would be reported as a
+ * phone. The name, the model and, for tablets, the brand are all checked, since
+ * the name alone is often a region or a series (FUNPAD LP, Apex NEOTab A10).
+ */
+function getDeviceType($entry, &$doubtful)
 {
+    $name = $entry['name'];
+    $key = $entry['key'];
     $types = [];
 
-    if (isTabletName($name) || stripos($entry['key'], 'tablet') !== false) {
+    if (isTabletName($name) || isTabletName($key) || isTabletName($entry['brand'])) {
         $types[] = 'TABLET';
     }
 
-    if (isWatchName($name)) {
+    if (isWatchName($name) || isWatchName($key) || in_array($entry['brand'], WATCH_BRANDS)) {
         $types[] = 'WATCH';
     }
 
-    if (isTelevisionName($name) || isTelevisionModel($entry['key'])) {
+    if (isTelevisionName($name) || isTelevisionModel($key) || isBoxName($name) || isBoxName($key)) {
         $types[] = 'TELEVISION';
     }
 
@@ -598,8 +687,9 @@ function getDeviceType($name, &$doubtful, $entry)
 
     $hints = '/(tab|pad|watch|tv\b|box|stick|projector|kids|car\b|auto\b|monitor|display|'
            . 'terminal|scanner|pos\b|laptop|book\b)/i';
-    if (count($types) > 1 || preg_match($hints, $name)) {
-        $doubtful[] = $entry['key'] . ' => ' . $entry['brand'] . ' ' . $name;
+    if (count($types) > 1 || preg_match($hints, $name . ' ' . $key)) {
+        $doubtful[] = $key . ' => ' . $entry['brand'] . ' ' . $name;
+        return false;
     }
 
     return null;
@@ -651,7 +741,7 @@ function buildReport($rows, $entries, $known, $skipped, $conflicts, $renamed, $d
         $report .= "  {$line}\n";
     }
 
-    $report .= "\nDoubtful device types, left as the default:\n";
+    $report .= "\nDoubtful device types, left out:\n";
     foreach ($doubtful as $line) {
         $report .= "  {$line}\n";
     }
