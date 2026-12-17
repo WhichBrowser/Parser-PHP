@@ -1,0 +1,76 @@
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36', Sec-CH-UA: '"Brave";v="155", "Chromium";v="155", "Not(A:Brand";v="24"', Sec-CH-UA-Mobile: '?0', Sec-CH-UA-Platform: '"Windows"' }
+    readable: 'Brave 155 on Windows 10/11'
+    result: { browser: { name: Brave, version: '155', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36', Sec-CH-UA: '"Chromium";v="116", "Not)A;Brand";v="24", "Brave";v="116"', Sec-CH-UA-Mobile: '?0', Sec-CH-UA-Platform: '"Linux"' }
+    readable: 'Brave 116 on Linux'
+    result: { browser: { name: Brave, version: '116', type: browser }, engine: { name: Blink }, os: { name: Linux }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36', Sec-Ch-Ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Full-Version: '"140.0.7339.128"', Sec-Ch-Ua-Arch: '"x86"', Sec-Ch-Ua-Platform: '"Windows"', Sec-Ch-Ua-Platform-Version: '"10.0.0"', Sec-Ch-Ua-Model: '""', Sec-Ch-Ua-Bitness: '"64"', Sec-Ch-Ua-Full-Version-List: '"Chromium";v="140.0.7339.128", "Not=A?Brand";v="24.0.0.0", "Google Chrome";v="140.0.7339.128"' }
+    readable: 'Chrome 140 on Windows 10'
+    result: { browser: { name: Chrome, version: '140', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: '10' } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.61', sec-ch-ua: '"Not_A Brand";v="99", "Microsoft Edge";v="109", "Chromium";v="109"', sec-ch-ua-arch: '"x86"', sec-ch-ua-bitness: '"64"', sec-ch-ua-full-version: '"109.0.1518.61"', sec-ch-ua-full-version-list: '"Not_A Brand";v="99.0.0.0", "Microsoft Edge";v="109.0.1518.61", "Chromium";v="109.0.5414.87"', sec-ch-ua-mobile: '?0', sec-ch-ua-model: '""', sec-ch-ua-platform: '"Windows"', sec-ch-ua-platform-version: '"14.0.0"', sec-ch-ua-wow64: '?0' }
+    readable: 'Edge 109 on Windows 11'
+    result: { browser: { name: Edge, family: { name: Chrome, version: 109 }, version: '109', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: '11' } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36 Edg/105.0.1343.50', Sec-Ch-Ua: '"Microsoft Edge";v="105", " Not;A Brand";v="99", "Chromium";v="105"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
+    readable: 'Edge 105 on Windows 10/11'
+    result: { browser: { name: Edge, family: { name: Chrome, version: 105 }, version: '105', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36', sec-ch-ua: '"Google Chrome";v="149", "Chromium";v="149", "Not)A;Brand";v="24"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"macOS"', sec-ch-ua-arch: '"arm"', sec-ch-ua-bitness: '"64"', sec-ch-ua-full-version: '"149.0.7827.54"', sec-ch-ua-full-version-list: '"Google Chrome";v="149.0.7827.54", "Chromium";v="149.0.7827.54", "Not)A;Brand";v="24.0.0.0"', sec-ch-ua-model: '""', sec-ch-ua-platform-version: '"27.0.0"' }
+    readable: 'Chrome 149 on macOS Golden Gate 27.0'
+    result: { browser: { name: Chrome, version: '149', type: browser }, engine: { name: Blink }, os: { name: 'OS X', alias: macOS, version: { value: '27.0', nickname: 'Golden Gate' } }, device: { type: desktop, manufacturer: Apple, model: Macintosh } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36', Sec-Ch-Ua: '"Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"', Sec-Ch-Ua-Mobile: '?1', Sec-Ch-Ua-Full-Version: '"139.0.7258.123"', Sec-Ch-Ua-Arch: '""', Sec-Ch-Ua-Platform: '"Android"', Sec-Ch-Ua-Platform-Version: '"14.0.0"', Sec-Ch-Ua-Model: '"Pixel 8"', Sec-Ch-Ua-Bitness: '""', Sec-Ch-Ua-Full-Version-List: '"Not;A=Brand";v="99.0.0.0", "Google Chrome";v="139.0.7258.123", "Chromium";v="139.0.7258.123"' }
+    readable: 'Chrome 139 on Android 14'
+    result: { browser: { name: Chrome, version: '139', type: browser }, engine: { name: Blink }, os: { name: Android, version: '14' }, device: { type: mobile, subtype: smart } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 16; 2412DPC0AG Build/BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36 TwitterAndroid/12.41.0-prod.01 (312410001-r-01) 2412DPC0AG/16 (Xiaomi;2412DPC0AG;POCO;rodin_global;0;;1;2015)', Sec-CH-UA: '"Not:A-Brand";v="8", "Chromium";v="156", "Android WebView";v="156"', Sec-CH-UA-Mobile: '?1', Sec-CH-UA-Platform: '"Android"', Sec-CH-UA-Platform-Version: '"16.0.0"', Sec-CH-UA-Model: '"2412DPC0AG"', Sec-CH-UA-Full-Version-List: '"Not:A-Brand";v="8.0.0.0", "Chromium";v="156.0.8078.47", "Android WebView";v="156.0.8078.47"', Sec-CH-UA-Full-Version: '"156.0.8078.47"' }
+    readable: 'Twitter on a 2412DPC0AG running Android 16'
+    result: { browser: { name: Twitter, using: { name: 'Chromium WebView', version: '156' }, type: 'app:social' }, engine: { name: Blink }, os: { name: Android, version: '16' }, device: { type: mobile, subtype: smart, model: 2412DPC0AG } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Linux; Android 15; M-KOPA X2 Build/AP3A.240905.015.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/147.0.7727.111 Mobile Safari/537.36[FBAN/EMA;FBLC/en_GB;FBAV/509.0.0.4.214;FBCX/modulariab;]', sec-ch-ua: '"Android WebView";v="147", "Not.A/Brand";v="8", "Chromium";v="147"', sec-ch-ua-full-version: '"147.0.7727.111"', sec-ch-ua-full-version-list: '"Android WebView";v="147.0.7727.111", "Not.A/Brand";v="8.0.0.0", "Chromium";v="147.0.7727.111"', sec-ch-ua-mobile: '?1', sec-ch-ua-model: '"M-KOPA X2"', sec-ch-ua-platform: '"Android"', sec-ch-ua-platform-version: '"15.0.0"' }
+    readable: 'Chromium WebView 147 on a M-KOPA X2 running Android 15'
+    result: { browser: { using: { name: 'Chromium WebView', version: '147' } }, engine: { name: Blink }, os: { name: Android, version: '15' }, device: { type: mobile, subtype: smart, model: 'M-KOPA X2' } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0', sec-ch-ua: '"Not-A.Brand";v="24", "Microsoft Edge";v="146", "Chromium";v="146", "Microsoft Edge WebView2";v="146"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"Windows"' }
+    readable: 'Edge WebView2 146 on Windows 10/11'
+    result: { browser: { using: { name: 'Edge WebView2', version: '146' } }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 Edg/132.0.0.0', Sec-Ch-Ua: '"Chromium";v="132", "DuckDuckGo";v="132", "Not A(Brand";v="8"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
+    readable: 'DuckDuckGo 132 on Windows 10/11'
+    result: { browser: { name: DuckDuckGo, version: '132', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36 OPR/109.0.0.0', Sec-Ch-Ua: '"Opera GX";v="109", "Not:A-Brand";v="8", "Chromium";v="123"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
+    readable: 'Opera GX 109.0 on Windows 10/11'
+    result: { browser: { name: 'Opera GX', version: '109.0', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.5112.102 Safari/537.36 OPR/90.0.4480.117', Sec-Ch-Ua: '" Not A;Brand";v="99", "Chromium";v="104", "Opera GX";v="90"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
+    readable: 'Opera GX 90.0 on Windows 10/11'
+    result: { browser: { name: 'Opera GX', version: '90.0', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 YaBrowser/26.3.0.0 Safari/537.36', sec-ch-ua: '"Not(A:Brand";v="8", "Chromium";v="144", "YaBrowser";v="26.3", "Yowser";v="2.5"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"Windows"' }
+    readable: 'Yandex Browser 26.3 on Windows 10/11'
+    result: { browser: { name: 'Yandex Browser', family: { name: Chrome, version: 144 }, version: '26.3', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.5112.124 YaBrowser/22.9.2.1495 Yowser/2.5 Safari/537.36', Sec-Ch-Ua: '"Chromium";v="104", " Not A;Brand";v="99", "Yandex";v="22"', Sec-Ch-Ua-Mobile: '?0', Sec-Ch-Ua-Platform: '"Windows"' }
+    readable: 'Yandex Browser 22.9 on Windows 10/11'
+    result: { browser: { name: 'Yandex Browser', family: { name: Chrome, version: 104 }, version: '22.9', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.57 Whale/3.14.133.23 Safari/537.36', sec-ch-ua: '" Not A;Brand";v="99", "Chromium";v="100", "Whale";v="3"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"Windows"' }
+    readable: 'Whale Browser 3.14.133.23 on Windows 10/11'
+    result: { browser: { name: 'Whale Browser', family: { name: Chrome, version: 100 }, version: 3.14.133.23, type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: { User-Agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36', sec-ch-ua: '"Google Chrome";v="142", "Vivaldi";v="7.7", "Chromium";v="142", "Not_A Brand";v="99"', sec-ch-ua-mobile: '?0', sec-ch-ua-platform: '"Windows"' }
+    readable: 'Vivaldi 7.7 on Windows 10/11'
+    result: { browser: { name: Vivaldi, version: '7.7', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
+    readable: 'Chrome 140 on Windows 10/11'
+    result: { browser: { name: Chrome, version: '140', type: browser }, engine: { name: Blink }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
+-
+    headers: 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0'
+    readable: 'Firefox 135.0 on Windows 10/11'
+    result: { browser: { name: Firefox, version: '135.0', type: browser }, engine: { name: Gecko, version: '135.0' }, os: { name: Windows, version: { value: '10.0', alias: 10/11 } }, device: { type: desktop } }
