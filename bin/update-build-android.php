@@ -114,6 +114,11 @@ function removeGeneratedBlock($source)
     }
 
     $end = strpos($source, BLOCK_END, $begin);
+    if ($end === false) {
+        fwrite(STDERR, "The generated block in " . DATA_FILE . " has no end marker, fix the file by hand\n");
+        exit(1);
+    }
+
     return substr($source, 0, $begin) . substr($source, $end + strlen(BLOCK_END));
 }
 
