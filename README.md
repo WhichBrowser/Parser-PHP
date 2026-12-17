@@ -102,6 +102,14 @@ or:
 $result = new WhichBrowser\Parser($_SERVER['HTTP_USER_AGENT']);
 ```
 
+Chromium based browsers reduce their useragent string and send the details in the User-Agent Client Hints headers instead. WhichBrowser reads these headers when they are present: `Sec-CH-UA` identifies browsers such as Brave, Vivaldi and DuckDuckGo that send the same useragent string as Chrome, `Sec-CH-UA-Platform-Version` tells Windows 11 apart from Windows 10 and gives the real version of macOS and Android, `Sec-CH-UA-Model` gives the Android device model the useragent string hides, `Sec-CH-UA-Form-Factors` tells headsets and large tablets apart from desktops, and `Sec-CH-UA-Arch`, `Sec-CH-UA-Bitness` and `Sec-CH-UA-WoW64` give the processor architecture. Browsers send `Sec-CH-UA`, `Sec-CH-UA-Mobile` and `Sec-CH-UA-Platform` by default, the other hints only after the server asks for them with the `Accept-CH` response header:
+
+```php
+header('Accept-CH: Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform-Version, Sec-CH-UA-Model, Sec-CH-UA-Form-Factors, Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-WoW64');
+```
+
+The browser then sends these hints with the following requests. Without the platform version, Windows NT 10.0 is reported as Windows 10/11, because the useragent string is the same on both, for Chrome 94 and Firefox 93 and later: the versions that were current when Windows 11 came out in October 2021. Older versions are reported as Windows 10. They can run on Windows 11 too if they were never updated, so this is a guess, but most of them run on the Windows 10 they were installed on.
+
 
 The variable `$result` now contains an object which you can query for information. There are various ways to access the information.
 
@@ -348,6 +356,8 @@ An object of the `WhichBrowser\Model\Os` class is used for the `os` property of 
   a version object containing information about the version of the operating system
 * `family`  
   an object that contains information about to which family this operating system belongs
+* `architecture`  
+  a string containing the processor architecture of the operating system: `x86`, `x86_64`, `arm` or `arm64`. It is only set from the `Sec-CH-UA-Arch` header together with `Sec-CH-UA-Bitness` or `Sec-CH-UA-WoW64`, because Chromium based browsers report `Win64; x64` on every Windows computer. A 32-bit browser on 64-bit Windows sends `Sec-CH-UA-WoW64: ?1`, and the architecture is then `x86_64`, with or without the bitness.
 
 **Functions:**
 
@@ -492,7 +502,7 @@ An object of the `WhichBrowser\Model\Version` class is used for the `version` pr
 * `value`  
   a string containing the original version number.
 * `alias`  
-  a string containing an alias for the version number, ie. 'XP' for Windows '5.1'.
+  a string containing an alias for the version number, ie. 'XP' for Windows '5.1'. Windows 10 and Windows 11 both have the version number '10.0' and differ only by their alias: '10', '11', or '10/11' when the browser does not send the `Sec-CH-UA-Platform-Version` header that tells them apart.
 * `nickname`  
   a string containing a nickname for the version number, ie. 'Mojave' for OS X '10.14'.
 * `details`  

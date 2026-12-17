@@ -17,6 +17,9 @@ class Os extends NameVersion
     /** @var boolean */
     public $hidden = false;
 
+    /** @var string|null   The processor architecture: x86, x86_64, arm or arm64. Only set from the User-Agent Client Hints */
+    public $architecture;
+
 
     /**
      * Set the properties to the default values
@@ -32,6 +35,7 @@ class Os extends NameVersion
 
         $this->family = null;
         $this->edition = null;
+        $this->architecture = null;
 
         $this->hidden = false;
 
@@ -133,6 +137,10 @@ class Os extends NameVersion
 
         if (isset($result['version']) && empty($result['version'])) {
             unset($result['version']);
+        }
+
+        if (!empty($this->architecture)) {
+            $result['architecture'] = $this->architecture;
         }
 
         return $result;
