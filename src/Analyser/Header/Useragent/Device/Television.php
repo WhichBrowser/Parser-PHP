@@ -836,13 +836,13 @@ trait Television
             $modelName = null;
             $found = false;
 
-            if (preg_match('/(?:DTVNetBrowser|InettvBrowser)\/[0-9\.]+[A-Z]? ?\(([^;]*)\s*;\s*([^;]*)\s*;/u', $ua, $match)) {
+            if (preg_match('/(?:DTVNetBrowser|InettvBrowser)\/[0-9\.]+[A-Z]? ?\(([^;]*);\s*((?:[^\s;][^;]*)?);/u', $ua, $match)) {
                 $vendorName = trim($match[1]);
                 $modelName = trim($match[2]);
                 $found = true;
             }
 
-            if (preg_match('/Hybridcast\/[0-9\.]+ ?\([^;]*;([^;]*)\s*;\s*([^;]*)\s*;/u', $ua, $match)) {
+            if (preg_match('/Hybridcast\/[0-9\.]+ ?\([^;]*;([^;]*);\s*((?:[^\s;][^;]*)?);/u', $ua, $match)) {
                 $vendorName = trim($match[1]);
                 $modelName = trim($match[2]);
                 $found = true;
@@ -924,7 +924,7 @@ trait Television
                 $found = true;
             }
 
-            if (preg_match('/(?:HbbTV|OHTV)\/[0-9\.]+ \(([^;]*);\s*([^;]*)\s*;\s*([^;]*)\s*;/u', $ua, $match)) {
+            if (preg_match('/(?:HbbTV|OHTV)\/[0-9\.]+ \(([^;]*);\s*((?:[^\s;][^;]*)?);\s*((?:[^\s;][^;]*)?);/u', $ua, $match)) {
                 if (trim($match[1]) == "" || in_array(strtok($match[1], ' '), [ 'PVR', 'DL' ]) || strpos($match[1], '+') !== false) {
                     $vendorName = Data\Manufacturers::identify(Constants\DeviceType::TELEVISION, $match[2]);
                     $modelName = trim($match[3]);
@@ -936,7 +936,7 @@ trait Television
                 $found = true;
             }
 
-            if (preg_match('/(?:^|\s)SmartTV\/[0-9\.]+ \(([^;]*)\s*;\s*([^;]*)\s*;/u', $ua, $match)) {
+            if (preg_match('/(?:^|\s)SmartTV\/[0-9\.]+ \(([^;]*);\s*((?:[^\s;][^;]*)?);/u', $ua, $match)) {
                 $vendorName = Data\Manufacturers::identify(Constants\DeviceType::TELEVISION, $match[1]);
                 $modelName = trim($match[2]);
                 $found = true;

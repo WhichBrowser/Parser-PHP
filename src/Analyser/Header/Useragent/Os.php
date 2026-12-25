@@ -1035,7 +1035,7 @@ trait Os
                 }
 
                 /* Desktop mode of WP 8.1 */
-                if (preg_match('/WPDesktop;\s*([^;\)]*)(?:;\s*([^;\)]*))?(?:;\s*([^;\)]*))?\) like Gecko/u', $ua, $match)) {
+                if (preg_match('/WPDesktop;\s*((?:[^\s;\)][^;\)]*)?)(?:;\s*((?:[^\s;\)][^;\)]*)?))?(?:;\s*((?:[^\s;\)][^;\)]*)?))?\) like Gecko/u', $ua, $match)) {
                     if (preg_match("/^[A-Z]+$/", $match[1]) && isset($match[2])) {
                         $this->data->device->manufacturer = $match[1];
                         $this->data->device->model = $match[2];
@@ -1065,7 +1065,7 @@ trait Os
                 }
 
                 /* Desktop mode of WP 8.0 and 8.1 Update (buggy version) */
-                if (preg_match('/Touch; WPDesktop;\s*([^;\)]*)(?:;\s*([^;\)]*))?(?:;\s*([^;\)]*))?\)/u', $ua, $match)) {
+                if (preg_match('/Touch; WPDesktop;\s*((?:[^\s;\)][^;\)]*)?)(?:;\s*((?:[^\s;\)][^;\)]*)?))?(?:;\s*((?:[^\s;\)][^;\)]*)?))?\)/u', $ua, $match)) {
                     if (preg_match("/^[A-Z]+$/", $match[1]) && isset($match[2])) {
                         $this->data->device->manufacturer = $match[1];
                         $this->data->device->model = $match[2];
@@ -1255,7 +1255,7 @@ trait Os
                 }
             }
 
-            if (preg_match('/\s*([^;]+);\s+([^;\)]+)\)/u', $ua, $match)) {
+            if (preg_match('/(?:^|;)\s*([^\s;][^;]*|\s);\s+([^\s;\)][^;\)]*|\s)\)/u', $ua, $match)) {
                 $falsepositive = false;
                 if ($match[1] == 'U') {
                     $falsepositive = true;
