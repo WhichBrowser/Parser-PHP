@@ -1003,7 +1003,7 @@ trait Mobile
             'carrier'       => 'DoCoMo'
         ]);
 
-        $this->data->device->identifyModel('/\(FOMA ([^;]+)+;/u', $ua, [
+        $this->data->device->identifyModel('/\(FOMA ([^;]+);/u', $ua, [
             'type'          => Constants\DeviceType::MOBILE,
             'carrier'       => 'DoCoMo'
         ]);
